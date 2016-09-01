@@ -4,7 +4,7 @@ As a someone responsible for delivery an accessible product or service
 
 I need to know the legal requirement for accessibility
 
-So that I understand the importance of prioritising accessibility and can persuade others to treat it the importance it requires
+So that I understand the importance of prioritising accessibility and can persuade others to treat it with the importance it requires
 
 ## Need is met when user 
 * Is aware with the Equality Act 2010
