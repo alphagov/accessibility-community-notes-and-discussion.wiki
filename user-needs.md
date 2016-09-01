@@ -82,6 +82,7 @@
 * I need to know how to make images accessible
 * I need to know how to make video accessible
 * I need to know how to make dynamic content accessible
+* I need to know how to make security timeouts accessible
 * I need to know how to avoid common issues encountered by screen reader users
 * I need to know how to avoid common issues encountered by speech recognition users
 * I need to know how to avoid common issues encountered by screen magnification users
