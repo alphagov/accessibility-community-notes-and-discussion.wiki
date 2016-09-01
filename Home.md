@@ -1,1 +1,4 @@
-Welcome to the accessibility-guidance wiki!
+* Discovery activities
+* Affinity sort
+* [User needs](user-needs)
+* Solutions
