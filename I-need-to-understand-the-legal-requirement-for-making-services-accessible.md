@@ -7,10 +7,14 @@ I need to know the legal requirement for accessibility
 So that I can persuade people to treat it the importance it requires
 
 ## Need is met when user 
-* Is familiar with the Equality Act 2010
-* Understand what is meant by 'reasonable adjustments'
-* Understands the need to make website conform to WCAG 2.0 AA and include people with disabilities in usability testing
-* Is familiar with The EU Directive on Web Accessibility for Public Sector Websites
+* Is aware with the Equality Act 2010
+* Understands that the Equality Act 2010 covers services and employers
+* Understands that a website is a service
+* Understands what is meant by 'reasonable adjustments'
+* Understands that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing
+
+## Source
+* Discovery - interviews, workshops and feedback from presentation 
 
 ## Notes
 * Government has a legal obligation to provide access to the disabled
