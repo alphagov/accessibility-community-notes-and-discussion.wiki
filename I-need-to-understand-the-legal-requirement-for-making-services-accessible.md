@@ -8,7 +8,8 @@ So that I understand the importance of prioritising accessibility and can persua
 
 ## Need is met when user 
 * Is aware with the Equality Act 2010
-* Knows that the Equality Act prohibits discrimination against people with a disability (and what is defined as a disability?)
+* Knows that the Equality Act prohibits discrimination against people with a disability 
+* Knows what the Equality Act defines as a disability
 * Knows that the Equality Act 2010 covers services and employers
 * Understands what is meant by 'reasonable adjustments'
 * Knows that a website is a service
