@@ -17,8 +17,9 @@ So that I understand the importance of prioritising accessibility and can persua
 * Discovery - interviews, workshops and feedback from presentation 
 
 ### Resources
-* [Disabled access to websites under UK law](http://www.out-law.com/page-330)
-* [Reasonable adjustments for disabled workers](https://www.gov.uk/reasonable-adjustments-for-disabled-workers)
+* [Disabled access to websites under UK law](http://www.out-law.com/page-330) - www.out-law.com
+* [Reasonable adjustments for disabled workers](https://www.gov.uk/reasonable-adjustments-for-disabled-workers) - www.gov.uk
+* [In employment: Workplace adjustments](https://www.equalityhumanrights.com/en/multipage-guide/employment-workplace-adjustments) - www.equalityhumanrights.com
 
 ## Notes
 * Government has a legal obligation to provide access to the disabled
