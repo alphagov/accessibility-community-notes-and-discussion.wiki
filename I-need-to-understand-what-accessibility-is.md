@@ -7,7 +7,7 @@ I need to understand what accessibility is
 So that I do not accidentally exclude people by creating barriers
 
 ## Need is met when user 
-* knows that accessibility is about creating things that do not have barriers that exclude people
+* knows that accessibility is about creating things that are inclusive and do not have barriers that exclude people
 * knows that this refers to services, information, software, events and environments
 * knows that this includes online and off-line parts of a service including support
 * knows that this includes
