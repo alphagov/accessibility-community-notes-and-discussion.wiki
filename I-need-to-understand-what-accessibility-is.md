@@ -19,6 +19,7 @@ So that I do not accidentally exclude people by creating barriers
   * the provision of content in multiple languages - such as Welsh, BSL, Easy Read
   * the provision of multiple communication channels - web, paper, SMS, email, phone and face to face 
   * the provision of communication support - BSL, lip reading
+  * built environments
 
 ## Source
 * Discovery - many people in the interviews and workshops asked what accessibility actually means
