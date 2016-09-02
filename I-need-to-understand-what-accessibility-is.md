@@ -24,7 +24,7 @@ So that I do not accidentally exclude people by creating barriers
 * Discovery - many people in the interviews and workshops asked what accessibility actually means
 
 ## Notes
-* insert_resource
+* insert_notes
 
 ### Resources
-* insert_resource
+* (Inclusive communication: Using a range of communication channels to reach disabled people)[https://www.gov.uk/government/publications/inclusive-communication/using-a-range-of-communication-channels-to-reach-disabled-people]
