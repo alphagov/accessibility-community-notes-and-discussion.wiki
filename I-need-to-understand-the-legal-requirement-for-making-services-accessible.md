@@ -9,8 +9,8 @@ So that I understand the importance of prioritising accessibility and can persua
 ## Need is met when user 
 * Is aware with the Equality Act 2010
 * Understands that the Equality Act 2010 covers services and employers
-* Understands that a website is a service
 * Understands what is meant by 'reasonable adjustments'
+* Understands that a website is a service
 * Understands that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing
 
 ## Source
