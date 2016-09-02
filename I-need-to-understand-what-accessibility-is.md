@@ -23,8 +23,10 @@ So that I do not accidentally exclude people by creating barriers
 ## Source
 * Discovery - many people in the interviews and workshops asked what accessibility actually means
 
+## Resources
+* [Inclusive communication: Using a range of communication channels to reach disabled people](https://www.gov.uk/government/publications/inclusive-communication/using-a-range-of-communication-channels-to-reach-disabled-people)
+
 ## Notes
 * insert_notes
 
-### Resources
-* (Inclusive communication: Using a range of communication channels to reach disabled people)[https://www.gov.uk/government/publications/inclusive-communication/using-a-range-of-communication-channels-to-reach-disabled-people]
+
