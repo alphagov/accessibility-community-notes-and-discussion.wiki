@@ -13,7 +13,7 @@ So that I understand the importance of prioritising accessibility and can persua
 * Knows that the Equality Act 2010 covers services and employers
 * Understands what is meant by 'reasonable adjustments'
 * Knows that a website is a service
-* Knows that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing
+* Knows that is generally understood that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing - but that this is not actually specified in the Equality Act
 
 ## Source
 * Discovery - interviews, workshops and feedback from presentation 
