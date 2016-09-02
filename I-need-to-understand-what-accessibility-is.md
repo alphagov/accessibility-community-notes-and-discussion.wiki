@@ -14,7 +14,7 @@ So that I
   * content that is easy to understand
   * interaction design so that things are easy to use
   * visual design so that things are legible
-  * code so that things are compatible a range of browsers and assistive technologies
+  * code so that things are compatible with the devices and technologies that people use including the range of browsers and assistive technologies
   * the provision of alternative formats for people that can't use digital content - such as large print, braille and audio
   * the provision of content in multiple languages - such as Welsh, BSL, Easy Read
   * the provision of alternative communication channels - digital forms, paper forms, SMS, email, phone and face to face 
