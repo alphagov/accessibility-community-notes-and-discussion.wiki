@@ -13,10 +13,10 @@
 
 
 ## I need to have a good understanding of accessibility fundamentals (AWARENESS)
-
+* [[I need to understand what accessibility is|I-need-to-understand-what-accessibility-is]]
+* [[I need to understand the different terms that are being used|I-need-to-understand-the-different-terms-that-are-being-used]]
 * [[I need to understand why I need to make my service accessible |I-need-to-understand-why-i-need-to-make-my-service-accessible]]
 * [[I need to know the benefits of making my services accessible |I-need-to-know-the-benefits-of-making-my-services-accessible]]
-* [[I need to understand the different terms that are being used|I-need-to-understand-the-different-terms-that-are-being-used]]
 * [[I need to understand how human functional ability varies |I-need-to-understand-how-human-functional-ability-varies]]
 * [[I need to know how common disabilities are|I-need-to-know-how-common-disabilities-are]]
 * [[I need to know the range of human capabilities that need to be considered when designing a service|I-need-to-know-the-range-of-human-capabilities-that-need-to-be-considered-when-designing-a-service]]
