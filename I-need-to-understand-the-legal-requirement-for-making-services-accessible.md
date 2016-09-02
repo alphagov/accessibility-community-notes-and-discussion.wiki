@@ -16,6 +16,9 @@ So that I understand the importance of prioritising accessibility and can persua
 ## Source
 * Discovery - interviews, workshops and feedback from presentation 
 
+### Resources
+* [Disabled access to websites under UK law](http://www.out-law.com/page-330)
+
 ## Notes
 * Government has a legal obligation to provide access to the disabled
 * Barriers to access by individuals suffering a disability can be interpreted as discrimination
@@ -41,6 +44,3 @@ WCAG 2.0 covers an extensive range of recommendations aimed at making websites m
 * An accessible website will ultimately lead to a larger and more diverse user-base
 * Jakob Nielsen: "As long as companies and government agencies view accessibility as solely a matter of complying with regulations and technical specifications, rather than a way to support the work practices and customer needs of people with disabilities, equal opportunity will remain a travesty. Websites and intranets must follow usability principles and make it easier for customers and employees with disabilities to perform their tasks."
 * The Equality Act 2010 (EQA) also prohibits discrimination by employees
-
-### Resources
-* [Disabled access to websites under UK law](http://www.out-law.com/page-330)
