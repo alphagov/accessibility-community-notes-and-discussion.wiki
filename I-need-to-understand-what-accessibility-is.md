@@ -1,10 +1,10 @@
 ## User need
 
-As a 
+As anyone working in government
 
 I need to understand what accessibility is 
 
-So that I 
+So that I do not accidentally exclude people by creating barriers
 
 ## Need is met when user 
 * knows that accessibility is about creating things that do not have barriers that exclude people
@@ -21,7 +21,7 @@ So that I
   * the provision of communication support - BSL, lip reading
 
 ## Source
-* insert_resource 
+* Discovery - many people in the interviews and workshops asked what accessibility actually means
 
 ## Notes
 * insert_resource
