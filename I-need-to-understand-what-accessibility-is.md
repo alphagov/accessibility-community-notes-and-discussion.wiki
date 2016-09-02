@@ -11,7 +11,7 @@ So that I
 * knows that this refers to software, products, services and environments
 * knows that this includes digital and non-digital parts of a service
 * knows that this includes
-** content that is easy to understand
+  * content that is easy to understand
 ** interaction design so that things are easy to use
 ** visual design so that things are legible
 ** code so that things are compatible a range of browsers and assistive technologies
