@@ -27,9 +27,7 @@
 * [[I need to know who is responsible for accessibility in a team|I-need-to-know-who-is-responsible-for-accessibility-in-a-team]]
 * [[I need to the accessibility best practices that are relevant to me|I-need-to-the-accessibility-best-practices-that-are-relevant-to-me]]
 * [[I need to understand the difference between technical accessibility and usable accessibility|I-need-to-understand-the-difference-between-technical-accessibility-and-usable-accessibility]]
-
-
-
+* [[I need to understand why HTML is more accessible than PDF and other formats|I-need-to-understand-why-html-is-more-accessible-than-pdf-and-other-formats]]
 
 ## I need to know how to make a service or product accessible (HOW)
 
@@ -75,7 +73,6 @@
 ### I need to know how to make features of my service or product accessible (IMPLEMENTATION - CONTENT/DESIGN/CODE)
 
 * [[I need to know how to write accessible copy|I-need-to-know-how-to-write-accessible-copy]]
-* [[I need to understand why HTML is more accessible than PDF and other formats|I-need-to-understand-why-html-is-more-accessible-than-pdf-and-other-formats]]
 * [[I need to know how to create PDFs that are accessible as possible|I-need-to-know-how-to-create-pdfs-that-are-accessible-as-possible]]
 * [[I need to know what alternative formats may be requested for a service|I-need-to-know-what-alternative-formats-may-be-requested-for-a-service]]
 * [[I need to know how to get accessible formats for people using my service|I-need-to-know-how-to-get-accessible-formats-for-people-using-my-service]]
