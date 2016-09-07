@@ -2,7 +2,7 @@
 
 * [[I need to understand the legal requirement for making services accessible|I-need-to-understand-the-legal-requirement-for-making-services-accessible]]
 
-* [[I need to know what accessibility standard to follow and what level of accessibility is required|I-need-to-know-what-accessibility-standard-to-follow-and-what-level-of-accessibility-is-required]]
+* [[I need to know what accessibility standard to follow and what level of accessibility is required|I-need-to-know-what-accessibility-standard-to-follow-and-what-level-of-accessibility-is-require]]
 * [[I need to know who needs to be able to use my service for it to be considered accessible|I-need-to-know-who-needs-to-be-able-to-use-my-service-for-it-to-be-considered-accessible]]
 * [[I need to know what assistive technologies my service needs to be compatible with|I-need-to-know-what-assistive-technologies-my-service-needs-to-be-compatible-with]]
 * [[I need to know what browsers my service needs to be compatible with|I-need-to-know-what-browsers-my-service-needs-to-be-compatible-with]]
