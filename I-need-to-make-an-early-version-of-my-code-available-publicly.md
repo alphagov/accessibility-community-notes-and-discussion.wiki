@@ -1,13 +1,19 @@
 ## User need
 
-As a 
+As anyone on a team trying to make an accessible product or service
 
-I need to 
+I need to make an early version of my code available publically
 
-So that I 
+So that I can get feedback on it
 
 ## Need is met when user 
-* insert_resource
+
+* knows how to get support or information
+* knows how to find good examples and tools
+* knows how to get testing credentials for services where payment is involved
+* knows whether dummy or real data should be used 
+* knows if the system is certified as secure enough to allow testing with real data
+
 
 ## Source
 * insert_resource 
