@@ -50,7 +50,6 @@
 * [[I need to know the benefits of getting an accessibility audit|I-need-to-know-the-benefits-of-getting-an-accessibility-audit]]
 * [[I need to know how to procure an accessibility audit|I-need-to-know-how-to-procure-an-accessibility-audit]]
 * [[I need to know how to pick a supplier of accessibility audits|I-need-to-know-how-to-pick-a-supplier-of-accessibility-audits]]
-* [[I need to know how to prioritise accessibility issues that are identified by an audit|I-need-to-know-how-to-prioritise-accessibility-issues-that-are-identified-by-an-audit]]
 * [[I need to know how to fix accessibility issues that are identified by an audit|I-need-to-know-how-to-fix-accessibility-issues-that-are-identified-by-an-audit]]
 * [[I need to know the benefits of doing usability testing with people with access needs|I-need-to-know-the-benefits-of-doing-usability-testing-with-people-with-access-needs]]
 * [[I need to have an understanding of different disability access needs groups|I-need-to-have-an-understanding-of-different-disability-access-needs-groups]]
