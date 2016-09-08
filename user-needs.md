@@ -6,6 +6,7 @@
 * [[I need to know what browsers my service needs to be compatible with|I-need-to-know-what-browsers-my-service-needs-to-be-compatible-with]]
 * [[I need to know if my service needs to work without javascript and why|I-need-to-know-if-my-service-needs-to-work-without-javascript-and-why]]
 * [[I need to know that accessibility applies to desktop, mobile and off-line parts of a service|I-need-to-know-that-accessibility-applies-to-desktop-mobile-and-off-line-parts-of-a-service]]
+* [[I need to know what's needed to pass any assessment|I-need-to-know-what's-needed-to-pass-any-assessment]]
 * [[I need to know how to assess if a service is accessible|I-need-to-know-how-to-assess-if-a-service-is-accessible]]
 
 
@@ -23,7 +24,6 @@
 * [[I need to know the common barriers that people face due to poor content, design and code|I-need-to-know-the-common-barriers-that-people-face-due-to-poor-content-design-and-code]]
 * [[I need to understand what the Web Content Accessibility Guidelines are and the benefit of using them|I-need-to-understand-what-the-web-content-accessibility-guidelines-are-and-the-benefit-of-using-them]]
 * [[I need to know who is responsible for accessibility in a team|I-need-to-know-who-is-responsible-for-accessibility-in-a-team]]
-* [[I need to know what's needed to pass any assessment|I-need-to-know-what's-needed-to-pass-any-assessment]]
 * [[I need to understand the difference between technical accessibility and usable accessibility|I-need-to-understand-the-difference-between-technical-accessibility-and-usable-accessibility]]
 * [[I need to understand why HTML is more accessible than PDF and other formats|I-need-to-understand-why-html-is-more-accessible-than-pdf-and-other-formats]]
 
