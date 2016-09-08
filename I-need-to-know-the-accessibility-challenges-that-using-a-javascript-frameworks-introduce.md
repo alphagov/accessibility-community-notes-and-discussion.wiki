@@ -1,13 +1,16 @@
 ## User need
 
-As a 
+As a technical lead or developer trying to make an accessible product or service
 
-I need to 
+I need to know the accessibility implications of choosing a JavaScript framework
 
-So that I 
+So that I the service I deliver can easily be made accessible 
 
 ## Need is met when user 
-* insert_resource
+
+* knows what a JavaScript framework is
+* knows when a JavaScript framework might be used
+* knows why JavaScript frameworks such as Angular aren’t accessible by default and knows they’re hard to make accessible
 
 ## Source
 * insert_resource 
