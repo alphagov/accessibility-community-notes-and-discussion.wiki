@@ -1,13 +1,15 @@
 ## User need
 
-As a 
+As a designer on a service team
 
-I need to 
+I need to know the common barriers that people face due to poor content design and code
 
-So that I 
+So that I can build an accessible service
 
 ## Need is met when user 
-* insert_resource
+
+* knows design best practice 
+* knows the accessibility fundamentals
 
 ## Source
 * insert_resource 
