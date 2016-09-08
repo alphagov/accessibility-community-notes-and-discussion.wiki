@@ -1,13 +1,16 @@
 ## User need
 
-As a 
+As a designer
 
-I need to 
+I need to know how to consider accessibility in the early stages of designing a service
 
-So that I 
+So that I design an accessible service in an efficient way
 
 ## Need is met when user 
-* insert_resource
+
+* knows design best practice 
+* knows the accessibility fundamentals
+
 
 ## Source
 * insert_resource 
