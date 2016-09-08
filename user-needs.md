@@ -23,7 +23,6 @@
 * [[I need to know the common barriers that people face due to poor content, design and code|I-need-to-know-the-common-barriers-that-people-face-due-to-poor-content-design-and-code]]
 * [[I need to understand what the Web Content Accessibility Guidelines are and the benefit of using them|I-need-to-understand-what-the-web-content-accessibility-guidelines-are-and-the-benefit-of-using-them]]
 * [[I need to know who is responsible for accessibility in a team|I-need-to-know-who-is-responsible-for-accessibility-in-a-team]]
-* [[I need to the accessibility best practices that are relevant to me|I-need-to-the-accessibility-best-practices-that-are-relevant-to-me]]
 * [[I need to understand the difference between technical accessibility and usable accessibility|I-need-to-understand-the-difference-between-technical-accessibility-and-usable-accessibility]]
 * [[I need to understand why HTML is more accessible than PDF and other formats|I-need-to-understand-why-html-is-more-accessible-than-pdf-and-other-formats]]
 
