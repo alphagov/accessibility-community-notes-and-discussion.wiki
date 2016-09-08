@@ -1,13 +1,16 @@
 ## User need
 
-As a 
+As a designer on a service team
 
-I need to 
+I need to design an accessible product service
 
-So that I 
+So that it meets user needs and the standards
 
 ## Need is met when user 
-* insert_resource
+
+* knows design best practice 
+* knows the accessibility fundamentals
+
 
 ## Source
 * insert_resource 
