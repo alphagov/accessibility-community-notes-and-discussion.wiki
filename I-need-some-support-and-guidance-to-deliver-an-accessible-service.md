@@ -1,18 +1,20 @@
 ## User need
 
-As anyone on a service team looking for information about accessibility in the service manual
+As anyone on a service team 
 
-I need to find guidance I can trust and use
+I need to find resources and support
 
-So that I can build a good service
+So that I can build a good service that’s accessible and meets the standards
 
 ## Need is met when user 
 
-* knows that the guidance they need is in the service manual
-* knows they can trust and use the guidance
-* knows the guidance is up to date
-* knows they can find all the guidance they need
-* knows the guidance will tell me why I should make my service accessible and specifically how to do it, eg which tools or code to use
+* knows how to find case studies
+* knows who can help you, internally and externally
+* knows who can provide support and reassurance, eg when you’re doing an audit
+* knows what’s the official line and approved way of doing things
+* knows how to find guidance, face to face training and online learning
+* knows where to find the guidance so I’m not having to spend time looking everywhere
+
 
 
 ## Source
