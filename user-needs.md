@@ -6,7 +6,7 @@
 * [[I need to know what browsers my service needs to be compatible with|I-need-to-know-what-browsers-my-service-needs-to-be-compatible-with]]
 * [[I need to know if my service needs to work without javascript and why|I-need-to-know-if-my-service-needs-to-work-without-javascript-and-why]]
 * [[I need to know that accessibility applies to desktop, mobile and off-line parts of a service|I-need-to-know-that-accessibility-applies-to-desktop-mobile-and-off-line-parts-of-a-service]]
-* [[I need to know what is required to pass any assessment|I-need-to-know-what-is-required-to-pass-a-service-assessment]]
+* [[I need to know what's required to pass any assessment|I-need-to-know-what-is-required-to-pass-a-service-assessment]]
 * [[I need to know how to assess if a service is accessible|I-need-to-know-how-to-assess-if-a-service-is-accessible]]
 
 
