@@ -7,13 +7,14 @@ I need to know the legal requirement for accessibility
 So that I understand the importance of prioritising accessibility and can persuade others to treat it with the importance it requires
 
 ## Need is met when user 
-* Is aware with the Equality Act 2010
-* Knows that the Equality Act prohibits discrimination against people with a disability 
-* Knows what the Equality Act defines as a disability
-* Knows that the Equality Act 2010 covers services and employers
-* Understands what is meant by 'reasonable adjustments'
-* Knows that a website is a service
-* Knows that is generally understood that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing - but that this is not actually specified in the Equality Act
+* is aware with the Equality Act 2010
+* knows that the Equality Act prohibits discrimination against people with a disability 
+* knows what the Equality Act defines as a disability
+* knows that the Equality Act 2010 covers services and employers
+* understands what is meant by 'reasonable adjustments'
+* knows that a website is a service
+* knows that is generally understood that for a website to be considered legally accessible it will need to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing - but that this is not actually specified in the Equality Act
+* knows what I need to do, eg how does accessibility apply to my service, what standard am I following, what’s the legal requirement
 
 ## Source
 * Discovery - interviews, workshops and feedback from presentation 
