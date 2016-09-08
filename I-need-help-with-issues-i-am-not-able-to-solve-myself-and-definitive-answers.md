@@ -7,7 +7,7 @@ I need to
 So that I 
 
 ## Need is met when user 
-* insert_resource
+* knows where to seek help, guidance, support if capability in the team is not there
 
 ## Source
 * insert_resource 
