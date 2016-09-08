@@ -1,13 +1,16 @@
 ## User need
 
-As a 
+As a service manager
 
-I need to 
+I need to know how to procure accessible services from 3rd parties
 
-So that I 
+So that all parts of my service are accessible
 
 ## Need is met when user 
-* insert_resource
+
+* knows what to include in a tendering brief or contract with a 3rd party supplier
+* knows how to write an accessibility brief (or include as part of a requirements document to support a tendering process)
+
 
 ## Source
 * insert_resource 
