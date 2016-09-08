@@ -1,13 +1,15 @@
 ## User need
 
-As a 
+As a designer
 
-I need to 
+I need to consider the full range of human capabilities
 
-So that I 
+So that I design an accessible service
 
 ## Need is met when user 
-* insert_resource
+
+* knows design best practice 
+* knows the accessibility fundamentals
 
 ## Source
 * insert_resource 
