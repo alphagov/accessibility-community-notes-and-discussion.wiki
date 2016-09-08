@@ -44,7 +44,6 @@
 * [[I need to know why automated accessibility tested can't be relied upon as the only type of testing|I-need-to-know-why-automated-accessibility-tested-can-t-be-relied-upon-as-the-only-type-of-testing]]
 * [[I need to know what manual accessibility testing needs to be done and how to do it|I-need-to-know-what-manual-accessibility-testing-needs-to-be-done-and-how-to-do-it]]
 * [[I need to know how to ensure a service is compatible with assistive technologies|I-need-to-know-how-to-ensure-a-service-is-compatible-with-assistive-technologies]]
-* [[I need access to assistive technologies|I-need-access-to-assistive-technologies]]
 * [[I need to learn how to use assistive technologies|I-need-to-learn-how-to-use-assistive-technologies]]
 * [[I need to know how to test with assistive technologies|I-need-to-know-how-to-test-with-assistive-technologies]]
 * [[I need to know the benefits of getting an accessibility audit|I-need-to-know-the-benefits-of-getting-an-accessibility-audit]]
