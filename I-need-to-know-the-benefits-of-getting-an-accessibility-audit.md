@@ -36,7 +36,7 @@ So that I can plan and budget my project
 * insert_resource 
 
 ## Notes
-* insert_resource
+* [Six things you need to audit your site for accessibility](http://accessib.li/2016/04/22/how-to-do-a-site-wide-accessibility-audit/)
 
 ### Resources
 * insert_resource
