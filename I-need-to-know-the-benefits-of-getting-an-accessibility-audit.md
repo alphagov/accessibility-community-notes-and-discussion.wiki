@@ -29,14 +29,12 @@ So that I can plan and budget my project
 * knows that if the service has sensitive information, they have to seek permission and use masked/anonymised but realistic data
 * knows the costs of an audit, so that they can plan budgets accordingly
 
-
-
-
 ## Source
 * insert_resource 
 
 ## Notes
-* [Six things you need to audit your site for accessibility](http://accessib.li/2016/04/22/how-to-do-a-site-wide-accessibility-audit/)
+* insert_resource
 
 ### Resources
-* insert_resource
+* [Six things you need to audit your site for accessibility](http://accessib.li/2016/04/22/how-to-do-a-site-wide-accessibility-audit/)
+
