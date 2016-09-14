@@ -23,4 +23,4 @@ So that I can be sure that I'm reaching the right level of accessibility
 * insert_resource
 
 ### Resources
-* insert_resource
+* [Australian DTO Digital Service Standard: 9. Make it accessible](https://www.dto.gov.au/standard/9-make-it-accessible/)
