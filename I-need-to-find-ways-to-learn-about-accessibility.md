@@ -10,7 +10,7 @@ So that I can develop a good understanding of accessibility and deliver accessib
 * knows where they can find good resources to learn more about accessibility
 
 ## Source
-* insert_resource 
+* Discovery - interviews and workshops 
 
 ## Notes
 ### Newsletters
