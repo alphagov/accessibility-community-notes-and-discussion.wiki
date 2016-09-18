@@ -7,7 +7,7 @@ I need to find ways to learn about accessibility
 So that I can develop a good understanding of accessibility and deliver accessible services
 
 ## Need is met when user 
-* knows where they can find good resources to learn more about accessibility
+* knows where to find good resources to learn more about accessibility
 
 ## Source
 * Discovery - interviews and workshops 
