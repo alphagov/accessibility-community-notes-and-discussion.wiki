@@ -13,7 +13,29 @@ So that I can develop a good understanding of accessibility and deliver accessib
 * insert_resource 
 
 ## Notes
-* insert_resource
+### Newsletters
+* Accessibility Weekly
+* Webdev Newsletter
+
+### Websites
+* WebAim
+* Web Accessibility Initiative (WAI): Getting Started with Web Accessibility
+* [The A11Y Project](http://a11yproject.com/)
+* The Paciello Group Blog
+
+### Books
+* A web for everyone
+* Just Ask: Integrating Accessibility Throughout Design (free online)
+* Inclusive Design Patterns: Coding Accessibility Into Web Design
+
+### Online Events (videos)
+* Accessibility Summit
+* Inclusive Design 24
+
+
+Online training and courses (paid)
+Deque University
+Access IQ: Professional Resources
 
 ### Resources
 * insert_resource
