@@ -8,8 +8,7 @@
 * [[I need to know that accessibility applies to desktop, mobile and off-line parts of a service|I-need-to-know-that-accessibility-applies-to-desktop-mobile-and-off-line-parts-of-a-service]]
 * [[I need to know what's needed to pass any assessment|I-need-to-know-what's-needed-to-pass-any-assessment]]
 * [[I need to know how to assess if a service is accessible|I-need-to-know-how-to-assess-if-a-service-is-accessible]]
-
-
+* [[I need to find ways to learn about accessibility|I-need-to-find-ways-to-learn-about-accessibility]]
 
 ## I need to have a good understanding of accessibility fundamentals (AWARENESS)
 * [[I need to understand what accessibility is|I-need-to-understand-what-accessibility-is]]
