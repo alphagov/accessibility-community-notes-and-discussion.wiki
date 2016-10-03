@@ -13,7 +13,7 @@ So that I
 * insert_resource 
 
 ## Notes
-* insert_resource
+Leonie has created a first draft - [Why our services are accessible](https://github.com/alphagov/accessibility-guidance/blob/master/why.md)
 
 ### Resources
-* insert_resource
+* [Manifesto for Accessible User Experience](https://accessibleux.org/manifesto-for-accessible-user-experience/)
