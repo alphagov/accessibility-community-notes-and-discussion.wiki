@@ -1,6 +1,7 @@
 ## I need to know what I am required to do for accessibility (STANDARD)
 
-1 [[I need to know the legal requirement for accessibility|I-need-to-know-the-legal-requirement-for-accessibility]]
+1 [[I need to know the legal requirement for accessibility|I-need-to-know-the-legal-requirement-for-accessibility]]   
+
 2 [[I need to know who needs to be able to use my service for it to be considered accessible|I-need-to-know-who-needs-to-be-able-to-use-my-service-for-it-to-be-considered-accessible]]
 3 [[I need to know what assistive technologies my service needs to be compatible with|I-need-to-know-what-assistive-technologies-my-service-needs-to-be-compatible-with]]
 4 [[I need to know what browsers my service needs to be compatible with|I-need-to-know-what-browsers-my-service-needs-to-be-compatible-with]]
