@@ -16,4 +16,5 @@ So that I
 * insert_resource
 
 ### Resources
-* insert_resource
+* [W3C's Accessibility tutorials page on tables](https://www.w3.org/WAI/tutorials/tables/)
+* [David MacDonald's table scope attribute screen reader tests](http://davidmacd.com/blog/csun/files/test-scope-tables.html)
