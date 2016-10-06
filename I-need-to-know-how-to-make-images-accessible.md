@@ -14,21 +14,21 @@ So that I do not accidentally create  barriers for an users
 * Question in the Google Group [Alternative text for images](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!searchin/accessibility-community/images%7Csort:relevance/accessibility-community/bfG9HVpSv3c/NR66hICaAgAJ)
 
 ## Notes
-* 
+*
 
-### Resources
-#### GDS
+## Resources
+### GDS
 * [Images - Content design: planning, writing and managing](https://www.gov.uk/guidance/content-design/image-copyright-standards-for-gov-uk)
 * [Images and videos - How to publish on GOV.UK](https://www.gov.uk/guidance/how-to-publish-on-gov-uk/images-and-videos)
 
-#### Articles
+### Articles
 * [Alternative Text and Images](https://bitsofco.de/alternative-text-and-images/)
 * [WebAIM:Alternative Text](http://webaim.org/techniques/alttext/)
 * [WebAIM: Accessible Images](http://webaim.org/techniques/images/)
 * [David MacDonald : When can a web author use null alt text ](http://davidmacd.com/blog/what-is-pure-decoration-alt-text-in-wcag.html)
 * [When is an alternative enough of an alternative and who decides?](http://unobfuscated.blogspot.co.uk/2015/01/when-is-alternative-enough-of.html)
 
-#### W3C
+### W3C
 * [HTML5: Techniques for providing useful text alternatives](http://w3c.github.io/alt-techniques/)
 * [WAI Web Accessibility Tutorials: Images](https://www.w3.org/WAI/tutorials/images/)
 * [How to Meet WCAG 2.0 - Text alternatives](https://www.w3.org/WAI/WCAG20/quickref/#text-equiv)
