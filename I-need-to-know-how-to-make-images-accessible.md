@@ -1,10 +1,10 @@
 ## User need
 
-As a 
+As a content design, designer or developer 
 
-I need to 
+I need to know how to make images accessible 
 
-So that I 
+So that I do not accidentally create  barriers for an users 
 
 ## Need is met when user 
 * insert_resource
