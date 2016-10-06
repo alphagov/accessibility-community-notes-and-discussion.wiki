@@ -14,7 +14,7 @@ So that I do not accidentally create  barriers for an users
 * Question in the Google Group [Alternative text for images](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!searchin/accessibility-community/images%7Csort:relevance/accessibility-community/bfG9HVpSv3c/NR66hICaAgAJ)
 
 ## Notes
-*
+todo
 
 ## Resources
 ### GDS
