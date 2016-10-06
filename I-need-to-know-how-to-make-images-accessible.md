@@ -7,7 +7,7 @@ I need to know how to make images accessible
 So that I do not accidentally create  barriers for an users 
 
 ## Need is met when user 
-* insert_resource
+todo
 
 ## Source
 * A few questions from GDS content designers 
