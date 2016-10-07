@@ -2,7 +2,6 @@
 
 1.1 [[I need to know the legal requirement for accessibility|I-need-to-know-the-legal-requirement-for-accessibility]]    
 1.2 [[I need to know who needs to be able to use my service for it to be considered accessible|I-need-to-know-who-needs-to-be-able-to-use-my-service-for-it-to-be-considered-accessible]] 
-
 1.3 [[I need to know what's needed to pass any assessment|I-need-to-know-what's-needed-to-pass-any-assessment]]   
 1.4 [[I need to know how to assess if a service is accessible|I-need-to-know-how-to-assess-if-a-service-is-accessible]]   
 
