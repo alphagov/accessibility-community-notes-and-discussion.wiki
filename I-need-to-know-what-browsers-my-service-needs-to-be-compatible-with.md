@@ -1,0 +1,1 @@
+As a team member testing a service I need to know what browsers my service needs to be compatible with so I can pass the service standard.
