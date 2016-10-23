@@ -28,6 +28,10 @@ todo
 * [David MacDonald : When can a web author use null alt text ](http://davidmacd.com/blog/what-is-pure-decoration-alt-text-in-wcag.html)
 * [When is an alternative enough of an alternative and who decides?](http://unobfuscated.blogspot.co.uk/2015/01/when-is-alternative-enough-of.html)
 
+### Decision Trees
+* [W3C: An alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/)
+* [Text alternatives – a decision tree](http://4syllables.com.au/articles/text-alternatives-decision-tree/)
+
 ### W3C
 * [HTML5: Techniques for providing useful text alternatives](http://w3c.github.io/alt-techniques/)
 * [WAI Web Accessibility Tutorials: Images](https://www.w3.org/WAI/tutorials/images/)
