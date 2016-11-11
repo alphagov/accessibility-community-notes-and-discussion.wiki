@@ -16,4 +16,4 @@ So that I
 * insert_resource
 
 ### Resources
-* insert_resource
+* [Yes, you can make YouTube video accessible... here's how!](http://designedgecanada.com/blogs/yes-you-can-make-youtube-video-accessible-here-is-how/)
