@@ -9,6 +9,7 @@
 
 ### NVDA
 * [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
+* [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows)
 * [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
 
 ### VoiceOver
