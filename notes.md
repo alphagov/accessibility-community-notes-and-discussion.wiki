@@ -21,6 +21,7 @@
 * [[Heuristic evaluation|heuristic-evaluation]]
 * [[Design Walkthroughs|design-Walkthrough]]
 * [[Following guidelines|following-guidelines]]
+* [[Code validation|code-validation]]
 * [[Accessibility evaluation tools|accessibility-evaluation-tools]]
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
