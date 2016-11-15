@@ -3,31 +3,36 @@
 ### Disability
 
 * There are 9.4 million disabled people in England, accounting for 18 per cent of the population - Census 2011
+* There are 11 million disabled people in the UK
 * The prevalence rate of disability rises with age − around 1 in 20 children are disabled, compared to around 1 in 5 working age adults, and almost 1 in 2 people over state pension age - Office for Disability Issues updated Department for Work and Pensions estimates based on Family Resources survey 2009/10
 * There are about 770,000 children age under 16 in the UK with a disability,  6 per cent of the child population - Papworth Trust Disability Facts and Figures 2010
+* 45.9 per cent of working age disabled people are economically inactive. This figure is 2.5 times higher than that of non-disabled people (17.8 per cent) - Annual population survey March 2012
+* Disabled adults are twice as likely to have no formal qualifications as non-disabled adults, 26 per cent and 12 per cent respectively - ONS measuring national wellbeing – education and skills 2012
+* 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
+
 
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
 * In the UK, there are almost 2 million people living with sight loss. Of these, around 360,000 are registered as blind or partially sighted. - [NHS](http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx)
 
-
-
+## Hearing
 * There are more than 11 million people in the UK with some form of hearing loss, or one in six of the population - Action on Hearing Loss
-* About 985,000 people in England have a learning disability (2 per cent of the population) -  2010: Key facts about disability
-* 1 in 4 British adults experience at least one diagnosable mental health problem in any one-year, and one in six experiences this at any given time - The Office for National Statistics Psychiatric Morbidity report 2001
-* 45.9 per cent of working age disabled people are economically inactive. This figure is 2.5 times higher than that of non-disabled people (17.8 per cent) - Annual population survey March 2012
-* Disabled adults are twice as likely to have no formal qualifications as non-disabled adults, 26 per cent and 12 per cent respectively - ONS measuring national wellbeing – education and skills 2012
-* 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
-
-## Without sources
-* There are 11 million disabled people in the UK
 * There are 9 million people in the UK recognised as Deaf or hard of hearing
+
+## Cognitive
+* About 985,000 people in England have a learning disability (2 per cent of the population) -  2010: Key facts about disability
+
+## Physical
 * There are 577,000 people in the UK receive benefits as a result of having problems with mobility.
 * There are around 1.2 million wheelchair users in the UK, roughly 2 per cent of UK population 
-* 1 in 4 British adults experience at least one diagnosable mental health problem in any one-year, and one in six experiences this at any given time 
+
+## Mental Health
+* 1 in 4 British adults experience at least one diagnosable mental health problem in any one-year, and one in six experiences this at any given time - The Office for National Statistics Psychiatric Morbidity report 2001
+
+## Civil Service
+* Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015]
 * DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff
-* 9% of civil servants have a disability
-* Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
+(https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
 
 ## Resources
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
