@@ -29,17 +29,16 @@
 
 ## Best practice by impairment
 
-### [Vision](vision)
+### [[Vision|vision]]
 
 * [[Colour blindness|colour-blindness]]
 * [[Low Vision|low-vision]]
 * [[Blind|blind]]
 
-### [Hearing](hearing)
-
+### [[Hearing|hearing]]
 * [[Deaf or hard of hearing|Deaf-or-hard-of-hearing]]
 
-### [Cognition](cognition)
+### [[Cognition|cognition]]
 
 * [[Dyslexia|dyslexia]]
 * [[Autistic spectrum|autistic-spectrum]]
