@@ -1,0 +1,15 @@
+## Resources
+* [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
+
+### JAWS
+* [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
+
+### NVDA
+* [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
+* [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
+
+### VoiceOver
+* [Apple: VoiceOver commands and gestures](https://www.apple.com/voiceover/info/guide/_1131.html)
+* [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)](https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility)
+* [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
+* [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
