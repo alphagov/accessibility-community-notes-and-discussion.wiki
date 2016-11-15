@@ -20,7 +20,7 @@
 * [[Contextual research|contextual-research]]
 * [[Heuristic evaluation|heuristic-evaluation]]
 * [[Cognitive walkthrough|cognitive-walkthrough]]
-* [[Following guidelines|following-guidelines]]
+* [[Follow accessibility guidelines|follow-accessibility-guidelines]]
 * [[Code validation|code-validation]]
 * [[Automated accessibility testing|automated-accessibility-testing]]
 * [[Manual accessibility testing|manual-accessibility-testing]]
