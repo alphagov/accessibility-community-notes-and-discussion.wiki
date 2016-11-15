@@ -2,4 +2,9 @@
 
 If you exclude anyone from using your service based on disability, you may be in breach of the Equality Act 2010.
 
-Websites and web tools that are designed for people with a broad range of abilities benefit everyone, including people without disabilities. 
+Websites and services that are designed for people with a broad range of abilities benefit everyone, including people without disabilities. 
+
+Accessible web products can be used by a much wider audience than inaccessible web products, opening products up to the widest pool of potential users/customers.
+
+Improved Search Engine Optimisation resulting in increased audience numbers - captions and text alternatives for images.
+
