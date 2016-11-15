@@ -1,3 +1,12 @@
+Online accessibility means that disabled people can use online services. More specifically, this means that they can perceive, understand, navigate, and interact with, and contribute to, the Web. Making services accessible also benefits others, including older people with changing abilities due to aging.
+
+Accessibility encompasses all disabilities that affect access to the Web, including: 
+* Visual - blindness, partially sighted, colour blind 
+* Auditory - Deaf, deafened, hard of hearing, deaf-blind 
+* Physical – reduced dexterity, amputation, tremors
+* Speech – muteness, speech disorders
+* Cognitive and neurological disabilities – Autism, learning disabilities (dyslexia), epilepsy (seizure disorders), MS
+
 Accessibility is about ensuring that people with impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
 
 ## People that can not distinguish colours can understand all information
