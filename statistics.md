@@ -27,8 +27,7 @@
 
 ### Civil Service
 * Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015]
-* DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff
-(https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
+* DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff - [ONS - Civil Service Statistics: 2015](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
 
 ### Economic
 * 45.9 per cent of working age disabled people are economically inactive. This figure is 2.5 times higher than that of non-disabled people (17.8 per cent) - Annual population survey March 2012
