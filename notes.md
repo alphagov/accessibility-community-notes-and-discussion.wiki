@@ -43,7 +43,7 @@
 * [[Dyslexia|dyslexia]]
 * [[Autistic spectrum|autistic-spectrum]]
 
-### [Physical](physical)
+### [Physical/Motor](physical)
 
 * [[Physical or motor disabilities|motor-disabilities]]
 * [[Speech impairments]]
