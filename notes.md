@@ -23,7 +23,7 @@
 * [[Following guidelines|following-guidelines]]
 * [[Code validation|code-validation]]
 * [[Accessibility evaluation tools|accessibility-evaluation-tools]]
-* [[Manual conformity testing|manual-conformity-testing]]
+* [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
 * [[Informal review|informal-review]]
 * [[Accessibility audit (Standards Review)|accessibility-audit]]
