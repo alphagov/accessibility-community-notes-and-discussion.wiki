@@ -21,6 +21,7 @@
 ### Online training (free)
 * [egghead.io: Start Building Accessible Web Applications Today](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
+
 ### Online training and courses (paid)
 * [Deque University](https://dequeuniversity.com/)
 * [Access IQ: Professional Resources](http://www.accessiq.org/professional-resources)
