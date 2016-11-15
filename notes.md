@@ -28,24 +28,25 @@
 
 ## Best practice by impairment
 
-### Vision
+### [Vision](vision)
 
 * [[Colour blindness|colour-blindness]]
 * [[Low Vision|low-vision]]
 * [[Blind|blind]]
 
-### Hearing
+### [Hearing](hearing)
 
 * [[Deaf or hard of hearing|Deaf-or-hard-of-hearing]]
 
-### Cognitive
+### [Cognition](cognition)
 
 * [[Dyslexia|dyslexia]]
 * [[Autistic spectrum|autistic-spectrum]]
 
-### Motor
+### [Physical](physical)
 
 * [[Physical or motor disabilities|motor-disabilities]]
+* [[Speech impairments]]
 
 ## Assistive Technologies
 * [[Overview: input and output|]]
