@@ -1,5 +1,6 @@
 ## Resources
 * [Introduction to Screen Readers (VIDEO)](https://www.youtube.com/watch?v=hq5FNvyWGF4&list=PLuh-XJvxFVuLHKARuPWKxdyGwgb15r1G3)
+* [Forms: Label and Title (VIDEO)](https://dotsub.com/view/9787ebec-941f-4e04-a5dc-f6ed7fde7247) - a demonstration of the issues for a screenreader user when completing a form that isn’t coded correctly
 * [iPhone, iPad and Apple VoiceOver (VIDEO)](https://dotsub.com/view/baadbaf9-cf33-4d37-9536-fd11d632370b)
 * [Refreshable Braille and the Web (VIDEO)](http://www.dingoaccess.com/accessibility/refreshable-braille-and-the-web/)
 * [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
