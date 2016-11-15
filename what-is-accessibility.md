@@ -77,6 +77,6 @@ For example, people that are dyslexic (10% of population) and people on the auti
 ##Resources
 
 ### Videos
+* [CAB: An Introduction to Digital Accessibility](https://vimeo.com/127940467)
 * [AbilityNet: Accessibility - What does it all mean?](https://www.youtube.com/watch?v=EfohnZcmt-c&feature=youtu.be)
 * [Everyone is different!](https://www.youtube.com/watch?v=WL1GMBbz9OM)
-* [An Introduction to Digital Accessibility](https://vimeo.com/127940467)
