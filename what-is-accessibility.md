@@ -1,3 +1,5 @@
+Usability of a product, service, environment or facility by people within the widest range of capabilities.
+
 Online accessibility means that disabled people can use online services. More specifically, this means that they can perceive, understand, navigate, and interact with, and contribute to, the Web. Making services accessible also benefits others, including older people with changing abilities due to aging.
 
 Accessibility encompasses all disabilities that affect access to the Web, including: 
