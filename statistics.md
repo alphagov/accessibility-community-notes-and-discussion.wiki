@@ -18,6 +18,7 @@
 * 1 in 4 British adults experience at least one diagnosable mental health problem in any one-year, and one in six experiences this at any given time 
 * DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff
 * 9% of civil servants have a disability
+* Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
 
 ## Resources
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
