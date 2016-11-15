@@ -48,3 +48,10 @@
 
 ## Procurement
 * [[Procurement resources|procurement]]
+
+## Approaches
+* [Heuristic evaluation|heuristic-evaluation]
+* [Automated tools|automated-tools]
+* [Manual inspection|manual-inspection]
+* [Accessibility audit|accessibility-audit]
+* [Usability testing|usability-testing]
