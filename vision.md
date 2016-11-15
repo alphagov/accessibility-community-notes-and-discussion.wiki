@@ -1,0 +1,8 @@
+In the UK, there are almost 2 million people living with sight loss. Of these, around 360,000 are registered as blind or partially sighted.
+
+If your vision has deteriorated to a certain level, you may choose to register as visually impaired. Depending on the severity of your vision loss you'll either be registered as sight impaired (previously "partially sighted") or severely sight impaired (previously "blind").
+
+Your eye specialist (ophthalmologist) will measure your visual acuity (ability to see detail at a distance) and your field of vision (how much you can see from the side of your eye when looking straight ahead).
+These measurements will help your ophthalmologist determine whether you’re eligible to be certified as sight impaired or severely sight impaired. If you are, they will complete an official certificate with the results of your eye examination.
+
+http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx
