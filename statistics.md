@@ -20,5 +20,5 @@
 * 9% of civil servants have a disability
 
 ## Resources
-* [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS of stats!
+* [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
 * [English Federation of Disability Sport: Facts and statistics](http://www.efds.co.uk/how-we-help/fact-and-statistics)
