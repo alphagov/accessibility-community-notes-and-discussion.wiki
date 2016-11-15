@@ -1,4 +1,5 @@
 ## Resources
+* [Introduction to Screen Readers](https://www.youtube.com/watch?v=hq5FNvyWGF4&list=PLuh-XJvxFVuLHKARuPWKxdyGwgb15r1G3)
 * [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
 
 ### JAWS
