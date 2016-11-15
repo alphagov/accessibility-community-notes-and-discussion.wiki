@@ -7,6 +7,7 @@
 * [[Culture and practice|culture-and-practice]]
 * [[Accessibility Principles|accessibility-principles]]
 * [[Example of principles and standards|principles-and-standards]]
+* [[Resources|resources]]
 
 ## Best practice by aspect
 * [[Accessible Content|accessible-content]]
