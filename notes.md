@@ -21,7 +21,7 @@
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
 * [[Informal review|informal-review]]
-* [[Accessibility audit|accessibility-audit]]
+* [[Accessibility audit (Standards Review)|accessibility-audit]]
 * [[Usability testing|usability-testing]]
 * [[User feedback|user-feedback]]
 
