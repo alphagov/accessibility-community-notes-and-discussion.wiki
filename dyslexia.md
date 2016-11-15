@@ -1,0 +1,33 @@
+## About
+
+Dyslexia is a hidden disability thought to affect around 10% of the population, 4% severely.
+
+## Designing for users with 
+### Do
+* use images and diagrams to support text
+* align text to the left and keep a consistent layout
+* consider producing materials in other formats (for example, audio and video)
+* keep content short, clear and simple
+* let users change the contrast between background and text
+
+### Don't
+* use large blocks of heavy text
+* underline words, use italics or write capitals
+* force users to remember things from previous pages - give reminders and prompts
+* rely on accurate spelling - use autocorrect or provide suggestions
+* put too much information in one place
+
+Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://github.com/UKHomeOffice/posters/blob/master/accessibility/dyslexia.pdf)
+
+## Related Resources
+* [How to Design for Dyslexia](http://blog.usabilla.com/how-to-design-for-dyslexia/)
+* [Designing to Aid Reading with Dyslexia](http://www.sfcgeorge.co.uk/posts/2015/06/29/designing-to-aid-reading-with-dyslexia)
+* [BDA Dyslexia Style Guide'](http://www.bdadyslexia.org.uk/common/ckeditor/filemanager/userfiles/About_Us/policies/Dyslexia_Style_Guide.pdf)
+* [Good Fonts for Dyslexia (PDF download)](http://www.taln.upf.edu/system/files/biblio_files/assets2013.pdf)
+* [The W3C Gap Analysis: Cognitive and Learning Disabilities - Dyslexia](https://w3c.github.io/wcag/coga/gap-analysis.html#dyslexia)
+* [Typography and dyslexia](http://bigelowandholmes.typepad.com/bigelow-holmes/2014/11/typography-dyslexia.html)
+* [About Dyslexia](http://www.dyslexia.com/about-dyslexia/)
+
+## Organisations
+* [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
+* [London Adult Dyslexia Support Group](http://www.londonadultdyslexia.org.uk/)
