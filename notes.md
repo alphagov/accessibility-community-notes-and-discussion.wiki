@@ -17,7 +17,7 @@
 ## Accessibility evaluation and approaches
 * [[Heuristic evaluation|heuristic-evaluation]]
 * [[Design Walkthroughs|design-Walkthrough]]
-* [[Automated tools|automated-tools]]
+* [[Accessibility evaluation tools|accessibility-evaluation-tools]]
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
 * [[Informal review|informal-review]]
