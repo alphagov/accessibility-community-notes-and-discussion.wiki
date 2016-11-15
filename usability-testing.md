@@ -1,0 +1,3 @@
+Usability testing provides quantitative and qualitative data from real users performing real tasks with a product. Usability professionals can evaluate some aspects of accessibility by using standard usability testing protocols, with a few modifications for including participants with disabilities. While usability testing is useful for learning how people use your products and assessing the usability of accessibility solutions, it does not evaluate conformance to accessibility standards.
+
+For more: http://uiaccess.com/accessucd/ut.html
