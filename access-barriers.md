@@ -88,3 +88,6 @@
 * Form has phone field that is mandatory
 * User not able to specify preferred communication channel
 * Only telephone available - no text alternative such as email, web chat, or SMS
+
+## Resources
+* [WAI: Diversity of Web Users](https://www.w3.org/WAI/intro/people-use-web/diversity) - includes examples of barriers for different disabilities
