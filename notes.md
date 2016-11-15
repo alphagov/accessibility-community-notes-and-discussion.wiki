@@ -25,7 +25,7 @@
 * [[Accessibility evaluation tools|accessibility-evaluation-tools]]
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
-* [[Informal review|informal-review]]
+* [[Expert review|expert-review]]
 * [[Accessibility audit (Standards Review)|accessibility-audit]]
 * [[Usability testing|usability-testing]]
 * [[User feedback|user-feedback]]
