@@ -1,11 +1,11 @@
 There are 9.4 million disabled people in England, accounting for 18 per cent of the population
-- Census 2011
+ - Census 2011
 
 The prevalence rate of disability rises with age − around 1 in 20 children are disabled, compared to around 1 in 5 working age adults, and almost 1 in 2 people over state pension age.
-- Office for Disability Issues updated Department for Work and Pensions estimates based on Family Resources survey 2009/10
+ - Office for Disability Issues updated Department for Work and Pensions estimates based on Family Resources survey 2009/10
 
-
-
+There are 1.86 million people in the UK with sight loss
+ - RNIB Sight Loss UK 2012 report
 
 
 * There are 11 million disabled people in the UK
