@@ -1,3 +1,5 @@
+Colour blindness includes difficulty distinguishing between colours such as between red and green, or between yellow and blue, and sometimes inability to perceive any colour.
+
 
 It’s estimated that around 1 in 12 men (8%) and 1 in 200 women have some form of colour blindness. In the UK this means that there are approximately 2.7 million people affected, a considerable amount of the population, but they are often forgotten when it comes to designing websites and user interfaces.
 
