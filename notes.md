@@ -19,7 +19,7 @@
 * [[Ethnographic research|ethnographic-research]]
 * [[Contextual research|contextual-research]]
 * [[Heuristic evaluation|heuristic-evaluation]]
-* [[Design Walkthroughs|design-Walkthrough]]
+* [[Cognitive walkthrough|cognitive-walkthrough]]
 * [[Following guidelines|following-guidelines]]
 * [[Code validation|code-validation]]
 * [[Automated accessibility testing|automated-accessibility-testing]]
