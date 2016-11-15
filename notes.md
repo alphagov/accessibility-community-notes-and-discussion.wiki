@@ -1,5 +1,6 @@
 * [[What is accessibility?|what-is-accessibility]]
 * [[Disability and impairments|disability-and-impairments]]
+* [[Statistics|statistics]]
 * [[Technical Accessibility - wcag|technical-accessibility]]
 * [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
