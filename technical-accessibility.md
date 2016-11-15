@@ -5,6 +5,8 @@ In order to make this work the interface has to validate, comply with standards,
 
 http://www.funka.com/en/we-offer/audits/technical-accessibility/
 
+Is it technically possible for users to access the information or perform the steps needed to accomplish the task?
+
 ## Resources
 * [WCAG is not scary anymore - A progressive approach to Website Accessibility](https://www.linkedin.com/pulse/wcag-scary-anymore-progressive-approach-website-herin-hentry)
 * [WebAIM's WCAG 2.0 Checklist](http://webaim.org/standards/wcag/checklist)
