@@ -15,11 +15,12 @@
 * [[Accessible Design|accessible-design]]
 * [[Accessible Code|accessible-code]]
 
-## Accessibility evaluation and approaches
+## Accessibility approaches and evaluation
 * [[Ethnographic research|ethnographic-research]]
 * [[Contextual research|contextual-research]]
 * [[Heuristic evaluation|heuristic-evaluation]]
 * [[Design Walkthroughs|design-Walkthrough]]
+* [[Following standards|following-standards]]
 * [[Accessibility evaluation tools|accessibility-evaluation-tools]]
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
