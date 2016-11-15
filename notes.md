@@ -20,7 +20,7 @@
 * [[Contextual research|contextual-research]]
 * [[Heuristic evaluation|heuristic-evaluation]]
 * [[Design Walkthroughs|design-Walkthrough]]
-* [[Following standards|following-standards]]
+* [[Following guidelines|following-guidelines]]
 * [[Accessibility evaluation tools|accessibility-evaluation-tools]]
 * [[Manual inspection|manual-inspection]]
 * [[Assistive technology compatibility|assistive -technology-compatibility]]
