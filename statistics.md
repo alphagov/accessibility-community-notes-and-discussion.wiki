@@ -6,10 +6,6 @@
 * There are 11 million disabled people in the UK
 * The prevalence rate of disability rises with age − around 1 in 20 children are disabled, compared to around 1 in 5 working age adults, and almost 1 in 2 people over state pension age - Office for Disability Issues updated Department for Work and Pensions estimates based on Family Resources survey 2009/10
 * There are about 770,000 children age under 16 in the UK with a disability,  6 per cent of the child population - Papworth Trust Disability Facts and Figures 2010
-* 45.9 per cent of working age disabled people are economically inactive. This figure is 2.5 times higher than that of non-disabled people (17.8 per cent) - Annual population survey March 2012
-* Disabled adults are twice as likely to have no formal qualifications as non-disabled adults, 26 per cent and 12 per cent respectively - ONS measuring national wellbeing – education and skills 2012
-* 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
-
 
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
@@ -33,6 +29,11 @@
 * Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015]
 * DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff
 (https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
+
+### Economic
+* 45.9 per cent of working age disabled people are economically inactive. This figure is 2.5 times higher than that of non-disabled people (17.8 per cent) - Annual population survey March 2012
+* Disabled adults are twice as likely to have no formal qualifications as non-disabled adults, 26 per cent and 12 per cent respectively - ONS measuring national wellbeing – education and skills 2012
+* 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
 
 ## Resources
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
