@@ -1,6 +1,7 @@
 ## Resources
-* [Introduction to Screen Readers](https://www.youtube.com/watch?v=hq5FNvyWGF4&list=PLuh-XJvxFVuLHKARuPWKxdyGwgb15r1G3)
-* [iPhone, iPad and Apple VoiceOver](https://dotsub.com/view/baadbaf9-cf33-4d37-9536-fd11d632370b)
+* [Introduction to Screen Readers (VIDEO)](https://www.youtube.com/watch?v=hq5FNvyWGF4&list=PLuh-XJvxFVuLHKARuPWKxdyGwgb15r1G3)
+* [iPhone, iPad and Apple VoiceOver (VIDEO)](https://dotsub.com/view/baadbaf9-cf33-4d37-9536-fd11d632370b)
+* [Refreshable Braille and the Web (VIDEO)](http://www.dingoaccess.com/accessibility/refreshable-braille-and-the-web/)
 * [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
 
 ### JAWS
