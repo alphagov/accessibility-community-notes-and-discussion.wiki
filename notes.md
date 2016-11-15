@@ -53,7 +53,7 @@
 ### Speech
 * [[Speech impairments]]
 
-## Assistive Technologies
+## [[Assistive Technologies|assistive-technologies]]
 * [[Overview: input and output|]]
 * [[Browser customisation|]]
 * [[Screen Magnification|]]
