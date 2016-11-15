@@ -15,21 +15,21 @@
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
 * In the UK, there are almost 2 million people living with sight loss. Of these, around 360,000 are registered as blind or partially sighted. - [NHS](http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx)
 
-## Hearing
+### Hearing
 * There are more than 11 million people in the UK with some form of hearing loss, or one in six of the population - Action on Hearing Loss
 * There are 9 million people in the UK recognised as Deaf or hard of hearing
 
-## Cognitive
+### Cognitive
 * About 985,000 people in England have a learning disability (2 per cent of the population) -  2010: Key facts about disability
 
-## Physical
+### Physical
 * There are 577,000 people in the UK receive benefits as a result of having problems with mobility.
 * There are around 1.2 million wheelchair users in the UK, roughly 2 per cent of UK population 
 
-## Mental Health
+### Mental Health
 * 1 in 4 British adults experience at least one diagnosable mental health problem in any one-year, and one in six experiences this at any given time - The Office for National Statistics Psychiatric Morbidity report 2001
 
-## Civil Service
+### Civil Service
 * Of those Civil Servants who declared their disability status, 8.9% were disabled - [Civil Service Statistics: 2015]
 * DWP have over 9000 members of staff with accessibility needs, which roughly 10% of all staff
 (https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/publicsectorpersonnel/bulletins/civilservicestatistics/2015-10-08)
