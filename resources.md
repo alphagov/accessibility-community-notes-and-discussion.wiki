@@ -1,7 +1,9 @@
 ## Notes
-### Newsletters
-* [Accessibility Weekly](http://us11.campaign-archive2.com/?u=884d5f16016183c67252bd18c&id=76dabfe32c&e=1beeaa2b9e)
-* [Webdev Newsletter](https://groups.google.com/a/d.umn.edu/forum/?hl=en#!forum/webdev)
+
+### Books
+* [A web for everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/)
+* [Just Ask: Integrating Accessibility Throughout Design (free online)](http://uiaccess.com/accessucd/)
+* [Inclusive Design Patterns: Coding Accessibility Into Web Design](https://www.smashingmagazine.com/2016/06/inclusive-design-patterns/)
 
 ### Websites
 * [WebAim](http://webaim.org/)
@@ -9,10 +11,9 @@
 * [The A11Y Project](http://a11yproject.com/)
 * [The Paciello Group Blog](https://www.paciellogroup.com/blog/)
 
-### Books
-* [A web for everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/)
-* [Just Ask: Integrating Accessibility Throughout Design (free online)](http://uiaccess.com/accessucd/)
-* [Inclusive Design Patterns: Coding Accessibility Into Web Design](https://www.smashingmagazine.com/2016/06/inclusive-design-patterns/)
+### Newsletters
+* [Accessibility Weekly](http://us11.campaign-archive2.com/?u=884d5f16016183c67252bd18c&id=76dabfe32c&e=1beeaa2b9e)
+* [Webdev Newsletter](https://groups.google.com/a/d.umn.edu/forum/?hl=en#!forum/webdev)
 
 ### Online Events (videos)
 * [Inclusive Design 24](http://www.inclusivedesign24.org/)
