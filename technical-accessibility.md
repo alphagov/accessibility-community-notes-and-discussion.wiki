@@ -7,8 +7,11 @@ http://www.funka.com/en/we-offer/audits/technical-accessibility/
 
 Is it technically possible for users to access the information or perform the steps needed to accomplish the task?
 
+[Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG20/) considered to be the de facto standard for accessible web design world wide.
+
 Technical accessibility does not guarantee people with disabilities equivalent access
 to people without disabilities.
+
 
 ## Resources
 * [WCAG is not scary anymore - A progressive approach to Website Accessibility](https://www.linkedin.com/pulse/wcag-scary-anymore-progressive-approach-website-herin-hentry)
