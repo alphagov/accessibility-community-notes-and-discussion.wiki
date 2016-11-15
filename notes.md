@@ -15,7 +15,7 @@
 * [[Accessible Design|accessible-design]]
 * [[Accessible Code|accessible-code]]
 
-## Accessibility approaches and evaluation
+## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
 * [[Contextual research|contextual-research]]
 * [[Heuristic evaluation|heuristic-evaluation]]
