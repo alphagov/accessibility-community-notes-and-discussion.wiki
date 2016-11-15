@@ -43,9 +43,11 @@
 * [[Dyslexia|dyslexia]]
 * [[Autistic spectrum|autistic-spectrum]]
 
-### [Physical/Motor](physical)
+### Physical/Motor
 
 * [[Physical or motor disabilities|motor-disabilities]]
+
+### Speech
 * [[Speech impairments]]
 
 ## Assistive Technologies
