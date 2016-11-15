@@ -90,4 +90,4 @@
 * Only telephone available - no text alternative such as email, web chat, or SMS
 
 ## Resources
-* [WAI: Diversity of Web Users](https://www.w3.org/WAI/intro/people-use-web/diversity) - includes examples of barriers for different disabilities
+* [WAI: Diversity of Web Users - How People with Disabilities use the Web](https://www.w3.org/WAI/intro/people-use-web/diversity) - includes examples of barriers for different disabilities
