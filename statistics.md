@@ -14,10 +14,17 @@
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
 * In the UK, there are almost 2 million people living with sight loss. Of these, around 360,000 are registered as blind or partially sighted. - [NHS](http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx)
+* 14% people aged 65+ have sight loss which affects their day to day living; this increases to
+35% for those aged 75+ and 50% for 90+. This equates to just over 2 million people aged
+65+
 
 ### Hearing
 * There are more than 11 million people in the UK with some form of hearing loss, or one in six of the population - Action on Hearing Loss
 * There are 9 million people in the UK recognised as Deaf or hard of hearing
+* More than 70% of over 70 year olds and 40% of over 50 years-old have some form of hearing loss. 
+* Action on Hearing Loss reports estimates that around 6.7 million people in the UK could
+benefit from hearing aids
+* 
 
 ### Cognitive
 * About 985,000 people in England have a learning disability (2 per cent of the population) -  2010: Key facts about disability
@@ -44,3 +51,4 @@
 ## Resources
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
 * [English Federation of Disability Sport: Facts and statistics](http://www.efds.co.uk/how-we-help/fact-and-statistics)
+* [Age UK: Later Life in the United Kingdom](https://www.ageuk.org.uk/Documents/EN-GB/Factsheets/Later_Life_UK_factsheet.pdf?dtrk=true)
