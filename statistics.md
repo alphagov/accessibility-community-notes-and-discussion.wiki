@@ -8,8 +8,12 @@
 * There are about 770,000 children age under 16 in the UK with a disability,  6 per cent of the child population - Papworth Trust Disability Facts and Figures 2010
 
 ### Aging
-* There are nearly 12 million people of state pension age who, while they may not be legally considered disabled, could experience difficulties using technology caused by the effects of age-related capability change. 
+* There are nearly 12 million people of state pension age who, while they may not be legally considered disabled, could experience difficulties using technology caused by the effects of age-related capability change.  
 * The number of people aged 60 or over is projected to rise by over 50 per cent in the next 25 years.
+
+### Digital inclusion
+* 4.2 million people aged 65+ have never used the internet.
+* 2.8 million people aged 75+ who have never used the internet
 
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
