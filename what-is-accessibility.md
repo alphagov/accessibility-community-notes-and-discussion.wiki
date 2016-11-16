@@ -1,3 +1,14 @@
+## Notes
+
+"In general terms, something is accessible when it’s easy to approach, reach and use. This definition can be applied directly to anything we build, including websites.
+
+Web accessibility normally focuses on ensuring people with disabilities can have easy access to the same information as everyone else. This seems like a fair assumption, but building a website that is accessible is not only fair, it’s the law, and failing to do so is a form of discrimination.
+
+Accessibility also benefits people without disabilities in certain situations, such as people using a slow Internet connection, people with “temporary disabilities” such as a broken arm, and people with changing abilities due to aging"
+http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/
+
+
+
 Usability of a product, service, environment or facility by people within the widest range of capabilities.
 
 Online accessibility means that disabled people can use online services. More specifically, this means that they can perceive, understand, navigate, and interact with, and contribute to, the Web. Making services accessible also benefits others, including older people with changing abilities due to aging.
