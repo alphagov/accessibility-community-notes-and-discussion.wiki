@@ -1,13 +1,12 @@
 "In order to be protected by the Act, a person must have an impairment that meets the Act’s definition of disability...
 
 A person has a disability for the purposes of the Act if he or she has a physical or mental impairment and the impairment has a substantial and long-term adverse effect on his or her ability to carry out normal day-to-day activities"
+Equality Act definition of disability
 https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/570382/Equality_Act_2010-disability_definition.pdf
 https://www.gov.uk/definition-of-disability-under-equality-act-2010
 
-
-
-
 "Persons with disabilities include those who have long-term physical, mental, intellectual or sensory impairments which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others."
+
 UN Convention on the Rights of Persons with Disabilities http://www.un.org/disabilities/convention/conventionfull.shtml
 
 
