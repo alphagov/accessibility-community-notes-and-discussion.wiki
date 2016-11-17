@@ -53,6 +53,7 @@ benefit from hearing aids
 * 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
 
 ## Resources
+* [GOV.UK: Disability facts and figures](https://www.gov.uk/government/publications/disability-facts-and-figures/disability-facts-and-figures)
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
 * [English Federation of Disability Sport: Facts and statistics](http://www.efds.co.uk/how-we-help/fact-and-statistics)
 * [Age UK: Later Life in the United Kingdom](https://www.ageuk.org.uk/Documents/EN-GB/Factsheets/Later_Life_UK_factsheet.pdf?dtrk=true)
