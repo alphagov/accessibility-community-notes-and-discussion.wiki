@@ -57,3 +57,4 @@ benefit from hearing aids
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
 * [English Federation of Disability Sport: Facts and statistics](http://www.efds.co.uk/how-we-help/fact-and-statistics)
 * [Age UK: Later Life in the United Kingdom](https://www.ageuk.org.uk/Documents/EN-GB/Factsheets/Later_Life_UK_factsheet.pdf?dtrk=true)
+* [User Statistics – People with Disabilities](http://john.foliot.ca/user-statistics-people-with-disabilities/)
