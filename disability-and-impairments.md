@@ -21,11 +21,15 @@ https://www.cdc.gov/aging/pdf/cognitive_impairment/cogimp_poilicy_final.pdf
 
 There are nearly 12 million people of state pension age who, while they may not be legally considered disabled, could experience difficulties using technology caused by the effects of age-related capability change. The number of people aged 60 or over is projected to rise by over 50 per cent in the next 25 years.
 
-
-
-Terms:
-diversity, impairment, condition, disorder, disability, protected characteristics, access need
-
+## Terms
+* diversity
+* impairment
+* difficulty 
+* condition
+* disorder
+* disability
+* protected characteristics
+* access need
 
 ## Resources
 * [I'm Not A "Person With a Disability": I'm a Disabled Person](http://www.xojane.com/issues/i-am-not-a-person-with-a-disability-i-am-a-disabled-person)
