@@ -8,3 +8,7 @@ Accessible web products can be used by a much wider audience than inaccessible w
 
 Improved Search Engine Optimisation resulting in increased audience numbers - captions and text alternatives for images.
 
+## Resources
+
+* [8 reasons to embrace website accessibility](http://www.webdesignerdepot.com/2015/04/8-reasons-to-embrace-website-accessibility/)
+* [Why Build Accessible Websites?](http://accessibleculture.org/why-build-accessible-websites/)
