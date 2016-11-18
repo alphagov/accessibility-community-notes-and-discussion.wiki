@@ -6,6 +6,7 @@
 * There are 11 million disabled people in the UK
 * The prevalence rate of disability rises with age − around 1 in 20 children are disabled, compared to around 1 in 5 working age adults, and almost 1 in 2 people over state pension age - Office for Disability Issues updated Department for Work and Pensions estimates based on Family Resources survey 2009/10
 * There are about 770,000 children age under 16 in the UK with a disability,  6 per cent of the child population - Papworth Trust Disability Facts and Figures 2010
+* Conservative statistics indicate that at least 8.5% of the population has a disability that would affect internet use - [WebAIM](http://webaim.org/blog/the-ada-and-the-web-concerns-and-misconceptions/)
 
 ### Aging
 * There are nearly 12 million people of state pension age who, while they may not be legally considered disabled, could experience difficulties using technology caused by the effects of age-related capability change.  
