@@ -23,6 +23,8 @@ There are nearly 12 million people of state pension age who, while they may not 
 
 ## Terms
 * diversity
+* capability
+* ability
 * impairment
 * difficulty 
 * condition
