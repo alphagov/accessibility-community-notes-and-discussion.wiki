@@ -6,3 +6,7 @@ Your eye specialist (ophthalmologist) will measure your visual acuity (ability t
 These measurements will help your ophthalmologist determine whether you’re eligible to be certified as sight impaired or severely sight impaired. If you are, they will complete an official certificate with the results of your eye examination.
 
 http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx
+
+## Resources
+* [RNIB: The stats you really need to know about people with sight loss](http://www.rnib.org.uk/nb-online/eye-health-statistics)
+* [Low Vision - The Essential Guide for Ophthalmologists](https://www.rcophth.ac.uk/wp-content/uploads/2014/08/2012_EXE_225_Low_Vision_BookD5-v4.pdf)
