@@ -11,3 +11,6 @@
 ## Related resources
 * [egghead.io: Start Building Accessible Web Applications Today (VIDEO)](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
+* [html5accessibility.com/tests/](http://www.html5accessibility.com/tests/)
+* [html5accessibility.com/tests/roles-land](http://www.html5accessibility.com/tests/roles-land.html)
+* [html5accessibility.com/tests/structural-elements](http://www.html5accessibility.com/tests/structural-elements.html)
