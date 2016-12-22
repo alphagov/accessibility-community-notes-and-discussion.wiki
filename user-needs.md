@@ -1,12 +1,12 @@
 ## Legal / minimum requirements
 
 * [I need to know why my service needs to be accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-needs-to-be-accessible)
-* I need to know what's to do to pass the service assessment   
+* [I need to know what's to do to pass the service assessment](/alphagov/accessibility-guidance/wiki/I-need-to-know-what's-needed-to-pass-the-service-assessment)   
 
 ## Awareness
 
-* I need to understand what accessibility is
-* I need to understand the range of human capabilities I need to consider
+* [I need to know what accessibility is](/alphagov/accessibility-guidance/wiki/I-need-to-know-what-accessibility-is)
+* [I need to understand the range of human capabilities I have to consider](/alphagov/accessibility-guidance/wiki/I-need-to-understand-the-range-of-human-capabilities-I-have-to-consider)
 * I need to know the common barriers that users face due to poor service design
 * I need to know the different responsibilities for accessibility in a team
 
