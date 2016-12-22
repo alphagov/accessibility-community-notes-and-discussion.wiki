@@ -7,8 +7,8 @@
 
 * [I need to know what accessibility is](/alphagov/accessibility-guidance/wiki/I-need-to-know-what-accessibility-is)
 * [I need to understand the range of human capabilities I have to consider](/alphagov/accessibility-guidance/wiki/I-need-to-understand-the-range-of-human-capabilities-I-have-to-consider)
-* I need to know the common barriers that users face due to poor service design
-* I need to know the different responsibilities for accessibility in a team
+* [I need to know the common barriers that users face due to poor service design](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-common-barriers-that-users-face-due-to-poor-service-design)
+* [I need to know the different responsibilities for accessibility in a team](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-different-responsibilities-for-accessibility-in-a-team)
 
 ## Building your service
 
