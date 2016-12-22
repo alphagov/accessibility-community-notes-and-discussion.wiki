@@ -27,8 +27,8 @@ As someone on a service team, I need to understand what accessibility is, so tha
 
 ## Need met by which content?
 
-1. What is accessibility?
-9. Benefits of making accessible services
+Card 1. What is accessibility?<br>
+Card 9. Benefits of making accessible services
 
 ## Related content in Service Manual
 
