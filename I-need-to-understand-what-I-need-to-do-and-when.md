@@ -17,19 +17,23 @@ As a service or product manager, I need to understand what I need to do and when
 
 ## Need met by which content?
 
-
+Potentially a content gap? (ie we haven't yet considered a content format like a 'timeline' or activity plan / calendar).
 
 ## Related content in Service Manual
 
+No.
 
 ## Other related content (inside/outside GOV.UK)
 
+No.
 
 ## In proposition for Service Manual?
 
-Yes / No / Maybe
+No. This could be a hugely useful piece of content, but is probably out of proposition.
 
 > The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
 
 ## Link to previous version of user need
+
+tbd
 
