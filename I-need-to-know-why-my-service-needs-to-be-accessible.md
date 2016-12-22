@@ -16,8 +16,8 @@ As a service or product manager, I need to know why my service needs to be acces
 
 ## Need met by which content?
 
-Card 2. Minimum requirements for an accessible service
-Card 4. Accessibility and the law
+Card 2. Minimum requirements for an accessible service<br>
+Card 4. Accessibility and the law<br>
 Card 5. WCAG 2.0 explained
 
 ## Related content in Service Manual
