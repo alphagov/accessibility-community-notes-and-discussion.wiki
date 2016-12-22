@@ -29,13 +29,13 @@ https://www.cdc.gov/aging/pdf/cognitive_impairment/cogimp_poilicy_final.pdf
 There are nearly 12 million people of state pension age who, while they may not be legally considered disabled, could experience difficulties using technology caused by the effects of age-related capability change. The number of people aged 60 or over is projected to rise by over 50 per cent in the next 25 years.
 
 ### Sarah Norton
-https://sarahhortondesign.com/2015/11/19/lets-talk-about-disabilities/
+
 We all have disabilities. Those of us who fall into the category of  “disabled” are people whose conditions are considered limiting enough to need accommodations in order to be self-sufficient and live independently. That said, the disabling effect of conditions can be dependent on context.
 
 Disability becomes a handicap only when we encounter barriers.
 —George Covington and Bruce Hannah, Access by Design
 
-
+https://sarahhortondesign.com/2015/11/19/lets-talk-about-disabilities/
 
 ## Terms
 * diversity
