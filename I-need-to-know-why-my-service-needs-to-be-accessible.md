@@ -32,7 +32,7 @@ n/a
 
 Yes
 
-> The SM has a narrowly defined proposition: it "provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments." We're only including information necessary for building good services and we're linking to information that's more broadly useful.
+> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
 
 ## Link to previous version of user need
 
