@@ -17,6 +17,7 @@ As someone on a service team, I need to understand the range of human capabiliti
 Card 6. Who you might exclude if your service isn't accessible
 Card 7. Assistive technologies: an introduction
 
+
 ## Related content in Service Manual
 
 n/a
