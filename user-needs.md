@@ -12,12 +12,12 @@
 
 ## Building your service
 
-* I need to understand what I need to do and when
-* I need to understand the costs of accessibility-related activities
-* I need to build a team with the right skills and knowledge
-* I need to know how to procure accessible services from third parties
-* I need to get support and guidance
-* I need to know how to make sure my content is accessible
+* [I need to understand what I need to do and when](/alphagov/accessibility-guidance/wiki/I-need-to-understand-what-I-need-to-do-and-when)
+* [I need to understand the costs of accessibility-related activities](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-much-accessibility-related-activities-will-cost)
+* [I need to build a team with the right skills and knowledge](/alphagov/accessibility-guidance/wiki/I-need-to-build-a-team-with-the-right-skills-and-knowledge)
+* [I need to know how to procure accessible services from third parties](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-procure-accessible-services-from-third-parties)
+* [I need to get support and guidance](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-support-and-guidance)
+* [I need to know how to make sure my content is accessible]()
 * I need to know how to design an accessible product or service
 * I need to know how to code for accessibility
 * I need to know how to make elements accessible
