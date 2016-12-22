@@ -18,9 +18,9 @@ As a service or product manager, I need to know what's needed to pass the servic
 
 ## Need met by which content?
 
-2. Minimum requirements for an accessible service
-3. Accessibility and the service assessment
-5. WCAG 2.0 explained
+Card 2. Minimum requirements for an accessible service<br>
+Card 3. Accessibility and the service assessment<br>
+Card 5. WCAG 2.0 explained
 
 ## Related content in Service Manual
 
