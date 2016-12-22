@@ -1,0 +1,40 @@
+## User need
+
+As a service or product manager, I need to know why my service needs to be accessible, so that I design an accessible service and don't break the law.
+
+## The need is met when
+
+* knows that the Equality Act 2010 prohibits discrimination against people with a disability	
+* knows what the Equality Act defines as a disability
+* knows that the Equality Act 2010 covers services and employers
+* understands what is meant by 'reasonable adjustments'	
+* understands that a website is a service	
+* knows that a website has to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing to be considered legally accessible
+* knows about the upcoming EU directive and its implications
+* knows about the Public Sector Equality Duty and its implications
+* knows how to influence people that are preventing them from making their service accessible
+
+## Need met by which content?
+
+2. Minimum requirements for an accessible service
+4. Accessibility and the law
+5. WCAG 2.0 explained
+
+## Related content in Service Manual
+
+https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction
+
+## Other related content (inside/outside GOV.UK)
+
+n/a
+
+## In proposition for Service Manual?
+
+Yes
+
+> The SM has a narrowly defined proposition: it "provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments." We're only including information necessary for building good services and we're linking to information that's more broadly useful.
+
+## Link to previous version of user need
+
+tbd
+
