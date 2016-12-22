@@ -14,7 +14,7 @@ As a service or product manager, I need to know how much accessibility-related a
 
 ## Need met by which content?
 
-27. Extra costs to budget for
+Card 27. Extra costs to budget for
 
 ## Related content in Service Manual
 
