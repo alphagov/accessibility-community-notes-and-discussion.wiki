@@ -1,6 +1,6 @@
 ## User need
 
-As someone on a service team, I need to understand the range of human capabilities I need to consider, so that I better understand the needs of users with disabilities and impairments.
+As someone on a service team, I need to understand the range of human capabilities I have to consider, so that I better understand the needs of users with disabilities and impairments.
 
 ## The need is met when the user
 
@@ -14,7 +14,7 @@ As someone on a service team, I need to understand the range of human capabiliti
 
 ## Need met by which content?
 
-Card 6. Who you might exclude if your service isn't accessible
+Card 6. Who you might exclude if your service isn't accessible<br>
 Card 7. Assistive technologies: an introduction
 
 
