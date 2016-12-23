@@ -17,17 +17,17 @@
 * [I need to build a team with the right skills and knowledge](/alphagov/accessibility-guidance/wiki/I-need-to-build-a-team-with-the-right-skills-and-knowledge)
 * [I need to know how to procure accessible services from third parties](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-procure-accessible-services-from-third-parties)
 * [I need to get support and guidance](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-support-and-guidance)
-* [I need to know how to make sure my content is accessible]()
-* I need to know how to design an accessible product or service
-* I need to know how to code for accessibility
-* I need to know how to make elements accessible
-* I need to know the common technical issues service users might face
-* I need to get examples of patterns and elements that have been tested for accessibility
+* [I need to know how to make sure my content is accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-sure-my-content-is-accessible)
+* [I need to know how to design an accessible product or service](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-design-an-accessible-service)
+* [I need to know how to code for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-code-for-accessibility)
+* [I need to know how to make elements accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-elements-accessible)
+* [I need to know the common technical issues service users might face](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-common-technical-issues-service-users-might-face)
+* [I need to get examples of patterns and elements that have been tested for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-get-examples-of-patterns-and-elements-that-have-been-tested-for-accessibility)
 
 ## Testing your service
 
-* I need to know the different ways of testing whether a service is accessible
-* I need to know how to use an automated accessibility testing tool
+* [I need to know the different ways of testing whether a service is accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-different-ways-of-testing-whether-a-service-is-accessible)
+* [I need to know how to use an automated accessibility testing tool](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-use-an-automated-accessibility-testing-tool)
 * I need to know how to do a manual accessibility test
 * I need to know how to test my service with assistive technologies
 * I need to know the benefits of getting an accessibility audit
