@@ -1,0 +1,48 @@
+## User need
+
+As a designer, I need to know how to design an accessible service, so that I produce accessible design.
+
+## The need is met when the user
+
+* knows design best practice
+* knows the accessibility fundamentals
+* knows how to use progressive enhancement
+* knows how to create accessible forms, tables, charts, page layouts etc
+* knows how to correctly identify form errors
+* knows that labels should only be hidden visually if the form still makes sense and that hidden labels should still be available assistive technology
+* knows what data formats work correctly with assistive technology, for example dates and currency
+* knows that links need to be understandable both in and out of context
+* knows that tables should only be used for data, not for layout
+* knows the difference between decorative and informative images
+* knows that decorative images must not have alternative text
+* knows that any information not in the form of text needs to have a text equivalent, including images, short descriptions of video screenshots, and icons
+* knows that all videos containing audio need captions (subtitles)
+* knows that anything identified by colour (eg a difference between text and links, or a graph key) also needs to be identified by text
+* knows that a colour palette or style guide must include all allowable combinations of text and background (which pass minimum contrast levels)
+* knows that users may need more than one way to find a page (e.g. sitemap and search) apart from pages which are part of a process
+* knows that items on different pages performing the same or similar function should be named the same
+* knows which fonts are the most accessible (eg for users with dyslexia)
+* knows how WCAG applies to their role
+
+## Need met by which content?
+
+Card 12. Designing for accessibility
+
+## Related content in Service Manual
+
+https://www.gov.uk/service-manual/design/
+
+## Other related content (inside/outside GOV.UK)
+
+https://designpatterns.hackpad.com/
+https://designnotes.blog.gov.uk/
+
+## In proposition for Service Manual?
+
+Yes
+
+> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+
+## Link to previous version of user need
+
+tbd
