@@ -22,8 +22,8 @@ Card 13. Coding for accessibility
 
 ## Related content in Service Manual
 
-https://www.gov.uk/service-manual/design#working-with-patterns
-https://www.gov.uk/service-manual/design#find-patterns
+* https://www.gov.uk/service-manual/design#working-with-patterns
+* https://www.gov.uk/service-manual/design#find-patterns
 
 ## Other related content (inside/outside GOV.UK)
 
