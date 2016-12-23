@@ -8,7 +8,7 @@ As a content designer, I need to know how to make sure my content is accessible,
 * knows how to get support from the content community to get feedback and advice
 * knows how to confirm that their content is clear and simple to understand (eg peer review, user research)
 * knows that content also includes form labels and error messages
-* know any accessibility implications of using abbreviations
+* knows any accessibility implications of using abbreviations
 * knows how to include page titles that are meaningful, unique and reflect the primary purpose of a page
 * knows how to structure headings correctly
 * knows when lists should and shouldn’t be used	knows how to create accessible PDFs (when PDFs are the only suitable format)
