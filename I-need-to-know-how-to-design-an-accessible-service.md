@@ -1,6 +1,6 @@
 ## User need
 
-As a designer, I need to know how to design an accessible service, so that I produce accessible design.
+As a designer, I need to know how to design an accessible service, so that I produce accessible design. (rm - the second part of this seems unnecessary)
 
 ## The need is met when the user
 
@@ -9,7 +9,7 @@ As a designer, I need to know how to design an accessible service, so that I pro
 * knows how to use progressive enhancement
 * knows how to create accessible forms, tables, charts, page layouts etc
 * knows how to correctly identify form errors
-* knows that labels should only be hidden visually if the form still makes sense and that hidden labels should still be available assistive technology
+* knows that labels should only be hidden visually if the form still makes sense and that hidden labels should still be available to assistive technology
 * knows what data formats work correctly with assistive technology, for example dates and currency
 * knows that links need to be understandable both in and out of context
 * knows that tables should only be used for data, not for layout
@@ -22,6 +22,7 @@ As a designer, I need to know how to design an accessible service, so that I pro
 * knows that users may need more than one way to find a page (e.g. sitemap and search) apart from pages which are part of a process
 * knows that items on different pages performing the same or similar function should be named the same
 * knows which fonts are the most accessible (eg for users with dyslexia)
+* knows that very high contrast can be a problem for some users (e.g. black text on a white background for some users with dyslexia)
 * knows how WCAG applies to their role
 
 ## Need met by which content?
