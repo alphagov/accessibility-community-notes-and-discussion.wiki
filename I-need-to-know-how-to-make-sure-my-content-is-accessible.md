@@ -4,17 +4,18 @@ As a content designer, I need to know how to make sure my content is accessible,
 
 ## The need is met when the user
 
-* knows how to find guidance on writing accessible copy
+* knows how to find guidance on writing accessible copy (rm - change "copy" to "content" to avoid excluding things like labels, navigation, footer etc., not just body copy)
 * knows how to get support from the content community to get feedback and advice
 * knows how to confirm that their content is clear and simple to understand (eg peer review, user research)
 * knows that content also includes form labels and error messages
 * knows any accessibility implications of using abbreviations
 * knows how to include page titles that are meaningful, unique and reflect the primary purpose of a page
 * knows how to structure headings correctly
-* knows when lists should and shouldn’t be used	knows how to create accessible PDFs (when PDFs are the only suitable format)
+* knows when lists should and shouldn’t be used	
+* knows how to create accessible PDFs (when PDFs are the only suitable format)
 * knows how to write alt text for images
 * understands why html is more accessible than pdf and other formats
-* knows the importance of plain English
+* knows the importance of plain English (rm - do we need add that they know the difference between "clear and simple" and "plain English" as they aren't exactly the same thing). 
 * knows how WCAG applies to their role
 
 ## Need met by which content?
