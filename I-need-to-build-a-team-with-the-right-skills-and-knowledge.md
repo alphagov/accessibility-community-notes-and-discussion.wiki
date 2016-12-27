@@ -5,7 +5,7 @@ As a service or product manager, I need to build a team with the right skills an
 ## The need is met when the user
 
 * knows that their team may need to be upskilled in accessibility (and understands the barriers)
-* knows that training new people can take time away from essential tasks
+* knows that training new people can take time away from essential tasks (rm - "other essential tasks"? - don't want to create an assumption that training is not an essential task)
 * knows how to make the most of the skillset in the timeframe that’s available
 * knows that accessibility activities needs to be planned with an awareness of missing roles, people shared across teams or unstable teams
 * knows that building the right skillset will make it simpler and cheaper to build an accessible service
