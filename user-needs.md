@@ -1,7 +1,7 @@
 ## Legal / minimum requirements
 
 * [I need to know why my service needs to be accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-needs-to-be-accessible)
-* [I need to know what's to do to pass the service assessment](/alphagov/accessibility-guidance/wiki/I-need-to-know-what's-needed-to-pass-the-service-assessment)   
+* [I need to know what's needed to pass the service assessment](/alphagov/accessibility-guidance/wiki/I-need-to-know-what's-needed-to-pass-the-service-assessment)   
 
 ## Awareness
 
