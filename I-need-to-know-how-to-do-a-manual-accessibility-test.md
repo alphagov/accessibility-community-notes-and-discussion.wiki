@@ -5,7 +5,8 @@ As someone on a service team, I need to know how to do a manual accessibility te
 ## The need is met when the user
 
 * knows the benefits of doing a manual accessibility check
-* understands the limitations of a manual check	knows when to do a manual test
+* understands the limitations of a manual check	
+* knows when to do a manual test
 * knows how to combine manual testing with other types of accessibility test
 * knows who should do the manual test
 * can get a checklist of things to look for when doing a manual test
