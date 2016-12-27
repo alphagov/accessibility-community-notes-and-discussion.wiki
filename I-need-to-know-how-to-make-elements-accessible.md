@@ -4,7 +4,7 @@ As a developer, I need to know how to make elements accessible, so that I produc
 
 ## The need is met when the user
 
-* know the issues that people commonly face when inverting colours and how to avoid them
+* knows the issues that people commonly face when inverting colours and how to avoid them
 * knows how to make forms accessible
 * knows how to make tables accessible
 * knows how to make charts accessible
