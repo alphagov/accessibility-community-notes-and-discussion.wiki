@@ -4,7 +4,7 @@ As a service or product manager, I need to know the different responsibilities f
 
 ## The need is met when the user
 
-* knows that most people a service team have specific accessibility responsibilities
+* knows that most people in a service team have specific accessibility responsibilities
 * knows who’s responsible for what, eg delivery manager should be getting the team to consider accessibility as a part of each sprint
 * knows whether team members are delivering on those responsibilities			
 
