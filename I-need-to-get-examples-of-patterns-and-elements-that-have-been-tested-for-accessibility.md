@@ -12,9 +12,9 @@ As a developer, I need to get examples of patterns and elements that have been t
 * knows the benefits of patterns having accessibility baked into them
 * understands what makes a pattern accessible
 * knows where to find the patterns
-* knows how to find examples of accessible patterns or code snippets
+* knows how to find examples of accessible patterns or code snippets (rm - although "finding" isn't necessarily the same as "getting" this appears to duplicate earlier success crieteria for getting patterns)
 * knows that even if all the code is technically accessible a product still needs to be tested
-* can find information about specific features their service has, eg chart
+* can find information about specific features their service has, eg charts
 
 ## Need met by which content?
 
