@@ -10,7 +10,7 @@ As someone on a service team, I need know how to get support and guidance, so th
 * knows what’s the official line and approved way of doing things
 * knows how to find guidance, training and online learning
 * knows who has the 'final say' if you're getting support both from GDS and a departmental accessibility team
-* can easily find information that is relevant to my role and type of project
+* can easily find information that is relevant to their role and type of project
 * feels comfortable around asking questions to the community
 * can get help with issues they can't fix themselves
 
