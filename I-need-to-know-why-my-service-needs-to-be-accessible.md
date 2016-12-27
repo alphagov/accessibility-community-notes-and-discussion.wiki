@@ -9,7 +9,7 @@ As a service or product manager, I need to know why my service needs to be acces
 * knows that the Equality Act 2010 covers services and employers
 * understands what is meant by 'reasonable adjustments'	
 * understands that a website is a service	
-* knows that a website has to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing to be considered legally accessible
+* knows that a website has to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing to be considered legally accessible (rm - this isn't a legal requirement, but is a requirement for service assessment which is a separate user need doc)
 * knows about the upcoming EU directive and its implications
 * knows about the Public Sector Equality Duty and its implications
 * knows how to influence people that are preventing them from making their service accessible
