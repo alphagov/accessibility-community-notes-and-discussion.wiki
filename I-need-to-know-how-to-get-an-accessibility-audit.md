@@ -13,7 +13,7 @@ As a service or product manager, I need to know how to get an accessibility audi
 * knows if someone in their department is qualified to do an audit
 * knows what to ask for in the audit
 * knows that an audit should provide solutions to any problems that are found but also a prioritised list
-* knows that the audit solutions can’t all be treated in the same way
+* knows that audit solutions can’t all be treated in the same way
 * knows how to prioritise any issues to resolve
 * knows that having an audit can help them pass them the service assessment
 * knows how to make their service available to the auditor, and resolve any privacy issues
