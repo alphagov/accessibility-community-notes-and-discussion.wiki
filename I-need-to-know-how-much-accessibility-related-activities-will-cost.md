@@ -6,7 +6,7 @@ As a service or product manager, I need to know how much accessibility-related a
 
 * knows they may need to buy automated testing tools/licences
 * knows that they may need to hire facilities that provide assistive technology or use shared facilities
-* knows they’ll need incentives for participants
+* knows they’ll need incentives for participants (rm - clarify as "usability testing participants"?)
 * knows they might need to pay to fix issues found
 * knows they might need to pay for an external accessibility review
 * knows that they need to budget early in the project
