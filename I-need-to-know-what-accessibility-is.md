@@ -9,10 +9,10 @@ As someone on a service team, I need to understand what accessibility is, so tha
 * knows that this includes online and off-line parts of a service including support
 * knows that this includes content that is easy to understand
 * knows that this includes interaction design so that things are easy to use
-* knows that this includes visual design so that things are legible
+* knows that this includes visual design so that things are legible (rm - visual design is about much more than legibility) 
 * knows that this includes code so that things are compatible with users' devices and technologies (including browsers and assistive technologies)
 * knows that this includes the provision of alternative formats for people that can't use digital content - such as large print, braille and audio
-* knows that this includes the provision of content in multiple languages - such as Welsh, BSL, Easy Read
+* knows that this includes the provision of content in multiple languages - such as Welsh, BSL, Easy Read (rm - should we be including Welsh as an accessibility requirement?)
 * knows that this includes the provision of multiple communication channels - web, paper, SMS, email, phone and face to face
 * knows that this includes the provision of communication support - BSL, lip reading
 * knows that this includes built environments
