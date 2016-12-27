@@ -12,7 +12,7 @@ As a service or product manager, I need to know what's needed to pass the servic
 * can find information that's relevant to product or service manager and the type of project being worked on so that accessibility can be planned for
 * knows whose standard they need to follow (eg if their dept has its own standard)
 * knows what to do if they fail any part of the assessment due to accessibility problems
-* knows what to do if their service is already live but isn't accessible
+* knows what to do if their service is already live but isn't accessible (rm - they wouldn't be likely to read this if there service is already live, so it can't really be an acceptance criterion). 
 * understands the implications of not considering accessibility until late in a project
 * knows which assistive technologies my service needs to be compatible with
 
