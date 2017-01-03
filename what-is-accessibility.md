@@ -29,7 +29,7 @@ Accessibility encompasses all disabilities that affect access to the Web, includ
 * Speech – muteness, speech disorders
 * Cognitive and neurological disabilities – Autism, learning disabilities (dyslexia), epilepsy (seizure disorders), MS
 
-Accessibility is about ensuring that people with impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
+Accessibility is about ensuring that people with disabilities/impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
 
 ### People that can not distinguish colours can understand all information
 - avoid instruction that rely on colour
