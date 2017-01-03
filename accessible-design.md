@@ -1,5 +1,16 @@
 ## Notes
 
+### Strategies for Accessible Design
+
+There are four main strategies for Accessible Design:
+
+* design for most users without modifications,
+* design for easy adaptation to different users,
+* complementary design providing alternative approaches for contradictory accessibility requirements of users,
+* design with a view to connect seamlessly to assistive technology.
+
+http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement
+
 ### Visual design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
