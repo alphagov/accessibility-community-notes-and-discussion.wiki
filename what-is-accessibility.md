@@ -16,11 +16,18 @@ So what does ‘accessible’ mean in the context of ICT goods or services. Put 
 
 https://www.finance.gov.au/blog/2016/09/09/Accessibility-ICT-Procurement-Standard/
 
-## Notes
+## ISO 9241-20:2008
 
 Usability of a product, service, environment or facility by people within the widest range of capabilities.
 
+https://www.iso.org/obp/ui/#iso:std:iso:9241:-20:ed-1:v1:en
+
+## W3C WAI
 Online accessibility means that disabled people can use online services. More specifically, this means that they can perceive, understand, navigate, and interact with, and contribute to, the Web. Making services accessible also benefits others, including older people with changing abilities due to aging.
+
+https://www.w3.org/WAI/intro/accessibility.php
+
+## Notes
 
 Accessibility encompasses all disabilities that affect access to the Web, including: 
 * Visual - blindness, partially sighted, colour blind 
