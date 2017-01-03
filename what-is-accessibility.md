@@ -1,4 +1,7 @@
-## Notes
+
+
+## Some definitions
+### Financial Times
 
 "In general terms, something is accessible when it’s easy to approach, reach and use. This definition can be applied directly to anything we build, including websites.
 
@@ -8,7 +11,12 @@ Accessibility also benefits people without disabilities in certain situations, s
 
 http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/
 
+### Australian government
+So what does ‘accessible’ mean in the context of ICT goods or services. Put simply, accessible ICT goods or services can be used by all intended users, taking into account their differing capabilities. A person's ability to use technology may be impaired due to various physical, sensory, emotional or cognitive disabilities.
 
+https://www.finance.gov.au/blog/2016/09/09/Accessibility-ICT-Procurement-Standard/
+
+## Notes
 
 Usability of a product, service, environment or facility by people within the widest range of capabilities.
 
