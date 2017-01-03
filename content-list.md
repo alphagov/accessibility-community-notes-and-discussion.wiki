@@ -2,6 +2,8 @@ This is a list of content we've proposed that'll meet our [user needs](/alphagov
 
 It's not a final list of the content items we're publishing. It's subject to change based on, for example, feedback from the December user research, and a more rigorous matching against the user needs. 
 
+The numbers refer to the numbers we allocated each item for the user research 'card sort' exercise in December.
+
 1. What is accessibility?
 2. Minimum requirements for an accessible service
 3. Accessibility and the service assessment
