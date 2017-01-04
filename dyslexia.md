@@ -20,6 +20,7 @@ Dyslexia is a hidden disability thought to affect around 10% of the population, 
 Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://github.com/UKHomeOffice/posters/blob/master/accessibility/dyslexia.pdf)
 
 ## Related Resources
+* [Writing for a Dyslexic Audience (PDF GUIDE)](http://includeusall.org.uk/writing-for-a-dyslexic-audience)
 * [How to Design for Dyslexia](http://blog.usabilla.com/how-to-design-for-dyslexia/)
 * [Designing to Aid Reading with Dyslexia](http://www.sfcgeorge.co.uk/posts/2015/06/29/designing-to-aid-reading-with-dyslexia)
 * [BDA Dyslexia Style Guide'](http://www.bdadyslexia.org.uk/common/ckeditor/filemanager/userfiles/About_Us/policies/Dyslexia_Style_Guide.pdf)
