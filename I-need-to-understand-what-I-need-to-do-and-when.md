@@ -19,6 +19,9 @@ As a service or product manager, I need to understand what I need to do and when
 
 Potentially a content gap? (ie we haven't yet considered a content format like a 'timeline' or activity plan / calendar).
 
+Comment from Linda: the content on 'testing your service' is heavily interlinked with content on 'what to do and when'. Ideally as users gain an understanding of e.g. what an audit is, they will also know at what point in the development of their service they should be doing it.
+
+
 ## Related content in Service Manual
 
 No.
