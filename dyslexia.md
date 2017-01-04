@@ -21,7 +21,7 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 
 ## Related Resources
 * [Writing for a Dyslexic Audience (PDF GUIDE)](http://includeusall.org.uk/writing-for-a-dyslexic-audience)
-** [Writing for a Dyslexic Audience Guide (PDF)](http://includeusall.org.uk/wp-content/uploads/2016/11/Writing-for-a-Dyslexic-Audience-v9-Copy.pdf)
+    * [Writing for a Dyslexic Audience Guide (PDF)](http://includeusall.org.uk/wp-content/uploads/2016/11/Writing-for-a-Dyslexic-Audience-v9-Copy.pdf)
 * [How to Design for Dyslexia](http://blog.usabilla.com/how-to-design-for-dyslexia/)
 * [Designing to Aid Reading with Dyslexia](http://www.sfcgeorge.co.uk/posts/2015/06/29/designing-to-aid-reading-with-dyslexia)
 * [BDA Dyslexia Style Guide'](http://www.bdadyslexia.org.uk/common/ckeditor/filemanager/userfiles/About_Us/policies/Dyslexia_Style_Guide.pdf)
