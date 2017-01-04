@@ -9,10 +9,10 @@ As someone on a service team, I need to understand what accessibility is, so tha
 * knows that this includes online and off-line parts of a service including support
 * knows that this includes content that is easy to understand
 * knows that this includes interaction design so that things are easy to use
-* knows that this includes visual design so that things are legible (rm - visual design is about much more than legibility) 
+* knows that this includes visual design 
 * knows that this includes code so that things are compatible with users' devices and technologies (including browsers and assistive technologies)
 * knows that this includes the provision of alternative formats for people that can't use digital content - such as large print, braille and audio
-* knows that this includes the provision of content in multiple languages - such as Welsh, BSL, Easy Read (rm - should we be including Welsh as an accessibility requirement?)
+* knows that this includes the provision of content in multiple languages - such as BSL and Easy Read
 * knows that this includes the provision of multiple communication channels - web, paper, SMS, email, phone and face to face
 * knows that this includes the provision of communication support - BSL, lip reading
 * knows that this includes built environments
@@ -45,8 +45,3 @@ Maybe. Debatable whether users need the context in order to pass their service a
 May be considered useful rather than essential.
 
 > The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
-
-## Link to previous version of user need
-
-tbd
-
