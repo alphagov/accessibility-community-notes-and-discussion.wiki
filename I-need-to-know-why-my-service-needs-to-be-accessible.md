@@ -9,10 +9,9 @@ As a service or product manager, I need to know why my service needs to be acces
 * knows that the Equality Act 2010 covers services and employers
 * understands what is meant by 'reasonable adjustments'	
 * understands that a website is a service	
-* knows that a website has to meet WCAG 2.0 AA and have included people with disabilities in design and usability testing to be considered legally accessible (rm - this isn't a legal requirement, but is a requirement for service assessment which is a separate user need doc)
+* knows that a website has to meet WCAG 2.0 AA 
 * knows about the upcoming EU directive and its implications
 * knows about the Public Sector Equality Duty and its implications
-* knows how to influence people that are preventing them from making their service accessible (rm - this doesn't feel like it is in the right place)
 
 ## Need met by which content?
 
@@ -33,8 +32,3 @@ n/a
 Yes
 
 > The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
-
-## Link to previous version of user need
-
-tbd
-
