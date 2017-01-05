@@ -13,7 +13,7 @@ As a service or product manager, I need to understand what I need to do and when
 * know how to maintain accessibility once a service is live
 * can get sample project plans/timelines
 
-## What type of content might meet this need? (content types and scope)
+## What type of content might meet this need? (eg content types and scope)
 
 * a 'timeline' or activity plan that maps all activities against the service assessment phases
 * a table that outlines activities by role (eg manager, service team) and phase
