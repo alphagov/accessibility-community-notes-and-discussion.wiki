@@ -27,7 +27,7 @@ Possibly 21. How to approach accessibility.
 Comment from Linda: the content on 'testing your service' is heavily interlinked with content on 'what to do and when'. Ideally as users gain an understanding of e.g. what an audit is, they will also know at what point in the development of their service they should be doing it.
 
 
-## Related content in Service Manual
+### Is there any related content in Service Manual?
 
 No. (The most closely-related content is under [Phases of an agile project](https://www.gov.uk/service-manual/agile-delivery#phases-of-an-agile-project), which outlines how each phase works.)
 
