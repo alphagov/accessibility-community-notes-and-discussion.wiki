@@ -15,14 +15,10 @@ As a service or product manager, I need to understand what I need to do and when
 
 ## What type of content might meet this need? (eg content types and scope)
 
-* a 'timeline' or activity plan that maps all activities against the service assessment phases
-* a table that outlines activities by role (eg manager, service team) and phase
+* a 'timeline' or activity plan that maps all activities by service assessment phase and role (manager, service team)
 * a sample project plan / timeline
 
-### Thoughts / comments
-
-* this type of content will also be useful as navigation to other content
-* need to think the level of detail - it can be fairly top-level if it's meant as a timeline that serves as a navigation tool to more detail
+(This type of content will also be useful as navigation tool to more detailed content - can be fairly top-level).
 
 ### Need met by which content? (from the [content list](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used for the card sort)
 
