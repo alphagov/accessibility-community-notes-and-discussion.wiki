@@ -8,7 +8,6 @@ As a service or product manager, I need to understand what I need to do and when
 * knows to think about accessibility in user research, content design and code when they're planning a project
 * knows there'll be certain points in the phases, eg discovery, alpha, beta that require specific accessibility activities
 * knows that activities include automated testing, manual inspections, usability testing, accessibility review/audit, and what they involve
-* knows they might need to use alternative formats for people who can't use digital content (eg large print, braille and audio) and that there might be additional costs involved in that
 * knows that accessibility needs to be included in each sprint, eg anything that’s in progress includes accessibility at every stage
 * knows how to consider accessibility early
 * know how to maintain accessibility once a service is live
