@@ -2,6 +2,10 @@
 
 As a service or product manager, I need to understand what I need to do and when, so that I plan my team's activities properly.
 
+## User group
+
+Everyone. (SB - I'd tweak the user need above as I think everyone within a service team would benefit from an at-a-glance activity plan.)
+
 ## The need is met when the user
 
 * knows to include accessibility throughout the project plan so they don’t waste time and money
