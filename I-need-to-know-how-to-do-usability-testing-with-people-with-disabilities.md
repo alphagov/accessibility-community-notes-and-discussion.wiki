@@ -40,12 +40,12 @@ User researchers
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 * Card 24. [User research: practicalities & etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
-* Card 25. User research: planning
-* Card 26. User research: finding participants
+* Card 25. [User research: planning](/alphagov/accessibility-guidance/wiki/User-research:-planning)
+* Card 26. [User research: finding participants](/alphagov/accessibility-guidance/wiki/User-research:-finding-participants)
 
 ### Is there any related content in Service Manual?
 
-There's a whole [section on user research](https://www.gov.uk/service-manual/user-research) which includes information about user research in the different design phases, choosing a location for user research, finding user research participants, and writing a recruitment brief.
+There's a whole [section on user research](https://www.gov.uk/service-manual/user-research) which includes information about user research in the different design phases, choosing a location for user research, finding user research participants, and writing a recruitment brief. There's no information specifically about user research for accessibility.
 
 ## In proposition for Service Manual?
 
