@@ -9,7 +9,7 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 3. Accessibility and the service assessment
 4. Accessibility and the law
 5. WCAG 2.0 explained
-6. Who you might exclude if your service isn't accessible
+6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
 7. [Assistive technologies: introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
 8. Communication support
 9. Benefits of making services accessible
