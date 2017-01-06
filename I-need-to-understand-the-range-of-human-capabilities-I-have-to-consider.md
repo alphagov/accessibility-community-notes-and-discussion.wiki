@@ -2,6 +2,10 @@
 
 As someone on a service team, I need to understand the range of human capabilities I have to consider, so that I better understand the needs of users with disabilities and impairments.
 
+## User groups
+
+Whole team
+
 ## The need is met when the user
 
 * knows what issues disabled users face
@@ -12,10 +16,25 @@ As someone on a service team, I need to understand the range of human capabiliti
 * knows the most common assistive technologies that people use
 * understands how assistive technologies help people overcome impairments
 
+## What type of content might meet this need? (eg content types and scope)
+
+* 
+* 
+
+Commentary
+
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
+
+
+
+### Is there any related content in Service Manual?
+
+
+
 ## Need met by which content?
 
-Card 6. Who you might exclude if your service isn't accessible<br>
-Card 7. Assistive technologies: an introduction
+* Card 6. Who you might exclude if your service isn't accessible
+* Card 7. Assistive technologies: an introduction
 
 
 ## Related content in Service Manual
@@ -31,3 +50,4 @@ n/a
 Maybe. Is this context, or is it information that gives service teams insight?
 
 > The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+
