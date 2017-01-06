@@ -4,9 +4,9 @@
 
 ## Content
 
-Equality Act 2010
-Public Sector Equality Duty
-EU Directive on the accessibility of the websites and mobile applications of public sector bodies
+* Equality Act 2010
+* Public Sector Equality Duty
+* EU Directive on the accessibility of the websites and mobile applications of public sector bodies
 
 ###Context from Al
 
