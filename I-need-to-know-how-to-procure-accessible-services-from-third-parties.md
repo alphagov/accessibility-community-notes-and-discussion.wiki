@@ -15,8 +15,6 @@ As a service or product manager, I need to know how to procure from third partie
 * flat content guidance
 * sample or template accessibility brief / requirements doc
 
-Commentary
-
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 Card 22. Choosing and working with suppliers
