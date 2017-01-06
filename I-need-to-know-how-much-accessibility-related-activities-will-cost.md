@@ -23,7 +23,7 @@ Managers.
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Card 27. Extra costs to budget for
+Card 27. [Extra costs to budget for](/alphagov/accessibility-guidance/wiki/Extra-costs-to-budget-for)
 
 ### Is there any related content in Service Manual?
 
