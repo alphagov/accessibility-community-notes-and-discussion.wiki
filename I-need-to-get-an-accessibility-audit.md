@@ -1,6 +1,6 @@
 ## User need
 
-As a service or product manager, I need to know how to get an accessibility audit, so that I can check if my service is accessible.
+As a service or product manager, I need to get an accessibility audit, so that I can check if my service is accessible.
 
 ## User groups
 
@@ -16,6 +16,7 @@ Managers.
 * knows how an audit will improve confidence that a service is accessible
 * knows that it can be used as evidence in a service assessment
 * can understand the results / output of an accessibility audit
+* knows how to check and validate the findings of an audit
 * knows that an audit should provide solutions to any problems that are found but also a prioritised list
 * knows that audit solutions can’t all be treated in the same way
 * knows how to prioritise any issues to resolve
