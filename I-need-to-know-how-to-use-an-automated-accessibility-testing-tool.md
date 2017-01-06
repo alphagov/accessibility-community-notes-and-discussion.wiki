@@ -19,8 +19,6 @@ Testers, managers.
 * flat content guidance
 * checklist of things to look for when using an automated testing tool
 
-Commentary
-
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 Card 16. [Using an automated accessibility testing tool](/alphagov/accessibility-guidance/wiki/Using-an-automated-accessibility-testing-tool)
