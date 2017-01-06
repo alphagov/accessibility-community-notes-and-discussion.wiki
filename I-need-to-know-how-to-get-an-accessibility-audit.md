@@ -2,6 +2,10 @@
 
 As a service or product manager, I need to know how to get an accessibility audit, so that I can check if my service is accessible.
 
+## User groups
+
+Managers.
+
 ## The need is met when the user
 
 * knows how an audit will improve confidence that a service is accessible
@@ -19,9 +23,24 @@ As a service or product manager, I need to know how to get an accessibility audi
 * knows how to make their service available to the auditor, and resolve any privacy issues
 * knows the range of costs involved
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
+
+* 
+* 
+
+Commentary
+
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 Card 19. Getting an accessibility audit
+
+### Is there any related content in Service Manual?
+
+
+
+
+## Need met by which content?
+
 
 ## Related content in Service Manual
 
