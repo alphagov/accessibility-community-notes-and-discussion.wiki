@@ -21,9 +21,9 @@ Card 22. Choosing and working with suppliers
 
 ### Is there any related content in Service Manual?
 
-[Working with contractors or third parties](https://www.gov.uk/service-manual/the-team/working-contractors-third-parties)
+Yes: [Working with contractors or third parties](https://www.gov.uk/service-manual/the-team/working-contractors-third-parties)
 
-We should probably aim to meet the user need by updating existing service manual content.
+We could meet the user need by updating existing service manual content (and perhaps adding an accessibility brief / requirements document template).
 
 
 ## In proposition for Service Manual?
