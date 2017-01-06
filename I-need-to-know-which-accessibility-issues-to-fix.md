@@ -20,8 +20,6 @@ Managers.
 * ranked list of problems in order of importance
 * links to support 
 
-Commentary
-
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 Card 29. [What to do if you find a problem](/alphagov/accessibility-guidance/wiki/What-to-do-if-you-find-an-accessibility-problem)
