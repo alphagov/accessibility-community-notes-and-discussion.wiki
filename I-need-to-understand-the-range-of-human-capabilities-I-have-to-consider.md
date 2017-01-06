@@ -13,37 +13,21 @@ Whole team
 * can use statistics to persuade other team members and stakeholders to provide an accessible service
 * understands how human functional ability varies
 * knows who needs to be able to use the service for it to be considered accessible
-* knows the most common assistive technologies that people use
-* understands how assistive technologies help people overcome impairments
+* knows the most common assistive technologies that people use, and how they help people overcome impairments
 
 ## What type of content might meet this need? (eg content types and scope)
 
-* 
-* 
-
-Commentary
+* flat content guidance
+* tables of statistics
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-
+* Card 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
+* Card 7. [Assistive technologies: an introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
 
 ### Is there any related content in Service Manual?
 
-
-
-## Need met by which content?
-
-* Card 6. Who you might exclude if your service isn't accessible
-* Card 7. Assistive technologies: an introduction
-
-
-## Related content in Service Manual
-
-n/a
-
-## Other related content (inside/outside GOV.UK)
-
-n/a
+No.
 
 ## In proposition for Service Manual?
 
