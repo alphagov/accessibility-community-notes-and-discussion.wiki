@@ -2,19 +2,36 @@
 
 As someone on a service team, I need to know how to use an automated accessibility testing tool, so that I can test my service for accessibility.
 
+## User groups
+
+Testers, managers.
+
 ## The need is met when the user
 
-* knows the benefits of using an automated accessibility testing tool
+* knows the pros and cons of using an automated accessibility testing tool
 * knows the range of tools available, and which will meet their needs
-* knows the drawbacks of using an automated tool
-* knows when is the best time to use an automated tool
+* knows when to use an automated tool
 * can decide which is best for them - online vs programmed into service
 * knows why automated accessibility tested can't be relied upon as the only type of testing
-* can get a checklist of things to look for when doing using an automated testing tool
+
+## What type of content might meet this need? (eg content types and scope)
+
+* flat content guidance
+* checklist of things to look for when using an automated testing tool
+
+Commentary
+
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
+
+Card 16. [Using an automated accessibility testing tool]
+
+### Is there any related content in Service Manual?
+
+
+
 
 ## Need met by which content?
 
-Card 16. How to use an automated tool
 
 ## Related content in Service Manual
 
