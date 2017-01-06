@@ -1,6 +1,6 @@
 ## User need
 
-As a designer, I need to know how to design an accessible service, so that I produce accessible design. (rm - the second part of this seems unnecessary)
+As a designer, I need to know how to design an accessible service, so that I don't introduce barriers through poor design decisions.
 
 ## User group
 
@@ -20,7 +20,7 @@ Designers.
 * knows the difference between decorative and informative images
 * knows that decorative images must not have alternative text
 * knows that any information not in the form of text needs to have a text equivalent, including images, short descriptions of video screenshots, and icons
-* knows that all videos containing audio need captions (subtitles)
+* knows that all videos containing audio need captions (subtitles) and/or a transcript
 * knows that anything identified by colour (eg a difference between text and links, or a graph key) also needs to be identified by text
 * knows that a colour palette or style guide must include all allowable combinations of text and background (which pass minimum contrast levels)
 * knows that users may need more than one way to find a page (e.g. sitemap and search) apart from pages which are part of a process
@@ -28,11 +28,12 @@ Designers.
 * knows which fonts are the most accessible (eg for users with dyslexia)
 * knows that very high contrast can be a problem for some users (e.g. black text on a white background for some users with dyslexia)
 * knows how WCAG applies to their role
+* know where to get help and support for questions or problems about accessibility
 
 ## What type of content might meet this need? (eg content types and scope)
 
-* 
-* 
+* flat content guidance
+* checklist
 
 Commentary
 
