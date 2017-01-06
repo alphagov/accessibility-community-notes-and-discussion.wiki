@@ -2,6 +2,10 @@
 
 As someone on a service team, I need to know how to do a manual accessibility test, so that I can test my service for accessibility.
 
+## User groups
+
+Testers, managers.
+
 ## The need is met when the user
 
 * knows the benefits of doing a manual accessibility check
@@ -11,9 +15,20 @@ As someone on a service team, I need to know how to do a manual accessibility te
 * knows who should do the manual test
 * can get a checklist of things to look for when doing a manual test
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
+
+* 
+* 
+
+Commentary
+
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 Card 17. How to do manual accessibility checks
+
+
+### Is there any related content in Service Manual?
+
 
 ## Related content in Service Manual
 
