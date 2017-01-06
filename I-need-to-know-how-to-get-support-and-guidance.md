@@ -22,7 +22,7 @@ Commentary
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Card 20. Learn more about accessibility (although that user need is more about building your knowledge than getting help)
+Card 20. [Learn more about accessibility](/alphagov/accessibility-guidance/wiki/Learn-more-about-accessibility:-websites,-networks-and-other-resources) (although that user need is more about building your knowledge than getting help)
 
 ### Is there any related content in Service Manual?
 
