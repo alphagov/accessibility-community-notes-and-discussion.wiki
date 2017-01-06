@@ -14,9 +14,9 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 8. Communication support
 9. Benefits of making services accessible
 10. Before you start: avoiding common accessibility problems
-11. Writing accessible content
-12. Designing for accessibility
-13. Coding for accessibility
+11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
+12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
+13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
 14. How to check if your service is accessible
 15. Using personas to find problems with your service
 16. How to use an automated tool to test accessibility
