@@ -22,7 +22,7 @@ Testers, managers.
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Card 14. [How to check your service is accessible](/alphagov/accessibility-guidance/wiki/How-to-check-if-your-service-is-accessible)
+Card 15. [Using personas to find problems with your service](/alphagov/accessibility-guidance/wiki/Using-personas-to-find-problems-with-your-service)
 
 ### Is there any related content in Service Manual?
 
