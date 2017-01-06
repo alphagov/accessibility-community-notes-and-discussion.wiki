@@ -2,6 +2,10 @@
 
 As someone on a service team, I need to know the common barriers that users face due to poor service design, so that I can avoid accidentally introducing them into my service.
 
+## User groups
+
+Whole team
+
 ## The need is met when the user
 
 * knows the barriers that can be introduced by poor content decisions
@@ -11,17 +15,19 @@ As someone on a service team, I need to know the common barriers that users face
 * can get examples of common barriers
 * knows where to get help and advice
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
 
-Card 10. Before you start: avoiding common accessibility problems
+* flat content guidance with examples
 
-## Related content in Service Manual
+Commentary
 
-n/a
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-## Other related content (inside/outside GOV.UK)
+Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
 
-n/a
+### Is there any related content in Service Manual?
+
+No
 
 ## In proposition for Service Manual?
 
