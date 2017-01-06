@@ -34,6 +34,7 @@ Designers.
 
 * flat content guidance
 * checklist
+* discussion about how specific design/dev decisions have been made
 
 Commentary
 
