@@ -2,6 +2,10 @@
 
 As someone on a service team, I need to know how to test my service with assistive technologies, so I can make sure my service is accessible.
 
+## User groups
+
+Testers, managers.
+
 ## The need is met when the user
 
 * knows the range of assistive technologies to consider
@@ -11,15 +15,22 @@ As someone on a service team, I need to know how to test my service with assisti
 * knows which ATs their users are using (or might use in future)
 * knows how to use ATs (if they're doing the testing in house)	
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
+
+* 
+* 
+
+Commentary
+
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 * Card 7. Assistive technologies: an introduction
 * Card 18. How to test with assistive technologies
 * Card 28. Getting access to assistive technologies
 
-## Related content in Service Manual
+### Is there any related content in Service Manual?
 
-n/a
+No.
 
 ## Other related content (inside/outside GOV.UK)
 
