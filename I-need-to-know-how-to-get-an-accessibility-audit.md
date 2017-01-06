@@ -15,6 +15,7 @@ Managers.
 * knows if someone in their department is qualified to do an audit
 * knows how an audit will improve confidence that a service is accessible
 * knows that it can be used as evidence in a service assessment
+* can understand the results / output of an accessibility audit
 * knows that an audit should provide solutions to any problems that are found but also a prioritised list
 * knows that audit solutions can’t all be treated in the same way
 * knows how to prioritise any issues to resolve
