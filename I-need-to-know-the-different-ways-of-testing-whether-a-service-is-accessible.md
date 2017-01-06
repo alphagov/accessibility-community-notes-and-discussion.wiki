@@ -28,7 +28,7 @@ Card 14. [How to check your service is accessible](/alphagov/accessibility-guida
 
 ### Is there any related content in Service Manual?
 
-* https://www.gov.uk/service-manual/technology/exploratory-testing
+[Exploratory testing](https://www.gov.uk/service-manual/technology/exploratory-testing) - doesn't include anything about accessibility (and has a related link to the deleted 'Accessibility testing' guidance).
 
 ## In proposition for Service Manual?
 
