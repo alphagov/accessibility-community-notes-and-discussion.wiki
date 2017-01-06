@@ -19,7 +19,7 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
 14. [How to check if your service is accessible](/alphagov/accessibility-guidance/wiki/How-to-check-if-your-service-is-accessible)
 15. Using personas to find problems with your service
-16. How to use an automated tool to test accessibility
+16. [Using an automated accessibility testing tool](/alphagov/accessibility-guidance/wiki/Using-an-automated-accessibility-testing-tool)
 17. How to do manual accessibility checks
 18. How to test your service with assistive technologies
 19. Getting an accessibility audit
