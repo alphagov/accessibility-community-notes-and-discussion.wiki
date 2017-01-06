@@ -16,4 +16,3 @@
 
 * [I need to know the different ways of testing whether a service is accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-different-ways-of-testing-whether-a-service-is-accessible)
 * [I need to know how to get an expert review](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-an-expert-review)
-* [I need to know how to get or create personas](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-or-create-personas)
