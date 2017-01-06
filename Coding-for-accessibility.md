@@ -15,6 +15,7 @@
 
 ## Meets which user needs
 
-[I need to know how to code for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-code-for-accessibility)
-[I need to know how to make elements accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-elements-accessible)
-
+* [I need to know how to code for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-code-for-accessibility)
+* [I need to know how to make elements accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-elements-accessible)
+* [I need to know the common technical issues service users might face](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-common-technical-issues-service-users-might-face)
+* [I need to get examples of patterns and elements that have been tested for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-get-examples-of-patterns-and-elements-that-have-been-tested-for-accessibility)
