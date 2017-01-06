@@ -30,7 +30,7 @@ Developers.
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
+Card 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
 
 ### Is there any related content in Service Manual?
 
