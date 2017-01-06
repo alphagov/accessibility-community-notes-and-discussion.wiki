@@ -23,7 +23,7 @@ Managers.
 
 ### Is the need met by content we used in the card sort?
 
-* Card 2. Minimum requirements for an accessible service
+* Card 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
 * Card 4. Accessibility and the law
 * Card 5. WCAG 2.0 explained
 
