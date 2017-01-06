@@ -2,6 +2,10 @@
 
 As a designer, I need to know how to design an accessible service, so that I produce accessible design. (rm - the second part of this seems unnecessary)
 
+## User group
+
+Designers.
+
 ## The need is met when the user
 
 * knows design best practice
@@ -25,18 +29,22 @@ As a designer, I need to know how to design an accessible service, so that I pro
 * knows that very high contrast can be a problem for some users (e.g. black text on a white background for some users with dyslexia)
 * knows how WCAG applies to their role
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
 
-Card 12. Designing for accessibility
+* 
+* 
 
-## Related content in Service Manual
+Commentary
 
-https://www.gov.uk/service-manual/design/
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-## Other related content (inside/outside GOV.UK)
+Card 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
 
-https://designpatterns.hackpad.com/
-https://designnotes.blog.gov.uk/
+### Is there any related content in Service Manual?
+
+There's a whole [section on design](https://www.gov.uk/service-manual/design/), but very little specific reference to accessibility.
+
+There's also the [design patterns Hackpad](https://designpatterns.hackpad.com/).
 
 ## In proposition for Service Manual?
 
@@ -44,6 +52,3 @@ Yes
 
 > The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
 
-## Link to previous version of user need
-
-tbd
