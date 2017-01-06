@@ -1,3 +1,7 @@
+## Card number in the card sort exercise
+
+20
+
 ## Content
 
 * Mailing lists
