@@ -25,7 +25,7 @@ Managers.
 
 * Card 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
 * Card 4. [Accessibility and the law](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-law)
-* Card 5. [WCAG 2.0 explained]
+* Card 5. [WCAG 2.0 explained](/alphagov/accessibility-guidance/wiki/WCAG-2.0-explained)
 
 
 ### Is there any related content in Service Manual?
