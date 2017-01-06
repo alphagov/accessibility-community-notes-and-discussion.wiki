@@ -2,6 +2,10 @@
 
 As a service or product manager, I need to know why my service needs to be accessible, so that I design an accessible service and don't break the law.
 
+## User groups
+
+Managers.
+
 ## The need is met when
 
 * knows that the Equality Act 2010 prohibits discrimination against people with a disability	
@@ -13,19 +17,20 @@ As a service or product manager, I need to know why my service needs to be acces
 * knows about the upcoming EU directive and its implications
 * knows about the Public Sector Equality Duty and its implications
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
 
-Card 2. Minimum requirements for an accessible service<br>
-Card 4. Accessibility and the law<br>
-Card 5. WCAG 2.0 explained
+* flat content guidance summarising the effect of legislation on governments 
 
-## Related content in Service Manual
+### Is the need met by content we used in the card sort?
 
-https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction
+* Card 2. Minimum requirements for an accessible service
+* Card 4. Accessibility and the law
+* Card 5. WCAG 2.0 explained
 
-## Other related content (inside/outside GOV.UK)
 
-n/a
+### Is there any related content in Service Manual?
+
+Just our existing introduction page [Making your service accessible](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
 
 ## In proposition for Service Manual?
 
