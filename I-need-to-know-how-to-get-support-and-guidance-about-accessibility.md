@@ -1,6 +1,6 @@
 ## User need
 
-As someone on a service team, I need know how to get support and guidance, so that I can resolve any issues quickly and confidently.
+As someone on a service team, I need know how to get support and guidance about accessibility, so that I can resolve any issues quickly and confidently.
 
 ## The need is met when the user
 
