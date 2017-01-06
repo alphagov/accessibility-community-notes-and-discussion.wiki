@@ -18,18 +18,19 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
 14. [How to check if your service is accessible](/alphagov/accessibility-guidance/wiki/How-to-check-if-your-service-is-accessible)
-15. Using personas to find problems with your service
+15. [Using personas to find problems with your service](/alphagov/accessibility-guidance/wiki/Using-personas-to-find-problems-with-your-service)
 16. [Using an automated accessibility testing tool](/alphagov/accessibility-guidance/wiki/Using-an-automated-accessibility-testing-tool)
 17. [How to do manual accessibility checks](/alphagov/accessibility-guidance/wiki/How-to-do-manual-accessibility-checks)
 18. [How to test your service with assistive technologies](/alphagov/accessibility-guidance/wiki/How-to-test-your-service-with-assistive-technologies)
 19. [Getting an accessibility audit](/alphagov/accessibility-guidance/wiki/Getting-an-accessibility-audit)
-20. Learn more about accessibility: websites, networks and other resources
+20. [Learn more about accessibility: websites, networks and other resources](/alphagov/accessibility-guidance/wiki/Learn-more-about-accessibility:-websites,-networks-and-other-resources)
 21. How to approach accessibility
 22. Choosing and working with suppliers
 23. Responsibility for accessibility within the service team
-24. User research: practicalities and etiquette
+24. [User research: practicalities and etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
 25. User research: planning
 26. User research: finding research participants
 27. Extra costs to budget for
 28. [Getting access to assistive technologies](/alphagov/accessibility-guidance/wiki/Getting-access-to-assistive-technologies)
-29. What to do if you find an accessibility problem
+29. [What to do if you find an accessibility problem](/alphagov/accessibility-guidance/wiki/What-to-do-if-you-find-an-accessibility-problem)
+
