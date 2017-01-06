@@ -16,7 +16,7 @@
 * [I need to know the different responsibilities for accessibility in a team](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-different-responsibilities-for-accessibility-in-a-team)
 * [I need to build a team with the right skills and knowledge](/alphagov/accessibility-guidance/wiki/I-need-to-build-a-team-with-the-right-skills-and-knowledge)
 * [I need to know how to procure accessible services from third parties](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-procure-accessible-services-from-third-parties)
-* [I need to get support and guidance](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-support-and-guidance)
+* [I need to get support and guidance about accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-support-and-guidance-about-accessibility)
 * [I need to know how to make sure my content is accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-sure-my-content-is-accessible)
 * [I need to know how to design an accessible product or service](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-design-an-accessible-service)
 * [I need to know how to code for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-code-for-accessibility)
