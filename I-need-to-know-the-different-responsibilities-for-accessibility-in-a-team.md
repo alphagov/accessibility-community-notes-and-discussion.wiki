@@ -14,7 +14,7 @@ As a service or product manager, I need to know the different responsibilities f
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Card 23. Responsibility for accessibility within the service team
+Card 23. [Responsibility for accessibility within the service team](/alphagov/accessibility-guidance/wiki/Responsibility-for-accessibility-within-the-service-team)
 
 ### Is there any related content in Service Manual?
 
