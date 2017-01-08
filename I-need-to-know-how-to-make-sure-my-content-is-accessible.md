@@ -31,7 +31,8 @@ Commentary
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Card 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
+* Card 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
+* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
 
 ### Is there any related content in Service Manual?
 
