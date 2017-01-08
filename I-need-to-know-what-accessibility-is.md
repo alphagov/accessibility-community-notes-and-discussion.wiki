@@ -25,23 +25,21 @@ As someone on a service team, I need to understand what accessibility is, so tha
 * knows how to develop their knowledge of accessibility
 * knows what 'good' looks like
 
-## Need met by which content?
+## What type of content might meet this need? (eg content types and scope)
 
-Card 1. What is accessibility?<br>
-Card 9. Benefits of making accessible services
+* flat content guidance
+* case studies and examples (particularly of what 'good' looks like)
+* 'top 10' reasons why accessible services benefit everyone
 
-## Related content in Service Manual
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-n/a
+* Card 1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
+* Card 9. [Benefits of making accessible services](/alphagov/accessibility-guidance/wiki/Benefits-of-making-accessible-services)
 
-## Other related content (inside/outside GOV.UK)
+### Is there any related content in Service Manual?
 
-https://www.w3.org/WAI/intro/accessibility.php
+No.
 
 ## In proposition for Service Manual?
 
-Maybe. Debatable whether users need the context in order to pass their service assessment.
-
-May be considered useful rather than essential.
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+Yes. 
