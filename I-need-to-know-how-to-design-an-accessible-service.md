@@ -36,22 +36,13 @@ Designers.
 * checklist
 * discussion about how specific design/dev decisions have been made
 
-Commentary
-
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-* Card 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
-* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems
-
 ### Is there any related content in Service Manual?
 
 There's a whole [section on design](https://www.gov.uk/service-manual/design/), but very little specific reference to accessibility.
 
 There's also the [design patterns Hackpad](https://designpatterns.hackpad.com/).
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
-
+* Card 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
+* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems
