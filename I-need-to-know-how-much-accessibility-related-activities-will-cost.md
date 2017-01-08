@@ -20,18 +20,13 @@ Managers.
 ## What type of content might meet this need? (eg content types and scope)
 
 * flat content that tells users the things they need to budget for, how much they cost, and what to do if you can't afford them
-
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-Card 27. [Extra costs to budget for](/alphagov/accessibility-guidance/wiki/Extra-costs-to-budget-for)
+* checklist of activities and costs
 
 ### Is there any related content in Service Manual?
 
-[Scoping your service](https://www.gov.uk/service-manual/design/scoping-your-service) is the most closely related content, but it doesn't go into any detail about budgeting.
+[Spend controls: check if you need approval to spend money on a service](https://www.gov.uk/service-manual/agile-delivery/spend-controls-check-if-you-need-approval-to-spend-money-on-a-service#technology-spending-that-counts-as-part-of-your-total-spend) is probably the most closely-related content, and has a section about assisted digital spending.
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+Card 27. [Extra costs to budget for](/alphagov/accessibility-guidance/wiki/Extra-costs-to-budget-for)
 
