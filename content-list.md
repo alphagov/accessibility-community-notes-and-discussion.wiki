@@ -11,7 +11,7 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 5. [WCAG 2.0 explained](/alphagov/accessibility-guidance/wiki/WCAG-2.0-explained)
 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
 7. [Assistive technologies: introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
-8. Communication support
+8. [Communication support](/alphagov/accessibility-guidance/wiki/Communication-support)
 9. [Benefits of making services accessible](/alphagov/accessibility-guidance/wiki/Benefits-of-making-accessible-services)
 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
