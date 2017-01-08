@@ -15,4 +15,5 @@ The discovery found that most people didn’t know much about WCAG and rely just
 
 ## Meets which user needs
 
-[I need to know why my service must be accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-must-be-accessible)
+* [I need to know why my service must be accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-must-be-accessible)
+* [I need to know what's needed to pass the service assessment](/alphagov/accessibility-guidance/wiki/I-need-to-know-what's-needed-to-pass-the-service-assessment)
