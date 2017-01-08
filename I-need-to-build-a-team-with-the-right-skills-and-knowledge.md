@@ -2,6 +2,10 @@
 
 As a service or product manager, I need to build a team with the right skills and knowledge, so that I have a team with good accessibility skills and knowledge
 
+## User group
+
+Managers.
+
 ## The need is met when the user
 
 * knows that their team may need to be upskilled in accessibility (and understands the barriers)
@@ -14,12 +18,7 @@ As a service or product manager, I need to build a team with the right skills an
 
 ## What type of content might meet this need? (eg content types and scope)
 
-* flat content that specifies ways to build a team with the right accessibility skills
-
-
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-No.
+* flat content guidance
 
 ### Is there any related content in Service Manual?
 
@@ -27,9 +26,6 @@ No.
 
 Depending on the level of detail we're going into, it might be possible to add our content to this page.
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
-
+Not specifically, although there's probably some overlap with [Responsibility for accessibility within the service team](/alphagov/accessibility-guidance/wiki/Responsibility-for-accessibility-within-the-service-team).
