@@ -26,7 +26,7 @@ This type of content could also serve as navigation tool to more detailed conten
 
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Possibly 21. How to approach accessibility.
+Possibly 21. [How to approach accessibility](/alphagov/accessibility-guidance/wiki/How-to-approach-accessibility)
 
 Comment from Linda: the content on 'testing your service' is heavily interlinked with content on 'what to do and when'. Ideally as users gain an understanding of e.g. what an audit is, they will also know at what point in the development of their service they should be doing it.
 
