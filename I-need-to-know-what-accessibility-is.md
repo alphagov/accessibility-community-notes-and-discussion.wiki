@@ -2,6 +2,10 @@
 
 As someone on a service team, I need to understand what accessibility is, so that I understand how accessibility issues could affect my service.
 
+## User group
+
+Whole team.
+
 ## The need is met when the user
 
 * knows that accessibility is about creating things that are inclusive
@@ -31,15 +35,13 @@ As someone on a service team, I need to understand what accessibility is, so tha
 * case studies and examples (particularly of what 'good' looks like)
 * 'top 10' reasons why accessible services benefit everyone
 
+### Is there any related content in Service Manual?
+
+No.
+
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 * Card 1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
 * Card 9. [Benefits of making accessible services](/alphagov/accessibility-guidance/wiki/Benefits-of-making-accessible-services)
 
-### Is there any related content in Service Manual?
 
-No.
-
-## In proposition for Service Manual?
-
-Yes. 
