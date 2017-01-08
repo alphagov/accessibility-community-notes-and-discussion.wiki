@@ -18,16 +18,11 @@ Testers, managers.
 * flat content guidance
 * draft requirements doc
 
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-Card 14. [How to check your service is accessible](/alphagov/accessibility-guidance/wiki/How-to-check-if-your-service-is-accessible)
-
 ### Is there any related content in Service Manual?
 
 No.
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
+Card 14. [How to check your service is accessible](/alphagov/accessibility-guidance/wiki/How-to-check-if-your-service-is-accessible)
 
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
