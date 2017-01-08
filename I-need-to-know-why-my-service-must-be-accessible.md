@@ -6,7 +6,7 @@ As a someone on a service team, I need to know why my service needs to be access
 
 Whole team.
 
-## The need is met when
+## The need is met when the user
 
 * knows that the Equality Act 2010 prohibits discrimination against people with a disability	
 * knows what the Equality Act defines as a disability
