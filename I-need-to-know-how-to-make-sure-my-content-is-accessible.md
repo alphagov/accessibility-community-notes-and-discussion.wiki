@@ -25,14 +25,7 @@ Content designers
 ## What type of content might meet this need? (eg content types and scope)
 
 * flat content guidance
-* checklist
-
-Commentary
-
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-* Card 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
-* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
+* checklist of things to check for / things they should have done
 
 ### Is there any related content in Service Manual?
 
@@ -40,9 +33,8 @@ No, but there's other guidance for content designers on GOV.UK - [guidance on co
 
 Keith Emmerson (content lead for guidance on GOV.UK) - "The most important thing as far as I'm concerned at the moment is that there is only one source of guidance for cross-government writing, so I want to encompass as much as is appropriate into the style guide."
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+* Card 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
+* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
 
