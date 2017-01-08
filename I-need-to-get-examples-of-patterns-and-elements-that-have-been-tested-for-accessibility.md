@@ -24,20 +24,11 @@ Developers.
 * flat content guidance
 * patterns
 
-Commentary
-
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-Card 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
-
 ### Is there any related content in Service Manual?
 
 Yes: [Working with patterns](https://www.gov.uk/service-manual/design#working-with-patterns) and [Find patterns](https://www.gov.uk/service-manual/design#find-patterns). 
 
-## In proposition for Service Manual?
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
-
+Card 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
 
