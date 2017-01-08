@@ -4,7 +4,7 @@ It's not a final list of the content items we're publishing. It's subject to cha
 
 The numbers are those we gave to each item for the user research 'card sort' exercise in December.
 
-1. What is accessibility?
+1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
 3. [Accessibility and the service assessment](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-service-assessment)
 4. [Accessibility and the law](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-law)
