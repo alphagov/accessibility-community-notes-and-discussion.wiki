@@ -2,6 +2,10 @@
 
 As a service or product manager, I need to know what's needed to pass the service assessment, so that I make sure my service passes the assessment.
 
+## User group
+
+Managers.
+
 ## The need is met when the user
 
 * knows what they need to do for each product phase for a service assessment - discovery, alpha, beta and live
@@ -18,18 +22,14 @@ As a service or product manager, I need to know what's needed to pass the servic
 * flat content guidance
 * checklist of things you'll be assessed on at each phase
 
-### Is the need met by content we used in the card sort?
-
-* Card 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
-* Card 3. [Accessibility and the service assessment](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-service-assessment)
-* Card 5. [WCAG 2.0 explained](/alphagov/accessibility-guidance/wiki/WCAG-2.0-explained)
-
 ### Is there any related content in Service Manual?
 
 Our existing introduction page [Making your service accessible](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
 
 There are also sections on what you need to do by the end of each phase, eg [What you need by the end of beta](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works#what-you-need-by-the-end-of-beta).
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
+* Card 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
+* Card 3. [Accessibility and the service assessment](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-service-assessment)
+* Card 5. [WCAG 2.0 explained](/alphagov/accessibility-guidance/wiki/WCAG-2.0-explained)
