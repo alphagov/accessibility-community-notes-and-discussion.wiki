@@ -12,7 +12,7 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
 7. [Assistive technologies: introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
 8. Communication support
-9. Benefits of making services accessible
+9. [Benefits of making services accessible](/alphagov/accessibility-guidance/wiki/Benefits-of-making-accessible-services)
 10. Before you start: avoiding common accessibility problems
 11. [Writing accessible content](/alphagov/accessibility-guidance/wiki/Writing-accessible-content)
 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
