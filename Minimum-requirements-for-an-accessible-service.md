@@ -20,4 +20,5 @@ Make it really clear what services needs to be made accessible and what constitu
 
 ## Meets which user needs
 
-[I need to know why my service must be accessible](https://github.com/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-must-be-accessible)
+* [I need to know why my service must be accessible](https://github.com/alphagov/accessibility-guidance/wiki/I-need-to-know-why-my-service-must-be-accessible)
+* [I need to know what's needed to pass the service assessment](/alphagov/accessibility-guidance/wiki/I-need-to-know-what's-needed-to-pass-the-service-assessment)
