@@ -21,7 +21,7 @@ Whole team (led by accessibility lead or service/product manager).
 * a 'timeline' or project plan that maps all activities by service assessment phase and role (manager, service team)
 * a sample project plan / timeline
 
-This type of content could also serve as navigation tool to more detailed content (and as such could be fairly top-level if it was in the intro guide 'Making your service accessible').
+This type of content could also serve as navigation tool to more detailed content (and as such could be fairly top-level if it was in the intro guide [Making your service accessible](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction)).
 
 ### Is there any related content in Service Manual?
 
