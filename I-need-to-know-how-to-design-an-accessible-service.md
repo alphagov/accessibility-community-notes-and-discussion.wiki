@@ -45,4 +45,4 @@ There's also the [design patterns Hackpad](https://designpatterns.hackpad.com/).
 ### Is the need met by content we used in the card sort?
 
 * Card 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
-* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems
+* Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
