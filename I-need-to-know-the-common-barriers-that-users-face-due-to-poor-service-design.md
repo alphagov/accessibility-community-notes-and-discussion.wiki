@@ -23,7 +23,7 @@ Whole team
 
 There's guidance for the main user groups for this need (content designers, designers, developers), but nothing specifically about common mistakes that can lead to accessibility problems.
 
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
+### Is the need met by content we used in the card sort?
 
 Card 10. [Before you start: avoiding common accessibility problems](/alphagov/accessibility-guidance/wiki/Before-you-start:-avoiding-common-accessibility-problems)
 
