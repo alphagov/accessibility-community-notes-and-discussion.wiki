@@ -30,7 +30,7 @@
 * [I need to know how to use an automated accessibility testing tool](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-use-an-automated-accessibility-testing-tool)
 * [I need to know how to do a manual accessibility test](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-do-a-manual-accessibility-test)
 * [I need to know how to test my service with assistive technologies](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-test-my-service-with-assistive-technologies)
-* [I need to know how to get an accessibility audit](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-an-accessibility-audit)
+* [I need to know how to get an accessibility audit](/alphagov/accessibility-guidance/wiki/I-need-to-get-an-accessibility-audit)
 * [I need to know how to do usability testing with people with disabilities](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-do-usability-testing-with-people-with-disabilities)
 * [I need to know how to get or create personas](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-or-create-personas)
 * [I need to know how to get an expert review](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-get-an-expert-review)
