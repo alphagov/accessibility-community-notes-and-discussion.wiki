@@ -24,7 +24,7 @@ Whole team
 
 No.
 
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
+### Is the need met by content we used in the card sort?
 
 * Card 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
 * Card 7. [Assistive technologies: an introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
