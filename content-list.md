@@ -25,7 +25,7 @@ The numbers are those we gave to each item for the user research 'card sort' exe
 19. [Getting an accessibility audit](/alphagov/accessibility-guidance/wiki/Getting-an-accessibility-audit)
 20. [Learn more about accessibility: websites, networks and other resources](/alphagov/accessibility-guidance/wiki/Learn-more-about-accessibility:-websites,-networks-and-other-resources)
 21. How to approach accessibility
-22. Choosing and working with suppliers
+22. [Choosing and working with suppliers](/alphagov/accessibility-guidance/wiki/Choosing-and-working-with-suppliers)
 23. [Responsibility for accessibility within the service team](/alphagov/accessibility-guidance/wiki/Responsibility-for-accessibility-within-the-service-team)
 24. [User research: practicalities and etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
 25. [User research: planning](/alphagov/accessibility-guidance/wiki/User-research:-planning)
