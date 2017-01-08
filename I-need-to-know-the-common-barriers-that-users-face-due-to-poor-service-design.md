@@ -18,6 +18,7 @@ Whole team
 ## What type of content might meet this need? (eg content types and scope)
 
 * flat content guidance with examples
+* table of common mistakes by impairment, WCAG principle, role (content, design, code) or feature
 
 ### Is there any related content in Service Manual?
 
