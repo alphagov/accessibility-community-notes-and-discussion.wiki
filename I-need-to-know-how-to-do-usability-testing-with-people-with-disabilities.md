@@ -4,7 +4,7 @@ As a user researcher, I need to know how to do usability testing with people wit
 
 ## User groups
 
-User researchers
+User researchers.
 
 ## The need is met when the user
 
@@ -37,19 +37,13 @@ User researchers
 * checklist: things to look for when doing usability testing
 * checklist: preparing for a usability testing session
 
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-* Card 24. [User research: practicalities & etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
-* Card 25. [User research: planning](/alphagov/accessibility-guidance/wiki/User-research:-planning)
-* Card 26. [User research: finding participants](/alphagov/accessibility-guidance/wiki/User-research:-finding-participants)
-
 ### Is there any related content in Service Manual?
 
 There's a whole [section on user research](https://www.gov.uk/service-manual/user-research) which includes information about user research in the different design phases, choosing a location for user research, finding user research participants, and writing a recruitment brief. There's no information specifically about user research for accessibility.
 
-## In proposition for Service Manual?
+### Is the need met by content we used in the card sort?
 
-Yes
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+* Card 24. [User research: practicalities & etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
+* Card 25. [User research: planning](/alphagov/accessibility-guidance/wiki/User-research:-planning)
+* Card 26. [User research: finding participants](/alphagov/accessibility-guidance/wiki/User-research:-finding-participants)
 
