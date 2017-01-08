@@ -20,18 +20,12 @@ Whole team
 * flat content guidance
 * tables of statistics
 
-### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
-
-* Card 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
-* Card 7. [Assistive technologies: an introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
-
 ### Is there any related content in Service Manual?
 
 No.
 
-## In proposition for Service Manual?
+### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
-Maybe. Is this context, or is it information that gives service teams insight?
-
-> The SM provides guidance for teams creating government digital services. It's designed to help teams meet the Service Standard and pass their service assessments. It only includes information necessary for building good services - we should link out to information that's more broadly useful. (from blog post [Service Manual preparing for beta](https://gds.blog.gov.uk/2015/12/21/service-manual-preparing-for-beta/)).
+* Card 6. [Who you might exclude if your service isn't accessible](/alphagov/accessibility-guidance/wiki/Who-you-might-exclude-if-your-service-isn't-accessible)
+* Card 7. [Assistive technologies: an introduction](/alphagov/accessibility-guidance/wiki/Assistive-technologies:-an-introduction)
 
