@@ -25,7 +25,7 @@ This type of content could also serve as navigation tool to more detailed conten
 
 ### Is there any related content in Service Manual?
 
-Not really. The most closely-related content is under [Phases of an agile project](https://www.gov.uk/service-manual/agile-delivery#phases-of-an-agile-project), which outlines how each phase works.
+The most closely-related content is under [Phases of an agile project](https://www.gov.uk/service-manual/agile-delivery#phases-of-an-agile-project), which outlines how each phase works.
 
 ### Is the need met by content we used in the card sort?
 
