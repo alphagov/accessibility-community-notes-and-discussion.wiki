@@ -32,7 +32,7 @@ User researchers.
 ## What type of content might meet this need? (eg content types and scope)
 
 * flat content guidance
-* template or sample for screeners
+* template or sample screeners
 * template or sample requirements doc (if you're using a recruitment agency or charity) 
 * checklist: things to look for when doing usability testing
 * checklist: preparing for a usability testing session
