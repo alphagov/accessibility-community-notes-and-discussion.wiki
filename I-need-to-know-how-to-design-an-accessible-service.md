@@ -42,6 +42,11 @@ There's a whole [section on design](https://www.gov.uk/service-manual/design/), 
 
 There's also the [design patterns Hackpad](https://designpatterns.hackpad.com/).
 
+### Is there any other related content on GOV.UK (eg the blog)?
+
+[Colour contrast: why does it matter?](https://accessibility.blog.gov.uk/2016/06/17/colour-contrast-why-does-it-matter/) is relevant.
+
+
 ### Is the need met by content we used in the card sort?
 
 * Card 12. [Designing for accessibility](/alphagov/accessibility-guidance/wiki/Designing-for-accessibility)
