@@ -26,6 +26,10 @@ Developers.
 
 [Working with frontend](https://www.gov.uk/service-manual/design#working-with-frontend) - there are a couple of references to accessibility, but no specific guidance that meets the acceptance criteria above.
 
+### Is there any other related content on GOV.UK (eg the blog)?
+
+* [Patterns for accessible webchats](https://accessibility.blog.gov.uk/2016/12/09/patterns-for-accessible-webchats/)
+
 ### Is the need met by content we used in the card sort?
 
 Card 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
