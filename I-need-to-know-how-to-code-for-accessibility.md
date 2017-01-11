@@ -32,6 +32,11 @@ Developers.
 
 There's some overlap in the [Building your service: the frontend](https://www.gov.uk/service-manual/technology#building-your-service-the-frontend).
 
+### Is there any other related content on GOV.UK (eg the blog)?
+
+* [Using the fieldset and legend elements](https://accessibility.blog.gov.uk/2016/07/22/using-the-fieldset-and-legend-elements/)
+* [Using navigation landmarks](https://accessibility.blog.gov.uk/2016/05/27/using-navigation-landmarks/)
+
 ### Is the need met by content we used in the card sort?
 
 * Card 13. [Coding for accessibility](/alphagov/accessibility-guidance/wiki/Coding-for-accessibility)
