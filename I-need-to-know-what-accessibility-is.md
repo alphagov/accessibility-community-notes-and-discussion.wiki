@@ -39,6 +39,10 @@ Whole team.
 
 No.
 
+###Is there any other related content on GOV.UK (eg the blog)?
+
+Yes. [What we mean when we talk about accessibility](https://accessibility.blog.gov.uk/2016/05/16/what-we-mean-when-we-talk-about-accessibility-2/)
+
 ### Is the need met by [content](https://github.com/alphagov/accessibility-guidance/wiki/content-list) we used in the card sort?
 
 * Card 1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
