@@ -23,7 +23,11 @@ Testers, managers.
 
 ### Is there any related content in Service Manual?
 
-No.
+Just our existing introduction page [Making your service accessible](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction).
+
+### Is there any other related content on GOV.UK?
+
+* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
 
 ### Is the need met by content we used in the card sort?
 
