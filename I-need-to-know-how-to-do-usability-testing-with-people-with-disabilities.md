@@ -41,6 +41,11 @@ User researchers.
 
 There's a whole [section on user research](https://www.gov.uk/service-manual/user-research) which includes information about user research in the different design phases, choosing a location for user research, finding user research participants, and writing a recruitment brief. There's no information specifically about user research for accessibility.
 
+### Is there any other related content on GOV.UK (eg the blog)?
+
+* [Research with blind users on mobile devices](https://accessibility.blog.gov.uk/2016/06/09/research-with-blind-users-on-mobile-devices/)
+* [Experiencing digital accessibility first hand](https://accessibility.blog.gov.uk/2016/05/18/experiencing-digital-accessibility-first-hand/)
+
 ### Is the need met by content we used in the card sort?
 
 * Card 24. [User research: practicalities & etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
