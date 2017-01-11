@@ -27,6 +27,11 @@ This type of content could also serve as navigation tool to more detailed conten
 
 The most closely-related content is under [Phases of an agile project](https://www.gov.uk/service-manual/agile-delivery#phases-of-an-agile-project), which outlines how each phase works.
 
+### Is there any other related content on GOV.UK (eg the blog)?
+
+There's some stuff about what some departments do at [What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/).
+
+
 ### Is the need met by content we used in the card sort?
 
 * Card 21. [How to approach accessibility](/alphagov/accessibility-guidance/wiki/How-to-approach-accessibility)
