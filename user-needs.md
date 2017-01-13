@@ -20,7 +20,7 @@
 * [I need to know how to make sure my content is accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-sure-my-content-is-accessible)
 * [I need to know how to design an accessible product or service](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-design-an-accessible-service)
 * [I need to know how to code for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-code-for-accessibility)
-* [I need to know how to make elements accessible](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-elements-accessible)
+* [I need to know how to make specific features of my service accessible (eg design elements and patterns)](/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-make-specific-features-of-my-service-accessible-(eg-design-elements-and-patterns))
 * [I need to know the common technical issues service users might face](/alphagov/accessibility-guidance/wiki/I-need-to-know-the-common-technical-issues-service-users-might-face)
 * [I need to get examples of patterns and elements that have been tested for accessibility](/alphagov/accessibility-guidance/wiki/I-need-to-get-examples-of-patterns-and-elements-that-have-been-tested-for-accessibility)
 
