@@ -1,8 +1,8 @@
-This is a list of content we've proposed that'll meet our [user needs](/alphagov/accessibility-guidance/wiki/user-needs). 
+This is a list of source content, some of which we'll use to meet our [user needs](/alphagov/accessibility-guidance/wiki/user-needs). 
 
-It's not a final list of the content items we're publishing. It's subject to change based on, for example, feedback from the December user research, and a more rigorous matching against the user needs. 
+It's **not** a final list of the content items we're publishing. 
 
-The numbers are those we gave to each item for the user research 'card sort' exercise in December.
+(The numbers are those we gave to each item for the user research 'card sort' exercise in December.)
 
 1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
 2. [Minimum requirements for an accessible service](/alphagov/accessibility-guidance/wiki/Minimum-requirements-for-an-accessible-service)
