@@ -13,6 +13,10 @@ Developers.
 * has access to examples and definitive answers
 * knows how to write semantic html
 * knows how to validate html and css
+* knows how to use progressive enhancement
+* knows the difference between decorative and informative images
+* knows that decorative images must not have alternative text
+* knows that tables should only be used for data, not for layout
 * knows how to code fieldset, legend and label elements correctly for accessibility
 * knows how to associate form field hints correctly
 * knows that ARIA regions should be coded for the banner, main, navigation, and footer (contentinfo) parts of the page, as a minimum
