@@ -31,3 +31,7 @@ Just our existing introduction page [Making your service accessible](https://www
 * Card 4. [Accessibility and the law](/alphagov/accessibility-guidance/wiki/Accessibility-and-the-law)
 * Card 5. [WCAG 2.0 explained](/alphagov/accessibility-guidance/wiki/WCAG-2.0-explained)
 
+## Notes
+
+Get legal advice on the content before it's published (to ensure our interpretation of the law is correct).
+
