@@ -8,11 +8,12 @@ Managers.
 
 ## The need is met when the user
 
+* knows how to procure something
+* knows how to ensure accessibility is considered
 * knows what to include in a tendering brief or contract with a third-party supplier
 * knows how to write an accessibility brief (or include as part of a requirements document to support a tendering process)
-* knows they shouldn't have to pay to fix common accessibility issues
-* knows how to procure external audits 
-* knows how to work with third parties to find participants for user research (SB - do we need this here if it's also in the ACs for [I need to know how to do usability testing](https://github.com/alphagov/accessibility-guidance/wiki/I-need-to-know-how-to-do-usability-testing-with-people-with-disabilities)?)
+* knows how to evaluate a potential supplier to make sure they have the right skills and experience in accessibility
+* knows how to make sure they don't incur additional costs (eg for fixes to accessibility problems)
 
 ## What type of content might meet this need? (eg content types and scope)
 
@@ -29,3 +30,8 @@ We could meet the user need by updating existing service manual content (and per
 
 Card 22. [Choosing and working with suppliers](/alphagov/accessibility-guidance/wiki/Choosing-and-working-with-suppliers)
 
+## Notes
+
+This user need is about buying parts of the actual service (eg a particular function or pattern). 
+
+We need to understand the whole procurement process better. We also need to question how many third parties in the Digital Marketplace can actually provide accessible services and products at the moment (ie is this realistic?).
