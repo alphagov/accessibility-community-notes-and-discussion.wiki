@@ -8,7 +8,7 @@ Whole team.
 
 ## The need is met when the user
 
-* knows that accessibility is about creating things that are inclusive
+* knows that accessibility is about creating things that don't exclude people, especially people with disabilities
 * knows that this refers to services, information, software, events and environments
 * knows that this includes online and off-line parts of a service including support
 * knows that this includes content that is easy to understand
@@ -18,7 +18,7 @@ Whole team.
 * knows that this includes the provision of alternative formats for people that can't use digital content - such as large print, braille and audio
 * knows that this includes the provision of content in multiple languages - such as BSL and Easy Read
 * knows that this includes the provision of multiple communication channels - web, paper, SMS, email, phone and face to face
-* knows that this includes the provision of communication support - BSL, lip reading
+* knows that this includes the provision of communication support - BSL, lip reading, etc
 * knows that this includes built environments
 * knows the difference between accessibility and assisted digital
 * understands the different terms that are being used to describe disability and accessibility (eg access needs, accessibility, etc)
@@ -28,6 +28,7 @@ Whole team.
 * knows where to find good resources to learn more about accessibility
 * knows how to develop their knowledge of accessibility
 * knows what 'good' looks like
+- knows that WCAG 2.0 says websites should be perceivable, operable, understandable and robust
 
 ## What type of content might meet this need? (eg content types and scope)
 
@@ -48,4 +49,9 @@ Yes. [What we mean when we talk about accessibility](https://accessibility.blog.
 * Card 1. [What is accessibility?](/alphagov/accessibility-guidance/wiki/What-is-accessibility%3F)
 * Card 9. [Benefits of making accessible services](/alphagov/accessibility-guidance/wiki/Benefits-of-making-accessible-services)
 
+## Notes
+
+We need to define what we mean by accessibility - ie people with disabilities vs everyone (includes assisted digital).
+
+We need to consider minimum requirements in the context of what we define accessibility to be.
 
