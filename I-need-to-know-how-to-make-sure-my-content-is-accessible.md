@@ -21,6 +21,10 @@ Content designers
 * understands why html is more accessible than PDF and other formats
 * knows the importance of plain English, and understands the difference between "clear and simple" and "plain English" 
 * knows how WCAG applies to their role
+* knows that links need to be understandable both in and out of context
+* knows the difference between decorative and informative images
+* knows that decorative images must not have alternative text
+
 
 ## What type of content might meet this need? (eg content types and scope)
 
