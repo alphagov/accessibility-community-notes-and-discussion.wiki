@@ -1,4 +1,4 @@
-This is a list of source content, some of which we'll use to meet our [user needs](/alphagov/accessibility-guidance/wiki/user-needs). 
+This is a list of **source content** that'll help us meet our [user needs](/alphagov/accessibility-guidance/wiki/user-needs). 
 
 It's **not** a final list of the content items we're publishing. 
 
