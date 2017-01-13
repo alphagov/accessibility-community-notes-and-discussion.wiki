@@ -1,6 +1,6 @@
 ## User need
 
-As a developer, I need to know the common technical issues service users might face, so that I can avoid them and ensure the service is accessible.
+As a developer, I need to know how to avoid and fix compatibility issues with assistive technologies, so that I can ensure the service is accessible.
 
 ## User group
 
@@ -8,7 +8,6 @@ Developers.
 
 ## The need is met when the user
 
-* knows that changing a setting on a page mustn't affect earlier parts of the page without letting screenreader users know
 * knows how to avoid common issues encountered by screen reader users
 * knows how to avoid common issues encountered by speech recognition users
 * knows how to avoid common issues encountered by screen magnification users
