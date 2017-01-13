@@ -1,18 +1,19 @@
 ## User need
 
-As a developer, I need to know how to make elements accessible, so that I produce accessible page templates.
+As a developer, designer or content designer, I need to know how to make specific features of my service accessible (eg design elements and patterns), so that I don't accidentally introduce barriers or problems.
 
 ## User group
 
-Developers.
+Content designers, designers, developers.
 
 ## The need is met when the user
 
+* knows how to make images accessible
 * knows how to make forms accessible
 * knows how to make tables accessible
 * knows how to make charts accessible
 * knows how to make video accessible
-* knows how to make dynamic content available
+* knows how to make dynamic content accessible
 * knows how to make security timeouts accessible
 * knows the issues that people commonly face when inverting colours and how to avoid them
 * knows the rationale behind an accessible design pattern
