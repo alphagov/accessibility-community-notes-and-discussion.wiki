@@ -35,4 +35,6 @@ Just our existing introduction page [Making your service accessible](https://www
 * Card 18. [How to test with assistive technologies](/alphagov/accessibility-guidance/wiki/How-to-test-your-service-with-assistive-technologies)
 * Card 28. [Getting access to assistive technologies](/alphagov/accessibility-guidance/wiki/Getting-access-to-assistive-technologies)
 
+##Notes
 
+Ben Good (Customer Insight Manager at HMRC) sent a link to [a report](http://clickawaypound.com/cap16finalreport.html) that shows that 71% of users of Assistive Technology will not return to a site where they encounter access barriers. Worth including as a 'why you need to do this'?
