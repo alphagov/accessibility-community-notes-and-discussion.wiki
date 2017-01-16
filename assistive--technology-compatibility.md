@@ -1,0 +1,1 @@
+* [Testing form functionality with different assistive technology](https://make.wordpress.org/accessibility/2017/01/16/testing-form-functionality-with-different-assistive-technology/)
