@@ -8,6 +8,7 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 ## Guidance
 * [[BDF Procurement and supply partners|http://technologytaskforce.org/accessible-technology-charter/procurement-and-supply-partners/]]
 * [[Australian Government: Accessibility for Web related ICT Procurements |https://www.dto.gov.au/files/Accessibility-for-Web-related-ICT-Procurement.pdf]]
+* [NC State University - Procurement](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/procurement/)
 
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
