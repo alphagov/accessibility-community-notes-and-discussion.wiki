@@ -1,4 +1,13 @@
+## Checklists
+* [18F accessibility checklist](https://pages.18f.gov/accessibility/checklist/)
 * [Voxmedia Accessibility Guidelines](http://accessibility.voxmedia.com/)
 * [WebAIM's WCAG 2.0 Checklist](http://webaim.org/standards/wcag/checklist)
-* [RGAA - French government's General Accessibility Reference for Administrations](http://rgaa.tanaguru.com/en/criteres.html)
+* [University of Michigan - Accessibility Quick Guide](http://webaccess.hr.umich.edu/best/quickguide.html)
+* [Enigmatic Web - Accessibility Checklist](http://www.enigmaticweb.com/index.php/blog/accessibilityChecklist)
+* [RGAA 3 2016 - Criteria - English translation](http://disic.github.io/rgaa_referentiel_en/criteria.html)
 * [BBC HTML Accessibility Standards v2.0](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/html/)
+
+## Handbooks
+* [NC State University - IT Accessibility Handbook](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/developers/accessibility-handbook/)
+* [OGCIO : Web Accessibility Handbook](http://www.ogcio.gov.hk/en/community/web_accessibility/handbook/index.htm)
+* [OGCIO : Mobile Application Accessibility Handbook](http://www.ogcio.gov.hk/en/community/web_accessibility/maahandbook/)
