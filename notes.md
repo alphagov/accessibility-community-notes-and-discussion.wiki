@@ -11,7 +11,7 @@
 * [[Accessibility Principles|accessibility-principles]]
 * [[Example of principles and standards|principles-and-standards]]
 * [[Resources|resources]]
-* [[Checklists|checklists]]
+* [[Checklists and handbooks|checklists-and-handbooks]]
 
 ## Best practice by aspect
 * [[Accessible Content|accessible-content]]
