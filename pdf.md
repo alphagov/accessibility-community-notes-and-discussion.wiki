@@ -1,1 +1,1 @@
-*[Siteimprove - How to create accessible PDFs](https://cdn2.hubspot.net/hubfs/321800/Content/eBooks_Guides_Whitepapers/EN_How-to-create-accessible-pdfs.pdf)
+* [Siteimprove - How to create accessible PDFs](https://cdn2.hubspot.net/hubfs/321800/Content/eBooks_Guides_Whitepapers/EN_How-to-create-accessible-pdfs.pdf)
