@@ -16,6 +16,8 @@
 * [[Business Disability Forum Accessible Technology Charter|http://technologytaskforce.org/accessible-technology-charter/]]
 * [Mandate 376: Key principles for accessible procurement](http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement)
 * [Manifesto for Accessible User Experience](https://accessibleux.org/manifesto-for-accessible-user-experience/)
+* [Transport for London Web Accessibility Standard](http://content.tfl.gov.uk/onl-std-010-web-accessibility-standard.pdf)
+* [BBC HTML Accessibility Standards](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/)
 
 ## Paid for standards
 * [ISO 9241-20:2008(en) Ergonomics of human-system interaction — Part 20: Accessibility guidelines for information/communication technology (ICT) equipment and services](https://www.iso.org/obp/ui/#iso:std:iso:9241:-20:ed-1:v1:en)
