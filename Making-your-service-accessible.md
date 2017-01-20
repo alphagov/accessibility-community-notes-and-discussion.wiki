@@ -22,7 +22,7 @@ You should include accessibility in your planning and testing from the start. Pr
 
 Don’t rely on one activity to test your service. You’ll fix more issues and be more confident that your service is accessible if you use a range of activities. 
 
-## Making sure your service is usable by people with disabilities
+### Making sure your service is usable by people with disabilities
 
 You should check that your service is usable by people with disabilities, including people who use assistive technologies like screen readers and screen magnifiers.
 
@@ -42,7 +42,7 @@ If you can’t do this testing yourself, you can find a supplier in the [Digital
 
 You can also get general feedback from disabled users by getting experienced testers to do an expert review. The [Digital Accessibility Centre](http://www.digitalaccessibilitycentre.org/index.php/services) can help find you a tester. [FACT CHECK QUESTION FOR LEONIE - HOW ELSE CAN USERS GET AN EXPERT REVIEW?]
 
-##Checking your service meets WCAG 2.0
+### Checking your service meets WCAG 2.0
 
 The WCAG 2.0 guidelines help organisations make their websites more accessible to people with disabilities.
 
@@ -54,7 +54,7 @@ You should test your service by:
 * checking each feature in your service yourself against WCAG success criteria - this can help you find more issues than an automated tool
 * getting an accessibility audit - you can find a supplier in the [Digital Marketplace](https://www.digitalmarketplace.service.gov.uk/)
 
-## Testing with assistive technologies
+### Testing with assistive technologies
 
 Your service should work with common assistive technologies including screen magnifiers, screen readers and speech recognition tools. You should do one of the following:
 
