@@ -2,7 +2,7 @@ If you’re developing a service for GOV.UK, you need to make sure it’s as inc
 
 Nearly 20% of people in the UK have a disability. You may be breaking the law if you exclude anyone based on disability.
 
-You’ll be asked how you know that your service is accessible if you have a [service assessment](https://www.gov.uk/service-manual/service-assessments). Even if you’re not having a service assessment, you should still build a service that’s available to the greatest number of your users.
+You’ll be asked how you know that your service is accessible if you have a [service assessment](https://www.gov.uk/service-manual/service-assessments). Even if you’re not having a service assessment, you should still be confident that your service meets the standard.
 
 If you think that your service (or part of your service) can’t be made accessible, [contact the accessibility team](mailto:accessibility-team@digital.cabinet-office.gov.uk).
 
