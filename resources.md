@@ -15,13 +15,20 @@
 * [Accessibility Weekly](http://us11.campaign-archive2.com/?u=884d5f16016183c67252bd18c&id=76dabfe32c&e=1beeaa2b9e)
 * [Webdev Newsletter](https://groups.google.com/a/d.umn.edu/forum/?hl=en#!forum/webdev)
 
+### Online Forums/Communityies
+* [Government Accessibility Google Group](https://www.gov.uk/service-manual/communities/accessibility-community)
+* [WebAIM: Web Accessibility E-mail Discussion List](http://webaim.org/discussion/)
+* [web-a11y slack channel](https://web-a11y.slack.com)
+
 ### Online Events (videos)
 * [Inclusive Design 24](http://www.inclusivedesign24.org/)
 * [Accessibility Summit](http://environmentsforhumans.com/2016/accessibility-summit)
 
-### Online training (free)
+### Online tutorial/training (free)
+* [Teach Access Tutorial](https://teachaccess.github.io/tutorial/)
 * [egghead.io: Start Building Accessible Web Applications Today](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
+* [Future Learn: Digital Accessibility - Enabling Participation in the Information Society](https://www.futurelearn.com/courses/digital-accessibility/)
 
 ### Online training and courses (paid)
 * [Deque University](https://dequeuniversity.com/)
