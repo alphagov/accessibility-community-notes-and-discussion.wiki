@@ -8,7 +8,7 @@
 * Accessibility audits 
 * Finding and paying user research participants
 * Communication support
-* Getting suppliers to make changes
+* Getting suppliers to make changes (out of MVP)
 * Accessibility specialists
 
 ## Meets which user needs
