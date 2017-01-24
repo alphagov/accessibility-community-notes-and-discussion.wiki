@@ -5,8 +5,8 @@
 ## Content
 
 * Getting familiar with the range of human capability and how people interact with services
-* Getting familiar with the common barriers and solutions
-* Using personas 
+* Getting familiar with the common barriers (in blog posts) and solutions
+* Using personas (content will come later)
 * Doing interviews and contextual enquiry
 * Getting feedback on early design and prototypes
 * Including users with disabilities in usability testing throughout your project
