@@ -1,4 +1,4 @@
-If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK Accessibility Standard. 
+If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK Accessibility Standard. Meeting the standard will give you confidence that your service can be used by people with disabilities.
 
 Nearly 20% of people in the UK have a disability. You may be breaking the law if you exclude anyone based on disability.
 
@@ -36,7 +36,7 @@ Users over 60 are more likely to have a disability or impairment. You should mak
 
 If you can’t do this testing yourself, you can find a supplier in the [Digital Marketplace](https://www.digitalmarketplace.service.gov.uk/). 
 
-You can also get general feedback from disabled users by getting experienced testers to do an expert review. The [Digital Accessibility Centre](http://www.digitalaccessibilitycentre.org/index.php/services) can help find you a tester. [FACT CHECK QUESTION FOR LEONIE - HOW ELSE CAN USERS GET AN EXPERT REVIEW?]
+You can also get general feedback from disabled users by getting experienced testers to do an expert review.
 
 ### Checking your service meets WCAG 2.0
 
