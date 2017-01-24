@@ -1,13 +1,13 @@
 * [Service Manual: captcha](https://github.com/gds-attic/government-service-design-manual/blob/master/service-manual/user-centred-design/resources/captcha.md)
 
 ## Google No Captcha
-### Positive review
-* [accessibility of Google’s No CAPTCHA](http://simplyaccessible.com/article/googles-no-captcha/)
-
 ### Test pages
 * [ReCAPTCHA test case](https://alastairc.ac/testing/recaptcha-test.html)
 
-### Issues
+### Positive review
+* [accessibility of Google’s No CAPTCHA](http://simplyaccessible.com/article/googles-no-captcha/)
+
+### Negative reviews
 * [reCAPTCHA Accessibility reVISTED](http://terrillthompson.com/blog/682)
 * [ReCAPTCHA Reboot](http://adrianroselli.com/2014/12/recaptcha-reboot.html)
 * [Thread: reCAPTCHA replacement](http://webaim.org/discussion/mail_thread?thread=7114)
