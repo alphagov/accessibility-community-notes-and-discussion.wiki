@@ -1,4 +1,4 @@
-If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK Accessibility Standard. Meeting the standard will give you confidence that your service can be used by people with disabilities.
+If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK Accessibility Standard.
 
 Nearly 20% of people in the UK have a disability. You may be breaking the law if you exclude anyone based on disability.
 
