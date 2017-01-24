@@ -1,6 +1,6 @@
 
-* [Captcha Alternatives and thoughts](https://www.w3.org/WAI/GL/wiki/Captcha_Alternatives_and_thoughts)
-
+* [Service Manual: captcha](https://github.com/gds-attic/government-service-design-manual/blob/master/service-manual/user-centred-design/resources/captcha.md)
+* [W3C: Captcha Alternatives and thoughts](https://www.w3.org/WAI/GL/wiki/Captcha_Alternatives_and_thoughts)
 
 ## Google No Captcha
 ### Positive review
