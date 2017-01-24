@@ -29,6 +29,8 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 * [The W3C Gap Analysis: Cognitive and Learning Disabilities - Dyslexia](https://w3c.github.io/wcag/coga/gap-analysis.html#dyslexia)
 * [Typography and dyslexia](http://bigelowandholmes.typepad.com/bigelow-holmes/2014/11/typography-dyslexia.html)
 * [About Dyslexia](http://www.dyslexia.com/about-dyslexia/)
+* [6 Surprising Bad Practices That Hurt Dyslexic Users](http://uxmovement.com/content/6-surprising-bad-practices-that-hurt-dyslexic-users/)
+* [Accessibility tips for people with dyslexia](http://simplyaccessible.com/article/user-needs-dyslexia/)
 
 ## Organisations
 * [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
