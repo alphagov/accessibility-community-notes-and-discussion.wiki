@@ -74,3 +74,4 @@
 ## Features
 * [[PDF|pdf]]
 * [[Tables|tables]]
+* [[Captcha|captcha]]
