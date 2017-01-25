@@ -1,16 +1,19 @@
-If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK Accessibility Standard.
+If you’re developing a service for GOV.UK, you must make sure it:
+
+- works for the greatest number of users, including people with disabilities
+- meets the GOV.UK accessibility standard
 
 Nearly 20% of people in the UK have a disability. You may be breaking the law if you exclude anyone based on disability.
 
-You’ll be asked how you know that your service is accessible if you have a [service assessment](https://www.gov.uk/service-manual/service-assessments). Even if you’re not having a service assessment, you should still be confident that your service meets the Standard.
+You’ll be asked how you know that your service is accessible if you have a [service assessment](https://www.gov.uk/service-manual/service-assessments). Even if you’re not having a service assessment, you should still be confident that your service meets the standard.
 
 If you think that your service (or part of your service) can’t be made accessible, [contact the accessibility team](mailto:accessibility-team@digital.cabinet-office.gov.uk).
 
 Accessibility is different from [assisted digital support](https://www.gov.uk/service-manual/helping-people-to-use-your-service/assisted-digital-support-introduction), which means helping users with low digital skills or limited access to the web.
 
-## How to make sure your service is accessible
+## Meeting the accessibility standard
 
-To meet the Standard, your service must:
+To meet the standard, your service must:
 
 * be usable by people with disabilities
 * meet Level AA of the Web Content Accessibility Guidelines (known as ‘WCAG 2.0’) as a minimum
