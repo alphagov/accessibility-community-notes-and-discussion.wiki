@@ -1,4 +1,6 @@
-If you’re developing a service for GOV.UK, you must make sure it meets the GOV.UK accessibility standard. This will help you make sure it works for the greatest number of users, including people with disabilities.
+If you’re developing a service for GOV.UK, you must make sure it meets the government accessibility standard. 
+
+An accessible service is one that a wide range of users can use and understand, including people with disabilities.
 
 Nearly 20% of people in the UK have a disability. You may be breaking the law if you exclude anyone based on disability.
 
@@ -13,26 +15,30 @@ Accessibility is different from [assisted digital support](https://www.gov.uk/se
 To meet the standard, your service must:
 
 * be usable by people with disabilities
-* meet Level AA of the Web Content Accessibility Guidelines (known as ‘WCAG 2.0’) as a minimum
+* meet at least Level AA of the Web Content Accessibility Guidelines, known as ‘WCAG 2.0’ for the online parts of your service
 * work on the most commonly used assistive technologies
 
-You should include accessibility in your planning and testing from the start. Problems will be harder and more expensive to fix if you find them late.
+Include accessibility in your planning and testing from the start. Problems will be harder and more expensive to fix if you find them late.
 
 ### Making sure your service is usable by people with disabilities
 
-You must check that your service is usable by people with disabilities, including people who use assistive technologies like screen readers and screen magnifiers.
+You must ensure that your service is usable by people with disabilities, including people who use assistive technologies like screen readers and screen magnifiers.
 
-The best way of doing this is testing it with users from your target audience as part of your [user research](https://www.gov.uk/service-manual/user-research). You should do this even if user research doesn’t show that users with disabilities are part of your target audience. Avoid using your own staff unless you’re designing a service only for them. 
+You must also identify the needs of people from the full range of human capability (visual, hearing, cognitive and mobility) and consider them in the design of your service.
+
+You must also work out the needs of users with a range of visual, mobility, hearing and cognitive abilities and consider them in the design of your service.
+
+The best way of doing this is testing it with users from your target audience as part of your [user research](https://www.gov.uk/service-manual/user-research). You must do this even if user research doesn’t show that users with disabilities are part of your target audience. Avoid using your own staff unless you’re designing a service only for them. 
 
 Do usability testing with people who:
 
 * are blind or partially sighted
 * are deaf or hard of hearing
-* have cognitive problems
+* have cognitive problems like autistism or dyslexia
 * have mobility or motor problems
 * have mental health problems that affect their daily activities
 
-Users over 60 are more likely to have a disability or impairment. You should make sure they’re represented. 
+Users over 60 are more likely to have a disability or impairment. You must make sure they’re represented. 
 
 If you can’t do this testing yourself, you can find a supplier in the [Digital Marketplace](https://www.digitalmarketplace.service.gov.uk/). 
 
@@ -42,7 +48,7 @@ You can also get general feedback from disabled users by getting experienced tes
 
 The WCAG 2.0 guidelines help organisations make their websites more accessible to people with disabilities.
 
-There are 3 levels: A, AA and AAA. Your service must meet all Level A and Level AA success criteria as a minimum.
+There are 3 levels: A, AA and AAA. Your service must meet all the Level A and Level AA success criteria that relate to your service. (For example, you have to meet the criteria for video if there's video content in your service.)
 
 You must test your service against the WCAG success criteria. You can do this by:
 
@@ -52,20 +58,20 @@ You must test your service against the WCAG success criteria. You can do this by
 
 ### Testing with assistive technologies
 
-Your service should work with common assistive technologies including screen magnifiers, screen readers and speech recognition tools. You should do one of the following:
+Your service must work with common assistive technologies including screen magnifiers, screen readers and speech recognition tools. You should do all the following:
 
 * do the testing yourself if you have the skills and technology in your team
 * get the testing done as part of an accessibility audit
 * do the testing as part of your usability testing 
 
-You should test on the following browsers and assistive technologies as a minimum. Research conducted in 2016 identified these as the most commonly used across GOV.UK.
+Test on the following browsers and assistive technologies as a minimum. [Research conducted in 2016](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/) identified these as the most commonly used across GOV.UK.
 
 Internet Explorer 11:
 
-* [Jaws](http://www.freedomscientific.com/Products/Blindness/JAWS) (screen reader)
+* [Jaws](http://www.freedomscientific.com/Products/Blindness/JAWS) version 17 (screen reader)
 * [ZoomText](http://www.aisquared.com/zoomtext/) (screen magnifier)
 * [Read and Write](https://www.texthelp.com/en-gb/products/read-and-write-family.aspx) (reading solution)
-* [Dragon Naturally Speaking](http://www.nuance.com/dragon/index.htm) (speech recognition)
+* [Dragon Naturally Speaking](http://www.nuance.com/dragon/index.htm) versions 11, 12 and 13 (speech recognition)
 
 Firefox:
 
@@ -73,5 +79,5 @@ Firefox:
 
 Safari:
 
-* [VoiceOver](https://www.apple.com/accessibility/osx/voiceover/) (screen reader)
+* [VoiceOver](https://www.apple.com/accessibility/osx/voiceover/) (screen reader) on iOS (mobile) and OS X (desktop)
 
