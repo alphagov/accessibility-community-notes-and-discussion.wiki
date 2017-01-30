@@ -24,8 +24,6 @@ Include accessibility in your planning and testing from the start. Problems will
 
 You must ensure that your service is usable by people with disabilities, including people who use assistive technologies like screen readers and screen magnifiers.
 
-You must also identify the needs of people from the full range of human capability (visual, hearing, cognitive and mobility) and consider them in the design of your service.
-
 You must also work out the needs of users with a range of visual, mobility, hearing and cognitive abilities and consider them in the design of your service.
 
 The best way of doing this is testing it with users from your target audience as part of your [user research](https://www.gov.uk/service-manual/user-research). You must do this even if user research doesn’t show that users with disabilities are part of your target audience. Avoid using your own staff unless you’re designing a service only for them. 
@@ -48,7 +46,7 @@ You can also get general feedback from disabled users by getting experienced tes
 
 The WCAG 2.0 guidelines help organisations make their websites more accessible to people with disabilities.
 
-There are 3 levels: A, AA and AAA. Your service must meet all the Level A and Level AA success criteria that relate to your service. (For example, you have to meet the criteria for video if there's video content in your service.)
+There are 3 levels: A, AA and AAA. The online parts of your service must meet all relevant Level A and Level AA success criteria. For example, you have to meet the criteria for video if there's video content in your service.
 
 You must test your service against the WCAG success criteria. You can do this by:
 
