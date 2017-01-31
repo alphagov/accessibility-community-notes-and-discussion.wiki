@@ -15,7 +15,7 @@ Accessibility is different from [assisted digital support](https://www.gov.uk/se
 To meet the standard, your service must:
 
 * be usable by people with disabilities
-* meet at least Level AA of the Web Content Accessibility Guidelines, known as ‘WCAG 2.0’ for the online parts of your service
+* meet at least Level AA of the Web Content Accessibility Guidelines, known as ‘WCAG 2.0’ - this only applies to the online parts of your service
 * work on the most commonly used assistive technologies
 
 Include accessibility in your planning and testing from the start. Problems will be harder and more expensive to fix if you find them late.
@@ -24,7 +24,7 @@ Include accessibility in your planning and testing from the start. Problems will
 
 You must ensure that your service is usable by people with disabilities, including people who use assistive technologies like screen readers and screen magnifiers.
 
-You must also work out the needs of users with a range of visual, mobility, hearing and cognitive abilities and consider them in the design of your service.
+You must also work out the needs of users with a range of visual, mobility, hearing and cognitive abilities and [consider them in the design of your service](https://accessibility.blog.gov.uk/2016/05/16/consider-the-range-of-people-that-will-use-your-product-or-service/).
 
 The best way of doing this is testing it with users from your target audience as part of your [user research](https://www.gov.uk/service-manual/user-research). You must do this even if user research doesn’t show that users with disabilities are part of your target audience. Avoid using your own staff unless you’re designing a service only for them. 
 
