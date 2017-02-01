@@ -14,6 +14,7 @@ Whole team
 * understands how human functional ability varies - sight, hearing, motor and cognition
 * knows who needs to be able to use the service for it to be considered accessible
 * knows the most common assistive technologies that people use, and how they help people overcome impairments - input and output
+* knows when and how to use personas, and where to find them
 
 ## What type of content might meet this need? (eg content types and scope)
 
