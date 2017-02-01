@@ -38,4 +38,4 @@ You must make sure your service or website is accessible to the greatest number 
 You'll be asked at your [service assessments](https://www.gov.uk/service-manual/service-assessments/check-if-you-need-a-service-assessment) how you've met:
 
 * the [government accessibility standard](https://github.com/alphagov/accessibility-guidance/wiki/Government-Accessibility-Standard)
-* the relevant points in the Digital Service Standard - [point 1 (understand user needs)](https://www.gov.uk/service-manual/digital-by-default#criterion-1), [point 2 (do ongoing user research)](https://www.gov.uk/service-manual/digital-by-default#criterion-2) and [point 12 (make sure users succeed first time)](https://www.gov.uk/service-manual/digital-by-default#criterion-12)
+* the relevant points in the Digital Service Standard - [understand user needs](https://www.gov.uk/service-manual/digital-by-default#criterion-1), [do ongoing user research](https://www.gov.uk/service-manual/digital-by-default#criterion-2) and [make sure users succeed first time](https://www.gov.uk/service-manual/digital-by-default#criterion-12)
