@@ -2,9 +2,7 @@
 
 You must make sure your service or website is accessible to the greatest number of users, including people with disabilities. 
 
-You'll be asked at your service assessments:
-
-* how you know that your service meets the [government accessibility standard](https://github.com/alphagov/accessibility-guidance/wiki/Government-Accessibility-Standard).
+You'll be asked at your service assessments how you you've met the [government accessibility standard](https://github.com/alphagov/accessibility-guidance/wiki/Government-Accessibility-Standard).
 
 You'll also be asked to explain how you met these points in the Digital Service Standard:
 
