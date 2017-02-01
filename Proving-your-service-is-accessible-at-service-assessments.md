@@ -27,7 +27,7 @@ You must build an accessible service as part of meeting these points in the Digi
 
 You'll have to explain how you did this in your [service assessments](https://www.gov.uk/service-manual/service-assessments/check-if-you-need-a-service-assessment).
 
-You'll also be asked for evidence that your service also meets the [government accessibility standard](https://github.com/alphagov/accessibility-guidance/wiki/Government-Accessibility-Standard).
+You'll also be asked for evidence that your service meets the [government accessibility standard](https://github.com/alphagov/accessibility-guidance/wiki/Government-Accessibility-Standard).
 
 ------------------------
 
