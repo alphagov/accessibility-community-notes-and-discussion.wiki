@@ -8,26 +8,32 @@ User researchers.
 
 ## The need is met when the user
 
-* knows the pros and cons of doing usability testing with people with access needs
+### MVP
+
 * knows who to include in their research and how to recruit them
+* understands it can take longer to recruit people with access needs and can plan for it
 * can draw up criteria for recruitment
-* knows the range of human capability
 * knows the implications of using a charity to recruit users (eg bias and expected payment)
 * knows how to get the most out of recruitment agencies
 * knows how to write a good screener
 * knows how to recruit when they're not using an agency
-* understands it can take longer to recruit people with access needs and can plan for it
 * knows what to do if they can't find any participants
-* knows how to find the right participants if it's an internal service
 * knows how to run and manage research sessions (including etiquette and language to use)
 * knows where best to run research sessions e.g home, lab, particular location
 * knows that people may need to use their own equipment
 * knows how to communicate with people with different access needs so both parties get the best out the research
+* knows how to hire third parties, eg interpreters
+* can make the research materials and environment accessible
+
+### Out of MVP
+
+* knows the pros and cons of doing usability testing with people with access needs [SB - seems to conflict with the accessibility standard, where we tell teams they have to test with users with disabilities]
 * knows the basics about assistive technologies so they can ask appropriate questions
 * knows key accessibility challenges that different groups face
 * knows the pros and cons of using the same participants to test during the different phases
-* knows how to hire third parties, eg interpreters
-* can make the research materials and environment accessible
+* knows the range of human capability
+* knows how to find the right participants if it's an internal service
+
 
 ## What type of content might meet this need? (eg content types and scope)
 
