@@ -24,6 +24,8 @@ Content designers
 * knows that links need to be understandable both in and out of context
 * knows the difference between decorative and informative images
 * knows that decorative images must not have alternative text
+* knows that tables should only be used for data, not for layout
+
 
 
 ## What type of content might meet this need? (eg content types and scope)
