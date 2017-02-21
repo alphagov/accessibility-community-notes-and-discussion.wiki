@@ -72,6 +72,7 @@
 * [[Procurement resources|procurement]]
 
 ## Features
+* [[Alternative formats|alternative-formats]]
 * [[PDF|pdf]]
 * [[Tables|tables]]
 * [[Captcha|captcha]]
