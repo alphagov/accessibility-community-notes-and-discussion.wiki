@@ -1,1 +1,2 @@
 * [Siteimprove - How to create accessible PDFs](https://cdn2.hubspot.net/hubfs/321800/Content/eBooks_Guides_Whitepapers/EN_How-to-create-accessible-pdfs.pdf)
+* [An overview of PDF inaccessibility](https://www.paciellogroup.com/blog/2017/02/pdf-inaccessibility/)
