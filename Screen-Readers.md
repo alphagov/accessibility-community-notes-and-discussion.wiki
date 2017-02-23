@@ -26,3 +26,4 @@ Provide users with a way to navigate and understand the content on a page
 * [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)](https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility)
 * [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
 * [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
+* [bocoup:FGetting Started with VoiceOver & Accessibility](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
