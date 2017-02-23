@@ -73,6 +73,8 @@
 
 ## Features
 * [[Alternative formats|alternative-formats]]
+* [[Captcha|captcha]]
+* [[Office documents|office-documents]]
 * [[PDF|pdf]]
 * [[Tables|tables]]
-* [[Captcha|captcha]]
+
