@@ -32,6 +32,8 @@ http://uxpamagazine.org/people_who_do_not_read_easily/
 * [Plain language checklist](http://centerforplainlanguage.org/5-steps-to-plain-language/)
 * [Plain English Campaign: Free guides](http://www.plainenglish.co.uk/free-guides.html)
     * [How to write in plain English](http://www.plainenglish.co.uk/files/howto.pdf)
+* [Accessibility checklist for web writers](http://4syllables.com.au/resources/accessibility-checklist/)
+* [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
