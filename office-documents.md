@@ -1,1 +1,2 @@
 * [Accessible Digital Office Document (ADOD) Project](http://adod.idrc.ocad.ca/)
+* [Minnesota IT services: Making electronic documents accessible](https://mn.gov/mnit/programs/accessibility/electronic-documents.jsp)
