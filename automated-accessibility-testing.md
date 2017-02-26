@@ -9,8 +9,13 @@
 * [alphagov/accessibility-tool-audit](https://github.com/alphagov/accessibility-tool-audit)
 
 ## Tools
+
+### Not yet evaluated
 * [ASLint](https://www.aslint.org/)
 * [Siteimprove Accessibility Checker](https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc)
+* [Functional Accessibility Evaluator 2.0](https://fae.disability.illinois.edu/rulesets/)
+
+### Evaluated
 * [Tenon](https://tenon.io/)
 * [Wave](http://wave.webaim.org/extension/)
 * [HTML Codesniffer](http://squizlabs.github.io/HTML_CodeSniffer/)
