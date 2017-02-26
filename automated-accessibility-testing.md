@@ -14,6 +14,7 @@
 * [ASLint](https://www.aslint.org/)
 * [Siteimprove Accessibility Checker](https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc)
 * [Functional Accessibility Evaluator 2.0](https://fae.disability.illinois.edu/rulesets/)
+* [AInspector Sidebar](http://ainspector.github.io/)
 
 ### Evaluated
 * [Tenon](https://tenon.io/)
