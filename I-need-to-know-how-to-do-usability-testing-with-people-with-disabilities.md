@@ -52,7 +52,7 @@ There's a whole [section on user research](https://www.gov.uk/service-manual/use
 * [Research with blind users on mobile devices](https://accessibility.blog.gov.uk/2016/06/09/research-with-blind-users-on-mobile-devices/)
 * [Experiencing digital accessibility first hand](https://accessibility.blog.gov.uk/2016/05/18/experiencing-digital-accessibility-first-hand/)
 
-### Is the need met by content we used in the card sort?
+### Related content from the card sort exercise (Dec 2016)?
 
 * Card 24. [User research: practicalities & etiquette](/alphagov/accessibility-guidance/wiki/User-research:-practicalities-&-etiquette)
 * Card 25. [User research: planning](/alphagov/accessibility-guidance/wiki/User-research:-planning)
