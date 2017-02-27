@@ -6,7 +6,7 @@ As a user researcher, I need to know how to do usability testing with people wit
 
 User researchers.
 
-## The need is met when the user
+## What the content needs to include
 
 ### MVP
 
