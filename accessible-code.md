@@ -18,3 +18,5 @@
 * [html5accessibility.com/tests/structural-elements](http://www.html5accessibility.com/tests/structural-elements.html)
 * [The ARIA Role Matrices](http://whatsock.com/training/matrices/)
 * [HTML Best Practices](http://html.cita.illinois.edu/)
+* [WCAG 2.0 filtered by Dev role](http://code.viget.com/interactive-wcag/#responsibility=dev&level=aaa)
+* [WCAG 2.0 filtered by Frontend Dev role](http://code.viget.com/interactive-wcag/#responsibility=fed&level=aaa)
