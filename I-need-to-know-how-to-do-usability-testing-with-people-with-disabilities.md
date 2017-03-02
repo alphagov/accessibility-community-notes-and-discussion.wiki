@@ -24,15 +24,16 @@ User researchers.
 * knows how to communicate with people with different access needs so both parties get the best out the research
 * knows how to hire third parties, eg interpreters
 * can make the research materials and environment accessible
-
-### Out of MVP
-
-* knows the pros and cons of doing usability testing with people with access needs [SB - seems to conflict with the accessibility standard, where we tell teams they have to test with users with disabilities]
 * knows the basics about assistive technologies so they can ask appropriate questions
 * knows key accessibility challenges that different groups face
 * knows the pros and cons of using the same participants to test during the different phases
 * knows the range of human capability
 * knows how to find the right participants if it's an internal service
+
+### Out of MVP
+
+* knows the pros and cons of doing usability testing with people with access needs [SB - seems to conflict with the accessibility standard, where we tell teams they have to test with users with disabilities]
+
 
 
 ## What type of content might meet this need? (eg content types and scope)
