@@ -34,6 +34,7 @@ http://uxpamagazine.org/people_who_do_not_read_easily/
     * [How to write in plain English](http://www.plainenglish.co.uk/files/howto.pdf)
 * [Accessibility checklist for web writers](http://4syllables.com.au/resources/accessibility-checklist/)
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
+* [WCAG 2.0 filtered by content role](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
