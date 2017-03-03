@@ -8,6 +8,7 @@
 * [BBC HTML Accessibility Standards v2.0](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/html/)
 * [Web Technology Accessibility Guidelines Checklist](http://w3c.github.io/pfwg/wtag/checklist.html)
 * [Nomensa accessibility checklist](http://design4access.nomensa.com/checklist.html)
+* [eBay MIND Patterns Checklist](https://ebay.gitbooks.io/mindpatterns/content/appendix/checklist.html)
 
 ## Handbooks
 * [NC State University - IT Accessibility Handbook](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/developers/accessibility-handbook/)
