@@ -16,6 +16,7 @@ Once the directive is published in the EU Official Journal, member states will h
 * Websites published after September 22, 2018: Accessible by September 22, 2019
 * Websites published after September 22, 2019: Accessible when published 
 * All websites must be accessible by September 22, 2020
+* Mobile applications must be accessible by May 22, 2021
 
 ## Expert Group / Implementing Acts
 
