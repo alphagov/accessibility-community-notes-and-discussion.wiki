@@ -7,7 +7,7 @@
 * [[Technical Accessibility - wcag|technical-accessibility]]
 * [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
-* [[WCAG Barriers|wcag-barriers]]
+* [[WCAG fails|wcag-fails]]
 * [[Culture and practice|culture-and-practice]]
 * [[Accessibility Principles|accessibility-principles]]
 * [[Example of principles and standards|principles-and-standards]]
