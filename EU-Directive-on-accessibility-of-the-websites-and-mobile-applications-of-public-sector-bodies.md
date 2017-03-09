@@ -9,10 +9,13 @@ The directive on making the websites and mobile apps of public sector bodies mor
 
 Once the directive is published in the EU Official Journal, member states will have to transpose it into their national laws within 21 months of its date of its entry into force. They then have 12 months to apply the provisions to new websites, 24 months to apply them to existing websites and 33 months to apply them to public sector bodies’ mobile applications. 
 
-* Transposed into national law - 21 September 2018
-* 12 months to apply provisions to new websites - 21 September 2019
-* 24 months to apply them to existing websites - 21 September 2020
-* 33 months to apply them to mobile applications - 21 May 2021
+* Directive approved: October 26, 2016
+* Published: December 2, 2016
+* Entered into force: December 22, 2016
+* Transposition deadline: September 22, 2018
+* Websites published after September 22, 2018: Accessible by September 22, 2019
+* Websites published after September 22, 2019: Accessible when published 
+* All websites must be accessible by September 22, 2020
 
 ## Expert Group / Implementing Acts
 
