@@ -29,3 +29,4 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
 * [How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [WCAG 2.0 filtered by design role](http://code.viget.com/interactive-wcag/#responsibility=design&level=aaa)
 * [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
+* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
