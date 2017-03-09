@@ -18,7 +18,7 @@ Once the directive is published in the EU Official Journal, member states will h
 
 The following are yet to be decided on and are being discussed by an expert group
 * Monitoring and reporting
-* Technical standards, specifications and mandate
+* Technical standards, specifications and mandate (for mobile applications)
 * Accessibility Statement
 
 ### Related resources
