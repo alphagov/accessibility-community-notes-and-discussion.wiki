@@ -1,11 +1,12 @@
-On 26 October 2016 the European Parliament approved the directive on making the websites and mobile apps of public sector bodies more accessible.
+On 26 October 2016 the European Parliament approved the [directive on making the websites and mobile apps of public sector bodies more accessible](on the accessibility of the websites and mobile applications of public sector bodies).
 
 The text of the Directive covers websites and mobile apps of public sector bodies with a limited number of exceptions, refers to the standards to make websites and mobile apps more accessible and requires regular monitoring and reporting of public sector websites and mobile apps by Member States.
 
 https://ec.europa.eu/digital-single-market/en/news/adoption-directive-accessibility-sector-bodies-websites-and-mobile-apps
 
 ## Timeline
-Insert
+The directive on making the websites and mobile apps of public sector bodies more accessible was published on 2 December 2016 and entered into force on 22 December 2016.
+
 
 ## Expert Group / Implementing Acts
 
