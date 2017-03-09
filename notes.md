@@ -3,7 +3,7 @@
 * [[Disability and impairments|disability-and-impairments]]
 * [[Statistics|statistics]]
 * [[Equality Act 2010|equality-act]]
-* [[EU Directive on accessibility of public sector website|eu-directive-public-sector]]
+* [[EU Directive on accessibility of the websites and mobile applications of public sector bodies|insert]]
 * [[Technical Accessibility - wcag|technical-accessibility]]
 * [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
