@@ -20,6 +20,7 @@ http://uxpamagazine.org/people_who_do_not_read_easily/
 
 ## Provide content in accessible formats
 * Pick the most appropriate format. HTML is more accessible than PDF
+* If creating non-HTML (eg PDF and Word) make them as accessible as possible
 * Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
 
 ## Related Resources
@@ -35,6 +36,7 @@ http://uxpamagazine.org/people_who_do_not_read_easily/
 * [Accessibility checklist for web writers](http://4syllables.com.au/resources/accessibility-checklist/)
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
 * [WCAG 2.0 filtered by content role](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
+* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-content-editors.html)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
