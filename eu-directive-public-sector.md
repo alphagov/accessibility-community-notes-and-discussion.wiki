@@ -7,7 +7,7 @@ https://ec.europa.eu/digital-single-market/en/news/adoption-directive-accessibil
 ## Timeline
 Insert
 
-## Implementing Acts
+## Expert Group / Implementing Acts
 
 The following are yet to be decided on and are being discussed by an expert group
 * Monitoring and reporting
