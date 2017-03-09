@@ -3,5 +3,6 @@
 * [Interactive WCAG 2.0](http://code.viget.com/interactive-wcag/#responsibility=&level=aa) - Filter by Responsibility
 * [Accessibility is everyone’s job: a role-based model for teams](http://simplyaccessible.com/article/role-based-a11y/)
 * [Accessibility Guidelines](http://accessibility.voxmedia.com/) - Designers, Engineers, Project Manager, QA, Editorial
+* [Gov of Canada: Accessibility responsibility breakdown (WCAG 2.0)](https://wet-boew.github.io/themes-dist/GCWeb/demos/arb-rra/arb-rra-en.html)
 
 
