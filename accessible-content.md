@@ -5,14 +5,26 @@
 2. Show the structure with an informative title, headings, and links.
 3. Break up the information with short sections, lists, paragraphs, and sentences.
 4. Write in plain language, with common words and active verbs.
-5. Design for visual clarity.
+5. Use pronouns (like "I", "you" and "we").
+6. Aim for one idea per sentence.
+7. Aim for 25 or fewer words per sentence.
+8. Use simple contractions (like "can't" or "don't").
+9. Avoid Latin abbreviations (like "ie" and "eg")
+10. Use the full version of a name with the abbreviation or acronym in parenthesis after it, before using the abbreviation or acronym elsewhere in the content.
+10. Design for visual clarity.
+12. Do not override default Gov.UK styles.
 
 http://uxpamagazine.org/people_who_do_not_read_easily/
 
 ## Follows WCAG guidelines for content
 * Images have alternative text (so if you can't see the image you can still read the text). 
 * Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
-
+* Multimedia content has a transcript, captions and/or audio description.
+* Content does not require hearing or sight (or other sense) to be understood.
+* Page titles are unique and helpful.
+* Headings and labels are helpful and informative.
+* If the page contains content in a different language from the main document, the appropriate language is identified in the code.
+* Content has a reading age that reflects the GDS writing guidelines requirement.
 ## Follow content best practice
 * Keep tables simple. Complex table will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
