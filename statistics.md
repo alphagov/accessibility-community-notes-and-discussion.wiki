@@ -59,3 +59,6 @@ benefit from hearing aids
 * [English Federation of Disability Sport: Facts and statistics](http://www.efds.co.uk/how-we-help/fact-and-statistics)
 * [Age UK: Later Life in the United Kingdom](https://www.ageuk.org.uk/Documents/EN-GB/Factsheets/Later_Life_UK_factsheet.pdf?dtrk=true)
 * [User Statistics – People with Disabilities](http://john.foliot.ca/user-statistics-people-with-disabilities/)
+* [Disability statistics - prevalence and demographics](http://ec.europa.eu/eurostat/statistics-explained/index.php/Disability_statistics_-_prevalence_and_demographics)
+* [ONS: Internet users: 2015 - Disability](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/internetusers/2015#disability)
+* [ONS: Internet users: 2016 - Disability](https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/bulletins/internetusers/2016)
