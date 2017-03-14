@@ -2,3 +2,4 @@
 * [The National Autistic Society: Designing autism-friendly websites](http://www.autism.org.uk/professionals/others/website-design.aspx)
 * [Autism and accessible information infographic](http://www.slashleeds.co.uk/autism-accessible-information-infographic/)
 * [5 Video Simulations to Help You Experience Sensory Overload](https://www.autismspeaks.org/news/news-item/5-video-simulations-help-you-experience-sensory-overload)
+* [Sensory Overload (Interacting with Autism Project)](https://vimeo.com/52193530)
