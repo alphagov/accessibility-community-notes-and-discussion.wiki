@@ -11,24 +11,35 @@
 8. Use simple contractions (like "can't" or "don't").
 9. Avoid Latin abbreviations (like "ie" and "eg")
 10. Use the full version of a name with the abbreviation or acronym in parenthesis after it, before using the abbreviation or acronym elsewhere in the content.
-10. Design for visual clarity.
+11. Design for visual clarity.
 12. Do not override default Gov.UK styles.
 
-http://uxpamagazine.org/people_who_do_not_read_easily/
-
 ## Follows WCAG guidelines for content
-* Images have alternative text (so if you can't see the image you can still read the text). 
-* Links make sense by themselves (e.g. no instances of links that just say "Click here" or "More..."). 
-* Multimedia content has a transcript, captions and/or audio description.
-* Content does not require hearing or sight (or other sense) to be understood.
-* Page titles are unique and helpful.
-* Headings and labels are helpful and informative.
-* If the page contains content in a different language from the main document, the appropriate language is identified in the code.
-* Content has a reading age that reflects the GDS writing guidelines requirement.
+### Level A
+* [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
+* [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
+* [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
+* [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
+* [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
+* [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
+* [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+* [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+* [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
+* [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
+* [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
+
+### Level AA
+* [1.2.5 Audio description (pre-recorded)(https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
+* [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
+* [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
+
 ## Follow content best practice
-* Keep tables simple. Complex table will not be understood by many people.
+* Keep tables simple. Complex tables will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
-* Ensure error message help people correct mistakes and successfully submit information
+* Ensure error messages help people correct mistakes and successfully submit information
+* Ensure headings help people locate and understand content
+* Ensure text descriptions convey the same information or purpose as the image itself
+* Keep content clutter free and simple
 
 ## Provide content in accessible formats
 * Pick the most appropriate format. HTML is more accessible than PDF
