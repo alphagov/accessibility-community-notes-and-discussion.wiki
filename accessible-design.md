@@ -16,10 +16,20 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
 * Text is never aligned justified
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
 * Spaces between paragraphs should be at least 1.5x larger than line height
+* Default text size should be (??).
+* Do not use text in images
+* Headings should visually reflect their level (h1, h2 etc.).
+* Links should be easily detectable when visually scanning the page.
+* Colour or shape should not be used as the only means of conveying information.
+* Logical chunks of content should be grouped together visually.
 
 ### Interaction design
 * Text should be able to dynamically resize without requiring the user to scroll horizontally
-* Consistency...
+* It should be possible to zoom content without loss of display or function.
+* Interactive components should look and feel the same wherever they're used.
+* It should be easy to tell which interactive element currently has keyboard focus.
+* Forms should be submitted by activating a button.
+* Audio/video should be controlled on demand.
 
 ## Follow WCAG
 ### Level A
