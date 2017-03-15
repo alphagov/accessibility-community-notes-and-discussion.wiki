@@ -8,7 +8,7 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 ## Guidance
 * [[BBC Accessibility and Usability Standards Procurement Checklist|http://www.bbc.co.uk/guidelines/dq/pdf/div/diversity_procurement_accessibility_checklist_v2.7.pdf]]
 * [[Buying better outcomes: Mainstreaming equality considerations in procurement|https://www.equalityhumanrights.com/sites/default/files/buying_better_outcomes_final.pdf]]
-* [[Procurement and Accessibility - National Disability Authority|]]
+* [[Procurement and Accessibility - National Disability Authority|https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=7&ved=0ahUKEwj_o_KF89fSAhXlKcAKHTBBAT4QFghDMAY&url=http%3A%2F%2Fnda.ie%2FGood-practice%2FGuidelines%2FProcurement-and-Accessibility%2FProcurement%2520and%2520accessibility.doc&usg=AFQjCNHihyKGuGnHcdAIZQhVpYWPiZR46w&sig2=0YEl7r-0x0GtyvidAjWKYQ&bvm=bv.149397726,d.ZGg]]
 * [[University of Kent: Accessibility in procurement|https://www.kent.ac.uk/studentsupport/accessibility/procurement.html]]
 * [[BDF Procurement and supply partners|http://technologytaskforce.org/accessible-technology-charter/procurement-and-supply-partners/]]
 * [[Australian Government: Accessibility for Web related ICT Procurements |https://www.dto.gov.au/files/Accessibility-for-Web-related-ICT-Procurement.pdf]]
