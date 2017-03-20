@@ -75,6 +75,7 @@
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
 * [WCAG 2.0 filtered by content role](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
 * [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-content-editors.html)
+* [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
