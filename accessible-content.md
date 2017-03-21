@@ -39,7 +39,7 @@ Common issues:
 
 Useful resources:
 * For best practice guidance, see Requirements for providing text to act as an alternative for images.
-* The W3C website also has a great tutorial about alt text, information about what you need to do with different types of images and an alt text decision tree.
+* The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
 
 #### [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
  * Provide text alternatives for multimedia content, to help people who are Deaf, hard of hearing, deaf-blind, blind or partially sighted understand its purpose or meaning.
