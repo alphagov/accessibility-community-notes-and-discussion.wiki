@@ -20,6 +20,7 @@ Provide users with a way to navigate and understand the content on a page
 * [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
 * [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows)
 * [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
+* [bocoup: Using NVDA Screen Reader on Windows](https://bocoup.com/blog/using-nvda-screen-reader-on-windows)
 
 ### VoiceOver
 * [Apple: VoiceOver commands and gestures](https://www.apple.com/voiceover/info/guide/_1131.html)
