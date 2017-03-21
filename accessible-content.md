@@ -28,32 +28,32 @@
 
 ## WCAG notes
 ### Level A
-* [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
- * Provide text descriptions for important images, to help people who cannot see them understand their purpose and content.
- * Provide informative text descriptions for important images like diagrams.
- * Do not provide text descriptions for decorative images like dividing lines.
-* [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
- * Provide text alternatives for multimedia content, to help people who are Deaf, hard of hearing, deaf-blind, blind or partially sighted understand its purpose or meaning.
- * Provide a transcript of the spoken dialogue and important sound effects in audio-only content.
- * Provide text descriptions of visual activity in video-only content.
-* [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
-  * Provide captions for video content.
-* [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
-  * Provide audio description for video content unless a transcript has already been provided.
-* [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
-  * Use HTML tables, lists and headings.
-* [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
-  * Do not rely on senses like sight and hearing to communicate information.
-* [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
-  * Make sure everything can be used without a mouse.
-* [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
-  * Make sure keyboard users can navigate through content without getting stuck.
-* [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
-  * Give each page a unique and helpful title that reflects the h1 heading.
-* [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
-  * Write link text that is helpful and understandable.
-* [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
-  * Make it easy to identify form errors and fix them.
+####[1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
+* Provide text descriptions for important images, to help people who cannot see them understand their purpose and content.
+* Provide informative text descriptions for important images like diagrams.
+* Do not provide text descriptions for decorative images like dividing lines.
+####[1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
+* Provide text alternatives for multimedia content, to help people who are Deaf, hard of hearing, deaf-blind, blind or partially sighted understand its purpose or meaning.
+* Provide a transcript of the spoken dialogue and important sound effects in audio-only content.
+* Provide text descriptions of visual activity in video-only content.
+####[[1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
+* Provide captions for video content.
+####[1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
+* Provide audio description for video content unless a transcript has already been provided.
+####[[1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
+* Use HTML tables, lists and headings.
+####[[1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
+* Do not rely on senses like sight and hearing to communicate information.
+####[[2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+* Make sure everything can be used without a mouse.
+####[2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+* Make sure keyboard users can navigate through content without getting stuck.
+####[2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
+* Give each page a unique and helpful title that reflects the h1 heading.
+####[2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
+* Write link text that is helpful and understandable.
+####[3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
+* Make it easy to identify form errors and fix them.
 
 ### Level AA
 #### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
