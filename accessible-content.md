@@ -56,12 +56,14 @@
   * Make it easy to identify form errors and fix them.
 
 ### Level AA
-* [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
-  * Provide audio description for video content.
-* [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
-  * Make headings and labels useful and informative.
-* [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
-  * Identify changes in the written language of the page.
+#### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
+Provide audio description for video content.
+
+#### [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
+Make headings and labels useful and informative.
+
+####[3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
+Identify changes in the written language of the page.
 
 
 ## Related Resources
