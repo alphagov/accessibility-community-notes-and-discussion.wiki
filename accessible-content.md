@@ -29,9 +29,13 @@
 ## WCAG notes
 ### Level A
 * [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
-  * Provide text descriptions that convey the purpose of images
+ * Provide text descriptions for important images, to help people who cannot see them understand their purpose and content.
+ * Provide informative text descriptions for important images like diagrams.
+ * Do not provide text descriptions for decorative images like dividing lines.
 * [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
-  * Provide a transcript for audio and video content.
+ * Provide text alternatives for multimedia content, to help people who are Deaf, hard of hearing, deaf-blind, blind or partially sighted understand its purpose or meaning.
+ * Provide a transcript of the spoken dialogue and important sound effects in audio-only content.
+ * Provide text descriptions of visual activity in video-only content.
 * [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
   * Provide captions for video content.
 * [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
