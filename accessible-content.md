@@ -29,7 +29,7 @@
 ## WCAG notes
 ### Level A
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
-All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video, Flash objects, form controls) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative.
+All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative.
 
 ##### Common issues:
 * The image is not a purely decorative image and does not have a text alternative.
