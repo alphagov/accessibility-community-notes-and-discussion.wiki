@@ -30,3 +30,4 @@ We take pride in making our services accessible because it is what we do. It is 
 
 * [8 reasons to embrace website accessibility](http://www.webdesignerdepot.com/2015/04/8-reasons-to-embrace-website-accessibility/)
 * [Why Build Accessible Websites?](http://accessibleculture.org/why-build-accessible-websites/)
+* [Why Bother with Accessibility?](https://24ways.org/2013/why-bother-with-accessibility)
