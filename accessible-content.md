@@ -31,6 +31,12 @@
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
 All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative.
 
+##### Required techniques:
+* All images need an alt attribute
+* Images that communicate meaningful information have descriptive text alternatives
+* Decorative images have empty alt values
+* Complex images such as infographics have longer text alternatives ideally within the same page 
+
 ##### Common issues:
 * The image is not a purely decorative image and does not have a text alternative.
 * The text alternative does not convey the same information or function as the non-text content.
