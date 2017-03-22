@@ -29,7 +29,7 @@
 ## WCAG notes
 ### Level A
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
-All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative.
+All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative so it available users that cannot see the image such as screen reader and braille users.
 
 ##### Required techniques:
 * All images need an alt attribute
