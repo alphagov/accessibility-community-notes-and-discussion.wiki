@@ -42,6 +42,7 @@ All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/vi
 * The text alternative does not convey the same information or function as the non-text content.
 * An image uses colour differences to convey information, but the text alternative does not include the information conveyed by colour in the image.
 * The text alternative is not an alternative, e.g. it is a filename or generic placeholder text.
+* Text is duplicated in alternative text and page content.
 
 ##### Useful resources:
 * For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
