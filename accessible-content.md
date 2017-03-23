@@ -34,16 +34,16 @@ All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/vi
 
 ##### Required techniques:
 * All images need an alt attribute
-* Images that communicate meaningful information have descriptive text alternatives
+* Images that communicate meaningful information have equivalent text alternatives
 * Decorative images have empty alt values
-* Complex images such as infographics have longer text alternatives ideally within the same page 
+* Complex images such as infographics have longer equivalent text alternatives, ideally within the same page 
 
 ##### Common issues:
 * The image is not a purely decorative image and does not have a text alternative.
 * The text alternative does not convey the same information or function as the non-text content.
 * An image uses colour differences to convey information, but the text alternative does not include the information conveyed by colour in the image.
 * The text alternative is not an alternative, e.g. it is a filename or generic placeholder text.
-* Text is duplicated in alternative text and page content.
+* The alternative text is a duplication of content that is already in the content.
 
 ##### Useful resources:
 * For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
