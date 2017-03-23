@@ -24,7 +24,7 @@
 ## Provide content in accessible formats
 * Consider using appropriate icons, images and video to supplement your text context - it will make your content easier to understand for the many people that struggle to process or understand text (people with dyslexia, on the autistic spectrum or have English as a second language)
 * Pick the most appropriate format. HTML is more accessible than PDF
-* If creating non-HTML (eg PDF and Word) make them as accessible as possible
+* If creating non-HTML (eg PDF and Word) make them as accessible as possible. Use a tool to check them for accessibility issues.
 * Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
 
 ## WCAG notes
