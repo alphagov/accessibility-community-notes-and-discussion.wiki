@@ -30,47 +30,135 @@
 ## WCAG notes
 ### Level A
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
-All non-text information (e.g. photos, drawings, charts, graphs, icons, audio/video) must have an appropriate text equivalent. This is to ensure that information conveyed by non-text content is available in a text alternative so it available users that cannot see the image such as screen reader and braille users.
-
-##### Required techniques:
-* All images need an alt attribute
-* Images that communicate meaningful information have equivalent text alternatives
-* Decorative images have empty alt values
-* Complex images such as infographics have longer equivalent text alternatives, ideally within the same page 
-
-##### Common issues:
-* The image is not a purely decorative image and does not have a text alternative.
-* The text alternative does not convey the same information or function as the non-text content.
-* An image uses colour differences to convey information, but the text alternative does not include the information conveyed by colour in the image.
-* The text alternative is not an alternative, e.g. it is a filename or generic placeholder text.
-* The alternative text is a duplication of content that is already in the content.
-
-##### Useful resources:
-* For best practice guidance, see [Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text).
-* The W3C website also has a great [tutorial about alt text](https://www.w3.org/WAI/tutorials/images/), information about what you need to do with different types of images and an alt text decision tree.
-
+All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
+##### Requirements
+* All images have an alt attribute;
+* Images (like logos) that communicate information have short text descriptions;
+* Images (like infographics) that communicate complex information also have longer text descriptions within the same page;
+* Decorative images have empty text descriptions.
+##### Common issues
+* The image communicates information but does not have a text description;
+* The text description does not communicate the same information as the image;
+* The image uses colour to convey information, but the text description does not include the information conveyed by colour in the image;
+* The image has a text description but, like a placeholder or file name, it does not communicate the information in the image;
+* The image has a text description that is an exact duplication of content elsewhere on the page.
+##### Useful resources
+* [W3C Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text)
+* [W3C Alt text decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/)
 #### [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
- * Provide text alternatives for multimedia content, to help people who are Deaf, hard of hearing, deaf-blind, blind or partially sighted understand its purpose or meaning.
- * Provide a transcript of the spoken dialogue and important sound effects in audio-only content.
- * Provide text descriptions of visual activity in video-only content.
+All content that is audio-only like a podcast, or video-only like a silent movie, must have an appropriate alternative. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
+##### Requirements
+* Audio only content that communicates information (like a podcast) has a text transcript;
+* Video-only content that communicates information (like a silent movie) has a text transcript or is described in audio.
+##### Common issues
+* Audio-only content that communicates information does not have a text transcript;
+* Video-only content that communicates information does not have a text transcript or an audio description;
+* The text transcript for audio-only content does not include all spoken dialogue and sound effects;
+* The text transcript for video-only content does not include descriptions of all important visual information;
+* The audio description for video-only content does not describe all important visual information;
+* The text transcript for audio-only or video-only content is not clearly labelled as such.
+##### Useful resources
+* TBC
 #### [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
-  * Provide captions for video content.
+Video content like instructional videos, promotions and interviews, must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
+##### Requirements
+* All video content has captions that are synchronised with the audio content of the video;
+* Captions include all the spoken dialogue and important sound effects from the audio part of the video.
+##### Common issues
+* The video does not have synchronised captions;
+* The video has captions but they do not include all the spoken dialogue and important sound effects from the audio content of the video;
+* The video has captions but they are not synchronised with the audio content of the video.
+##### Useful resources
+* TBC
 #### [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
-  * Provide audio description for video content unless a transcript has already been provided.
+Video content like instructional videos must have audio description, unless it already has a text alternative. This ensures that information communicated visually in the video is available to people who cannot see it.
+##### Requirements
+* Video content is audio described, or has a text alternative that describes the visual content of the video.
+##### Common issues
+* The video does not have audio description or a text alternative;
+* The audio description does not describe important information communicated visually in the video;
+* The text alternative does not describe important information communicated visually in the video;
+* The audio description is not synchronised to complement the audio content of the video.
+##### Useful resources
+* TBC
 #### [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
-  * Use HTML tables, lists and headings.
+When content structures like tables, lists and headings are communicated visually, they must also be communicated in ways that assistive technologies can understand. This ensures that content structures are available to screen reader, screen magnifier and speech recognition tool users.
+##### Requirements
+* Tabular data is presented using proper HTML markup (```<table>```, ```<tr>```, ```<th>```, and ```<td>``` elements);
+* Lists of items are presented using proper HTML markup (```<ul>```, ```<ol>```, and ```<li>``` elements);
+* Headings are presented using proper HTML markup (```<h1>``` through ```<h6>``` elements).
+##### Common issues
+* Tabular data is displayed using CSS to present the appearance of a table, but the proper HTML markup has not been used;
+* A list of items is presented using line breaks to separate each item, and the proper HTML markup has not been used;
+* Headings are text styled with CSS, and the proper HTML markup has not been used;
+* Headings use the proper HTML markup, but do not accurately represent the hierarchy of content on the page (starting with ```<h1>```, then ```<h2>``` for each section, ```<h3>``` for each sub-section and so on).
+##### Useful resources
+* TBC
 #### [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
-  * Do not rely on senses like sight and hearing to communicate information.
+Instructions must not depend on sensory characteristics like shape, size, colour, or location. This ensures that instructions can be understood by users who are unable to see or recognise information communicated using sensory characteristics.
+##### Requirements
+* Do not use shape, size, colour, or location to communicate instructions.
+##### Common issues
+* An instruction tells users to "activate the green button";
+* An instruction tells users to "use the menu on the left of the page";
+* An instruction tells users they can "find more information in the square box";
+* An instruction tells users to "follow the biggest link in the tag cloud".
+##### Useful resources
+* TBC
 #### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
-  * Make sure everything can be used without a mouse.
+It must be possible to complete all tasks using a keyboard, including follow links, complete and submit forms, control audio/video playback, and interact with content. This ensures that tasks can be completed successfully by people who do not use a mouse because of a mobility impairment like Motor Neurone Disease, paralysis or Parkinson's Disease.
+##### Requirements
+* All functionality is usable with a keyboard.
+##### Common issues
+* An interactive element like a link cannot be focused on with a keyboard because it does not use the proper HTML markup (```<a>```);
+* An interactive element like a button cannot be activated using the keyboard because it does not use the proper HTML markup (```<button>```).
+##### Useful resources
+* TBC
 #### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
-  * Make sure keyboard users can navigate through content without getting stuck.
+If it's possible to focus on an element using the keyboard it must also be possible to move focus away from it using the keyboard. This ensures that keyboard users do not get trapped on any part of the page.
+##### Requirements
+* TBC
+##### Common issues
+* TBC
+##### Useful resources
+* TBC
 #### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
-  * Give each page a unique and helpful title that reflects the h1 heading.
+Each page must have a unique title that indicates its topic or purpose. This ensures that people with cognitive disabilities can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
+##### Requirements
+* Each page has a title that is unique within the service;
+* Each page has a title that indicates its topic or purpose.
+##### Common issues
+* The page title is not unique within the service;
+* The page title does not indicate its topic or purpose;
+* The title does not indicate the page is part of a service on Gov.UK.
+##### Useful resources
+* TBC
 #### [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
-  * Write link text that is helpful and understandable.
+The purpose of every link must be clear from its link text, or its link text plus associated content if assistive technologies recognise the association. This ensures that screen reader users can understand the purpose of links without reading nearby content, and that speech recognition users can target links accurately using voice commands.
+##### Requirements
+* Link text clearly indicates the purpose of the link;
+* Multiple links that point to the same destination have the same link text.
+##### Common issues
+* A link has text that does not indicate its purpose;
+* A link points to the same destination as another link, but uses different link text;
+* A link points to a unique destination, but uses the same text as other links;
+* A link has text that depends on nearby content to be understood, but that content is not automatically identified by assistive technologies.
+##### Useful resources
+* TBC
 #### [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
-  * Make it easy to identify form errors and fix them.
+
+When an error occurs the user is informed what caused the error, and the error is described in text. This ensures that the error is available to people who cannot see, distinguish colours, or understand icons and other visual cues.
+##### Requirements
+* Each error is described in text;
+* Each error is associated with the field it relates to;
+* Multiple errors are summarised at the top of the form.
+##### Common issues
+* An error is only indicated by a red border around the field;
+* An error is only indicated by an icon near to the field;
+* An error is described in text, but it is not associated with the field it relates to;
+* Multiple errors occur, but no summary is provided.
+##### Useful resources
+* TBC
 
 ### Level AA
 #### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
