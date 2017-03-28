@@ -17,8 +17,23 @@
 * [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
 * [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
 * [1.3.2 Meaningful sequence](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html)
-* [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
-* [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+#### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+It must be possible to complete all tasks using a keyboard, including follow links, complete and submit forms, control audio/video playback, and interact with content. This ensures that tasks can be completed successfully by people who do not use a mouse because of a mobility impairment like Motor Neurone Disease, paralysis or Parkinson's Disease.
+##### Requirements
+* All functionality is usable with a keyboard.
+##### Common issues
+* An interactive element like a link cannot be focused on with a keyboard because it does not use the proper HTML markup (```<a>```);
+* An interactive element like a button cannot be activated using the keyboard because it does not use the proper HTML markup (```<button>```).
+##### Useful resources
+* TBC
+#### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+If it's possible to focus on an element using the keyboard it must also be possible to move focus away from it using the keyboard. This ensures that keyboard users do not get trapped on any part of the page.
+##### Requirements
+* TBC
+##### Common issues
+* TBC
+##### Useful resources
+* TBC
 * [2.4.1 Bypass blocks](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-skip.html)
 * [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
 * [2.4.3 Focus order](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-order.html)
