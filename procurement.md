@@ -24,5 +24,8 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
 
+## Reports
+* [BDF: Disability smart approaches to engaging suppliers and partners ](http://app.pelorous.com/media_manager/public/86/Disability%20smart%20approaches%20to%20engaging%20suppliers%20and%20partners.pdf)
+
 ## Training
 * [[BDF Disability-smart procurement|http://businessdisabilityforum.org.uk/networking-and-events/our-latest-events/disability-smart-procurement/]]
