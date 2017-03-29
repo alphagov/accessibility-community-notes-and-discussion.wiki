@@ -58,7 +58,7 @@ All content that is audio-only like a podcast, or video-only like a silent movie
 * The audio description for video-only content does not describe all important visual information;
 * The text transcript for audio-only or video-only content is not clearly labelled as such.
 ##### Useful resources
-* TBC
+* [What are transcripts?](https://www.nomensa.com/blog/2010/what-are-transcripts/)
 #### [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
 Video content like instructional videos, promotions and interviews, must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
 ##### Requirements
@@ -69,7 +69,8 @@ Video content like instructional videos, promotions and interviews, must have ca
 * The video has captions but they do not include all the spoken dialogue and important sound effects from the audio content of the video;
 * The video has captions but they are not synchronised with the audio content of the video.
 ##### Useful resources
-* TBC
+* [What are captions?](https://www.nomensa.com/blog/2010/what-are-captions)
+* [Sounding out the web: accessibility for Deaf and hard of hearing people (Part 2](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
 #### [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
 Video content like instructional videos must have audio description, unless it already has a text alternative. This ensures that information communicated visually in the video is available to people who cannot see it.
 ##### Requirements
@@ -80,7 +81,7 @@ Video content like instructional videos must have audio description, unless it a
 * The text alternative does not describe important information communicated visually in the video;
 * The audio description is not synchronised to complement the audio content of the video.
 ##### Useful resources
-* TBC
+* [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
 #### [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
 When content structures like tables, lists and headings are communicated visually, they must also be communicated in ways that assistive technologies can understand. This ensures that content structures are available to screen reader, screen magnifier and speech recognition tool users.
 ##### Requirements
@@ -93,7 +94,10 @@ When content structures like tables, lists and headings are communicated visuall
 * Headings are text styled with CSS, and the proper HTML markup has not been used;
 * Headings use the proper HTML markup, but do not accurately represent the hierarchy of content on the page (starting with ```<h1>```, then ```<h2>``` for each section, ```<h3>``` for each sub-section and so on).
 ##### Useful resources
-* TBC
+* [Using HTML headings](https://www.nomensa.com/blog/2010/using-html-headings)
+* [Using HTML lists](https://www.nomensa.com/blog/2011/using-html-lists)
+* [Tables, more than just rows and columns](https://www.nomensa.com/blog/2008/tables-more-than-just-rows-and-cells)
+
 #### [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
 Instructions must not depend on sensory characteristics like shape, size, colour, or location. This ensures that instructions can be understood by users who are unable to see or recognise information communicated using sensory characteristics.
 ##### Requirements
@@ -103,6 +107,23 @@ Instructions must not depend on sensory characteristics like shape, size, colour
 * An instruction tells users to "use the menu on the left of the page";
 * An instruction tells users they can "find more information in the square box";
 * An instruction tells users to "follow the biggest link in the tag cloud".
+##### Useful resources
+* TBC
+#### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+It must be possible to complete all tasks using a keyboard, including follow links, complete and submit forms, control audio/video playback, and interact with content. This ensures that tasks can be completed successfully by people who do not use a mouse because of a mobility impairment like Motor Neurone Disease, paralysis or Parkinson's Disease.
+##### Requirements
+* All functionality is usable with a keyboard.
+##### Common issues
+* An interactive element like a link cannot be focused on with a keyboard because it does not use the proper HTML markup (```<a>```);
+* An interactive element like a button cannot be activated using the keyboard because it does not use the proper HTML markup (```<button>```).
+##### Useful resources
+* TBC
+#### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+If it's possible to focus on an element using the keyboard it must also be possible to move focus away from it using the keyboard. This ensures that keyboard users do not get trapped on any part of the page.
+##### Requirements
+* TBC
+##### Common issues
+* TBC
 ##### Useful resources
 * TBC
 #### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
@@ -142,15 +163,39 @@ When an error occurs the user is informed what caused the error, and the error i
 * Multiple errors occur, but no summary is provided.
 ##### Useful resources
 * TBC
-
 ### Level AA
 #### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
-  * Provide audio description for video content.
+Video content like instructional videos must have audio description. This ensures that information communicated visually in the video is available to people who cannot see it.
+##### Requirements
+* Video that includes important visual information has audio description;
+* The audio description is selectable by the user.
+##### Common issues
+* A video includes important visual information but does not have audio description;
+* The audio description does not describe important information communicated visually in the video;
+* The audio description is not synchronised to complement the audio content of the video.
+##### Useful resources
+* [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
 #### [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
-  * Make headings and labels useful and informative.
-#### [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
-  * Identify changes in the written language of the page.
 
+Headings must indicate the topic or purpose of the content in that section of the page, and labels must indicate the purpose of the field they relate to. This ensures people with reading difficulties can understand the purpose of content, and that screen reader users can easily navigate to relevant sections of content on the page.
+##### Requirements
+* Headings describe the purpose or topic of the content that follows;
+* Labels indicate the purpose of the fields they relate to.
+##### Common issues
+* A heading does not indicate the purpose or topic of the content that follows;
+* A label does not indicate the purpose of the field it relates to.
+##### Useful resources
+* TBC
+#### [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
+
+When content is displayed in a language that is different from the primary language of the page, it must be indicated in a way that assistive technologies understand. This ensures that screen readers switch to the appropriate accent and pronunciation for that language.
+##### Requirements
+* Content that is written in a different language from the primary language of the page, is identified using HTML (the lang attribute).
+##### Common issues
+* Content uses a different language, but the change in language is not identified in the HTML;
+* Content uses a different language, and the wrong language is identified in the HTML.
+##### Useful resources
+* [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
 
 ## Related Resources
 * [WAI: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
