@@ -35,6 +35,24 @@ Web Accessibility encompasses all disabilities that affect access to
 
 https://www.w3.org/WAI/intro/accessibility.php
 
+## Salford City Council
+
+Salford City Council recognises and values the provision of information on this website in a format which is accessible to all, regardless of ability or disability.
+
+An accessible site is one that accommodates the full range of users. Designing for accessibility therefore means accepting that, for online information, there is:
+
+* No standard information user
+* No standard device for browsing information
+
+An accessible website does not exclude anybody due to:
+
+* Their abilities
+* The method they choose to access the web
+
+Accessible websites prioritise clear content, structure and ease of navigation over frilly aspects of design, however they also need not be visually unattractive, nor are they prevented from using the latest web technologies, provided that all information is still accessible to users.
+
+https://www.salford.gov.uk/help/accessibility-statement/
+
 ## Al Duggin
 
 Accessibility is about ensuring that people with disabilities/impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
