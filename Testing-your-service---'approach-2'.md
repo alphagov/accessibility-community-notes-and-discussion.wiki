@@ -1,7 +1,7 @@
 Test your service regularly during your [beta](/service-manual/agile-delivery/how-the-beta-phase-works) phase. Check that any feature you add:
 
 * meets WCAG Levels A and AA
-* works with assistive technologies
+* works with the most commonly used assistive technologies
 
 You must also get an accessibility audit to make sure your service is accessible to everyone.
 
@@ -14,7 +14,7 @@ Many testing tools are free. You may need to pay for tools like [Tenon](https://
 
 ### Testing with assistive technologies
 
-You must test your service with common assistive technologies. Make sure:
+Make sure:
 
 * your developer [tests with assistive technologies](/service-manual/technology/designing-for-different-browsers-and-devices#testing-with-assistive-technologies) as they’re adding new features
 * your user researcher includes people who use assistive technologies in their [usability testing](#testing-with-users-with-disabilities)
