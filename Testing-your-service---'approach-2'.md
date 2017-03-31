@@ -21,7 +21,7 @@ Make sure:
 
 You should also ask the supplier doing your accessibility audit to test your service with assistive technologies - they’ll include the cost in their overall fee.
 
-It costs around £2,500-3,000 to buy all six most commonly used assistive technologies, but ou can use free software like VoiceOver and NVDA to do some testing within your team. 
+It costs around £2,500-3,000 to buy all six most commonly used assistive technologies, but you can use free software like VoiceOver and NVDA to do some testing within your team. 
 
 
 ### Getting an accessibility audit
