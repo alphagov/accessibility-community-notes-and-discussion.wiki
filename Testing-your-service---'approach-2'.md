@@ -7,7 +7,7 @@ You must also get an accessibility audit to make sure your service is accessible
 
 ### Testing your service meets WCAG 2.0
 
-Your developer should [use accessibility testing tools and manual checks](/service-manual/technology/testing-your-service-meets-wcag) to make sure that your service meets the relevant WCAG 2.0 requirements. 
+Your developer should use a combination of [accessibility testing tools and manual checks](/service-manual/technology/testing-your-service-meets-wcag). 
 
 Many testing tools are free. You may need to pay for tools like [Tenon](https://tenon.io/) and [SortSite](https://www.powermapper.com/products/sortsite/).
 
