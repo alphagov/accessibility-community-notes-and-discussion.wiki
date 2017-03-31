@@ -32,7 +32,6 @@
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
 All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
 ##### Requirements
-* All images have an alt attribute;
 * Images (like logos) that communicate information have short text descriptions;
 * Images (like infographics) that communicate complex information also have longer text descriptions within the same page;
 * Decorative images have empty text descriptions.
@@ -109,23 +108,6 @@ Instructions must not depend on sensory characteristics like shape, size, colour
 * An instruction tells users to "follow the biggest link in the tag cloud".
 ##### Useful resources
 * TBC
-#### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
-It must be possible to complete all tasks using a keyboard, including follow links, complete and submit forms, control audio/video playback, and interact with content. This ensures that tasks can be completed successfully by people who do not use a mouse because of a mobility impairment like Motor Neurone Disease, paralysis or Parkinson's Disease.
-##### Requirements
-* All functionality is usable with a keyboard.
-##### Common issues
-* An interactive element like a link cannot be focused on with a keyboard because it does not use the proper HTML markup (```<a>```);
-* An interactive element like a button cannot be activated using the keyboard because it does not use the proper HTML markup (```<button>```).
-##### Useful resources
-* TBC
-#### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
-If it's possible to focus on an element using the keyboard it must also be possible to move focus away from it using the keyboard. This ensures that keyboard users do not get trapped on any part of the page.
-##### Requirements
-* TBC
-##### Common issues
-* TBC
-##### Useful resources
-* TBC
 #### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
 Each page must have a unique title that indicates its topic or purpose. This ensures that people with cognitive disabilities can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
 ##### Requirements
@@ -136,7 +118,7 @@ Each page must have a unique title that indicates its topic or purpose. This ens
 * The page title does not indicate its topic or purpose;
 * The title does not indicate the page is part of a service on Gov.UK.
 ##### Useful resources
-* TBC
+* [How to write better page titles](https://www.nomensa.com/blog/2013/how-to-write-better-page-titles)
 #### [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
 The purpose of every link must be clear from its link text, or its link text plus associated content if assistive technologies recognise the association. This ensures that screen reader users can understand the purpose of links without reading nearby content, and that speech recognition users can target links accurately using voice commands.
 ##### Requirements
@@ -148,9 +130,8 @@ The purpose of every link must be clear from its link text, or its link text plu
 * A link points to a unique destination, but uses the same text as other links;
 * A link has text that depends on nearby content to be understood, but that content is not automatically identified by assistive technologies.
 ##### Useful resources
-* TBC
+* [Writing good link text](https://www.nomensa.com/blog/2011/writing-good-link-text)
 #### [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
-
 When an error occurs the user is informed what caused the error, and the error is described in text. This ensures that the error is available to people who cannot see, distinguish colours, or understand icons and other visual cues.
 ##### Requirements
 * Each error is described in text;
@@ -176,7 +157,6 @@ Video content like instructional videos must have audio description. This ensure
 ##### Useful resources
 * [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
 #### [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
-
 Headings must indicate the topic or purpose of the content in that section of the page, and labels must indicate the purpose of the field they relate to. This ensures people with reading difficulties can understand the purpose of content, and that screen reader users can easily navigate to relevant sections of content on the page.
 ##### Requirements
 * Headings describe the purpose or topic of the content that follows;
@@ -187,7 +167,6 @@ Headings must indicate the topic or purpose of the content in that section of th
 ##### Useful resources
 * TBC
 #### [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
-
 When content is displayed in a language that is different from the primary language of the page, it must be indicated in a way that assistive technologies understand. This ensures that screen readers switch to the appropriate accent and pronunciation for that language.
 ##### Requirements
 * Content that is written in a different language from the primary language of the page, is identified using HTML (the lang attribute).
