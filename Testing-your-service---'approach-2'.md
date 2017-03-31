@@ -1,4 +1,3 @@
-## Testing your service
 Test your service regularly during your [beta](/service-manual/agile-delivery/how-the-beta-phase-works) phase. Check that any feature you add:
 
 * meets WCAG Levels A and AA
@@ -8,7 +7,7 @@ You must also get an accessibility audit - you can ask the person doing your aud
 
 ### Testing your service meets WCAG 2.0
 
-Your developer should use a combination of automated accessibility testing tools and manual checks to [test that your service meets WCAG 2.0](/service-manual/technology/testing-your-service-meets-wcag). 
+Your developer should [use automated accessibility testing tools and manual checks](/service-manual/technology/testing-your-service-meets-wcag) to test that your service meets the relevant [WCAG 2.0 requirements](/understanding-wcag). 
 
 Some automated testing tools are free, like [HTML_Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/), [aXe](http://www.deque.com/products/axe/), [WAVE](http://wave.webaim.org/) and [asqatasun](http://asqatasun.org/). You may need to pay for tools like [Tenon](https://tenon.io/) and [SortSite](https://www.powermapper.com/products/sortsite/).
 
