@@ -1,8 +1,3 @@
-Description: An introduction to the web content accessibility guidelines (WCAG 2.0), how they help you build accessible content, requirements to meet Levels A and AA
-
-
-# Understanding WCAG 2.0
-
 The [Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG20/) (known as WCAG 2.0) explain how to make online content easily accessible to everyone. They’re particularly focused on making content accessible to disabled users. 
 
 The guidelines are written by accessibility specialists and disabled people at the [World Wide Web Consortium (W3C)](https://w3.org/).
