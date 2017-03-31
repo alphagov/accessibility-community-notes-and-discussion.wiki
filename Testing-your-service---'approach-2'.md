@@ -1,4 +1,4 @@
-Test your service regularly during your [beta](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) phase. Check that any feature you add:
+Test your service regularly during your [beta phase](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works). Check that any feature you add:
 
 * meets WCAG Levels A and AA
 * works with assistive technologies
