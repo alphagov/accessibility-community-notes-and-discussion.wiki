@@ -1,3 +1,4 @@
+## Testing your service
 Test your service regularly during your [beta](/service-manual/agile-delivery/how-the-beta-phase-works) phase. Check that any feature you add:
 
 * meets WCAG Levels A and AA
@@ -7,9 +8,11 @@ You must also get an accessibility audit - you can ask the person doing your aud
 
 ### Testing your service meets WCAG 2.0
 
-Your developer should [use automated accessibility testing tools and manual checks](/service-manual/technology/testing-your-service-meets-wcag) to test that your service meets the relevant [WCAG 2.0 requirements](/understanding-wcag). 
+Your developer should [use accessibility testing tools and manual checks](/service-manual/technology/testing-your-service-meets-wcag) to make sure that your service meets the relevant WCAG 2.0 requirements. 
 
-Some automated testing tools are free, like [HTML_Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/), [aXe](http://www.deque.com/products/axe/), [WAVE](http://wave.webaim.org/) and [asqatasun](http://asqatasun.org/). You may need to pay for tools like [Tenon](https://tenon.io/) and [SortSite](https://www.powermapper.com/products/sortsite/).
+Some automated testing tools are free, like [HTML_Sniffer](http://squizlabs.github.io/HTML_CodeSniffer/), [aXe](http://www.deque.com/products/axe/), [WAVE](http://wave.webaim.org/) and [asqatasun](http://asqatasun.org/). 
+
+You may need to pay for tools like [Tenon](https://tenon.io/) and [SortSite](https://www.powermapper.com/products/sortsite/).
 
 
 ### Testing with assistive technologies
@@ -17,12 +20,13 @@ Some automated testing tools are free, like [HTML_Sniffer](http://squizlabs.gith
 You must test your service with common assistive technologies. Do all the following:
 
 * make sure your developer [tests with assistive technologies](/service-manual/technology/designing-for-different-browsers-and-devices#testing-with-assistive-technologies) as they’re adding new features to the service
-* ask the supplier doing your [accessibility audit](/service-manual/technology/getting-accessibility-audit) to include testing with assistive technologies - they’ll be able to tell you about any problems and how to fix them
+* ask the supplier doing your accessibility audit to include some testing with assistive technologies - they’ll include the cost in their overall fee
 * make sure your user research includes testing with assistive technologies in their [usability testing](#testing-with-users-with-disabilities)
 
-Use free software like VoiceOver and NVDA to do some testing within your team. 
+It costs around £2,500-3,000 to buy all six most commonly used assistive technologies. You might also have to pay to train your staff. 
 
-It costs around £2,500-3,000 to buy all six most commonly used assistive technologies. You might also have to pay to train your staff.
+You can use free software like VoiceOver and NVDA to do some testing within your team. 
+
 
 ### Getting an accessibility audit
 
