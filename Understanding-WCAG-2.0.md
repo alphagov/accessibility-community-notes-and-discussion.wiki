@@ -8,7 +8,7 @@ By following the guidelines, you’ll create services that work for all users re
 The guidelines help you make content accessible to people with impairments to their:
 
 * sight, including blind, partially sighted or colour blind people
-* hearing, including people who are deaf or hard of hearing
+* hearing, including people who are Deaf or hard of hearing
 * mobility, including those who find it difficult to use a mouse or keyboard
 * thinking and understanding, including people with dyslexia, autism or learning difficulties
 
@@ -22,32 +22,32 @@ They also help you think about the different ways people use the web, for exampl
 
 ## Meeting the 12 WCAG guidelines
 
-There are 3 levels to WCAG: easy (A), medium (AA) and hard (AAA).
+WCAG sets out 3 levels of accessibility: basic (A), intermediate (AA) and advanced (AAA).
 
 We’ve listed the relevant requirements for Levels A and AA. You need to meet all of these to meet the [minimum accessibility requirements] for services on GOV.UK.
 ### Provide text alternatives (guideline 1.1)
 
-* Provide a text alternative (‘alt text’) for images, to describe what’s in your image or convey the same information ([success criterion 1.1.1.](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html))
+* Provide a text alternative (‘alt text’) for non-textual content like images, audio and video, to describe the content or convey the same information ([success criterion 1.1.1.](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html))
 
 ### Provide alternatives for audio and video (1.2)
 
 You need to provide:
 
-* a transcript or audio track to describe video content that has no audio (like a silent film) - or a transcript for audio-only content ([success criterion 1.2.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html))
-* subtitles for pre-recorded video content that has audio - this should include all dialogue and important sound effects ([success criterion 1.2.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html))
-* a text description or a transcript for video content that has audio ([success criterion 1.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html))
-* subtitles for live video content that has audio ([success criterion 1.2.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html))
+* a transcript or audio track to describe video content that has no sound (like an animation) - or a transcript for audio-only content ([success criterion 1.2.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html))
+* subtitles for pre-recorded video with sound - this should include all dialogue and important sound effects ([success criterion 1.2.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html))
+* a transcript for any video with sound, or an audio description version of the video ([success criterion 1.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html))
+* subtitles for live video with sound ([success criterion 1.2.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html))
 * an audio description for video content ([success criterion 1.2.5](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html))
 
 ### Create content that can be presented in different ways (1.3)
 
 * Use elements like headings, lists and tables to structure content ([success criterion 1.3.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html))
 * Make sure content can always be read in a logical order even when stylesheets are disabled ([success criterion 1.3.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html))
-* Do not use colour, size, shape, sound or location as the only way of giving instructions ([success criterion 1.3.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
+* Don’t convey information or instructions by only referring to the colour, size, shape, sound or location of the content ([success criterion 1.3.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
 
 ### Make content easy for people to see and hear (1.4)
 
-* Do not use colour as the only way to explain something ([success criterion 1.4.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
+* Do not use colour as the only way to explain or distinguish something ([success criterion 1.4.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
 * Give people a way to stop audio content if it plays automatically and lasts longer than 3 seconds, or give them a way to change the volume without changing their system settings ([success criterion 1.4.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-dis-audio.html))
 * Make sure that the colour of text contrasts clearly against its background colour ([success criterion 1.4.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html))
 * Make sure it is possible to complete all tasks when text is resized up to 200% using a browser ([success criterion 1.4.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-scale.html))
@@ -58,7 +58,7 @@ You need to provide:
 
 Make sure that:
 
-* every task can be completed without a mouse ([success criterion 2.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html))
+* every task can be completed using a keyboard ([success criterion 2.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html))
 * keyboard users don't get stuck when navigating through content ([success criterion 2.1.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html))
 
 ### Give people enough time to read and use content (2.2)
@@ -84,7 +84,7 @@ Give people a way to:
 
 ### Make text readable and understandable (3.1)
 
-* Make it clear what language the content is written in, for example for screen readers ([success criterion 3.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-doc-lang-id.html))
+* Make it clear what language the content is written in, for example so screen readers can choose the appropriate accent and pronunciation ([success criterion 3.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-doc-lang-id.html))
 
 * Identify any content that isn’t written in the default language ([success criterion 3.1.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html))
 
@@ -95,9 +95,9 @@ Give people a way to:
 
 * Don’t make surprising things happen when someone interacts with content (like entering something in a form) ([success criterion 3.2.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-unpredictable-change.html))
 
-* Make sure that navigation and search are the same across your website ([success criterion 3.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-locations.html))
+* Make sure that navigation and search are consistent and predictable across your website ([success criterion 3.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-locations.html))
 
-* Make sure that features like disclosure widgets are the same across your website ([success criterion 3.2.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html))
+* Make sure that features like disclosure widgets are consistent across your website ([success criterion 3.2.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html))
 
 ### Help people avoid and correct mistakes (3.3)
 
