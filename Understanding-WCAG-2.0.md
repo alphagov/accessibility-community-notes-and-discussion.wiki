@@ -43,7 +43,7 @@ You need to provide:
 
 * Use elements like headings, lists and tables to structure content ([success criterion 1.3.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html))
 * Make sure content can always be read in a logical order even when stylesheets are disabled ([success criterion 1.3.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html))
-* Don’t convey information or instructions by only referring to the colour, size, shape, sound or location of the content ([success criterion 1.3.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
+* Don’t convey information or instructions by only referring to the colour, size, shape, sound or location of content ([success criterion 1.3.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html))
 
 ### Make content easy for people to see and hear (1.4)
 
