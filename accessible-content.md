@@ -21,7 +21,7 @@
 * Ensure headings help people locate and understand content
 * Keep content clutter free and simple
 
-## Provide content in accessible formats
+### Provide content in accessible formats
 * Consider using appropriate icons, images and video to supplement your text context - it will make your content easier to understand for the many people that struggle to process or understand text (people with dyslexia, on the autistic spectrum or have English as a second language)
 * Pick the most appropriate format. HTML is more accessible than PDF
 * If creating non-HTML (eg PDF and Word) make them as accessible as possible. Use a tool to check them for accessibility issues.
@@ -176,12 +176,11 @@ When content is displayed in a language that is different from the primary langu
 ##### Useful resources
 * [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
 
-## Related Resources
-* [WAI: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
+## Other useful resources
+* [W3C: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [How to write accessible content](https://knowhownonprofit.org/how-to/how-to-write-accessible-web-content)
 * [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/) - article
-* [Design to Read: Designing for people who do not read easily](http://designtoread.com/) - website
-* [plainlanguage.gov](http://www.plainlanguage.gov/)
+* [plain language.gov](http://www.plainlanguage.gov/)
 * [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
 * [The Impact of Literacy on Usable and Accessible Electronic Voting](https://www.researchgate.net/publication/279447226_The_Impact_of_Literacy_on_Usable_and_Accessible_Electronic_Voting)
 * [Plain language checklist](http://centerforplainlanguage.org/5-steps-to-plain-language/)
@@ -196,3 +195,4 @@ When content is displayed in a language that is different from the primary langu
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
 * [Hemingway App](http://www.hemingwayapp.com/)
+
