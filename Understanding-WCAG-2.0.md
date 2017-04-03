@@ -35,7 +35,7 @@ You need to provide:
 
 * a transcript or audio track to describe video content that has no sound (like an animation) - or a transcript for audio-only content ([success criterion 1.2.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html))
 * subtitles for pre-recorded video with sound - this should include all dialogue and important sound effects ([success criterion 1.2.2](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html))
-* a transcript for any video with sound, or an audio description version of the video ([success criterion 1.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html))
+* a transcript for any video with sound, or an audio description of the video ([success criterion 1.2.3](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html))
 * subtitles for live video with sound ([success criterion 1.2.4](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html))
 * an audio description for video content ([success criterion 1.2.5](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html))
 
