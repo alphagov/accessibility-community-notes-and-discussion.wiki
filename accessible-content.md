@@ -1,3 +1,7 @@
+# Notes for content producers
+
+The notes here describe what content producers need to do to make sure services meet WCAG 2.0 Level AA. The notes also include best practice advice and useful resources, to help content producers create services that go beyond basic requirements.
+
 ## Best practice notes
 ### Make content easy to read
 * Develop the information from bite, to snack, to meal.
