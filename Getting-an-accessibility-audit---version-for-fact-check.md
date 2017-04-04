@@ -1,12 +1,12 @@
 An accessibility audit will help you know if your service could be excluding some users. It’ll also help you work out how to fix any problems it finds.
 
-You can use audit results as evidence that your service meets the [web content accessibility guidelines](/service-manual/technology/understanding-wcag) (known as ‘WCAG 2.0’).
+You can use audit results as evidence that your service meets the [web content accessibility guidelines](https://github.com/alphagov/accessibility-guidance/wiki/Understanding-WCAG-2.0) (known as ‘WCAG 2.0’).
 
 An audit can also test whether your service works with assistive technologies like screen readers and speech recognition software.
 
 ## When to get your audit
 
-Get the following 2 audits in your [beta](/service-manual/agile-delivery/how-the-beta-phase-works) phase:
+Get the following 2 audits in your [beta](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) phase:
 
 * a small audit early in beta
 * a full audit before your beta service assessment
@@ -15,11 +15,11 @@ Get the following 2 audits in your [beta](/service-manual/agile-delivery/how-the
 
 Get a small audit of your [design patterns](https://www.gov.uk/service-manual/design/using-adapting-and-creating-patterns). This will help you make sure the building blocks of your service are accessible before you start using them across your service.
 
-If you can’t test your design patterns, use the [prototype](/service-manual/agile-delivery/how-the-alpha-phase-works#how-your-prototype-should-look) you developed during your alpha phase instead.
+If you can’t test your design patterns, use the [prototype](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works#how-your-prototype-should-look) you developed during your alpha phase instead.
 
 ### Full audit
 
-Get a full audit before your beta [service assessment](/service-manual/service-assessments/how-service-assessments-work). Give yourself enough time to fix any problems found by the audit.
+Get a full audit before your beta [service assessment](https://www.gov.uk/service-manual/service-assessments/how-service-assessments-work). Give yourself enough time to fix any problems found by the audit.
 
 You don’t need to get your whole service audited. Choose some pages or steps that are typical for your service.
 
@@ -33,7 +33,7 @@ Find a supplier in the [Digital Marketplace](https://www.digitalmarketplace.serv
 
 Choose a supplier who:
 
-* is accredited or verified for accessibility
+* is accredited or verified for accessibility [QUESTION FOR LEONIE: who might they be accredited or verified by?]
 * is involved in reviewing and updating accessibility standards
 * is involved of public discussions about accessibility, for example at conferences or online
 * has experience of working with government services, or is familiar with them
