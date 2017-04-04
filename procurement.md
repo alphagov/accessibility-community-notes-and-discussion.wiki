@@ -7,6 +7,7 @@
 ## Standards
 * [EN 301 549 - Accessibility requirements suitable for public procurement of
 ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/301500_301599/301549/01.01.01_60/en_301549v010101p.pdf)
+* [AS EN 301 549:2016 - Accessibility requirements suitable for public procurement of ICT products and services](https://infostore.saiglobal.com/preview/as/as300/en.301549-2016.pdf?sku=1892396)
 
 ## Guidance
 * [[BBC Accessibility and Usability Standards Procurement Checklist|http://www.bbc.co.uk/guidelines/dq/pdf/div/diversity_procurement_accessibility_checklist_v2.7.pdf]]
