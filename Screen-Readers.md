@@ -12,6 +12,7 @@ Provide users with a way to navigate and understand the content on a page
 * [iPhone, iPad and Apple VoiceOver (VIDEO)](https://dotsub.com/view/baadbaf9-cf33-4d37-9536-fd11d632370b)
 * [Refreshable Braille and the Web (VIDEO)](http://www.dingoaccess.com/accessibility/refreshable-braille-and-the-web/)
 * [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
+* [Understanding screen reader interaction modes](http://tink.uk/understanding-screen-reader-interaction-modes/)
 
 ### JAWS
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
