@@ -63,3 +63,4 @@ If it's possible to focus on an element using the keyboard it must also be possi
 * [HTML Best Practices](http://html.cita.illinois.edu/)
 * [WCAG 2.0 filtered by Dev role](http://code.viget.com/interactive-wcag/#responsibility=dev&level=aaa)
 * [WCAG 2.0 filtered by Frontend Dev role](http://code.viget.com/interactive-wcag/#responsibility=fed&level=aaa)
+* [IBM Va11yS: Verified Accessibility Samples](https://ibma.github.io/Va11yS/)
