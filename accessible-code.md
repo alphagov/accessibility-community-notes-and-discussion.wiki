@@ -1,3 +1,8 @@
+# Notes for developers
+
+The notes here describe what developers need to do to make sure services meet WCAG 2.0 Level AA. The notes also include best practice advice and useful resources, to help developers create services that go beyond basic requirements.
+
+## Best practice notes
 * Images have alternative text (so if you can't see the image you can still read the text).
 * Text re-sizes according to user preference. 
 * Headings are correctly used (they're not just ordinary text made to look big and bold).
@@ -12,45 +17,264 @@
 * Everything works with touch.
 * HTML sectioning elements are used to structure landmark chunks of the page.
 
-## Follow WCAG
+## WCAG notes
 ### Level A
-* [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
-* [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
-* [1.3.2 Meaningful sequence](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html)
-#### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
-It must be possible to complete all tasks using a keyboard, including follow links, complete and submit forms, control audio/video playback, and interact with content. This ensures that tasks can be completed successfully by people who do not use a mouse because of a mobility impairment like Motor Neurone Disease, paralysis or Parkinson's Disease.
+#### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
+All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
 ##### Requirements
-* All functionality is usable with a keyboard.
+* Images (like logos) that communicate information have short text descriptions;
+* Images (like infographics) that communicate complex information also have longer text descriptions within the same page;
+* Decorative images have empty text descriptions.
 ##### Common issues
-* An interactive element like a link cannot be focused on with a keyboard because it does not use the proper HTML markup (```<a>```);
-* An interactive element like a button cannot be activated using the keyboard because it does not use the proper HTML markup (```<button>```).
+* The image communicates information but does not have a text description;
+* The text description does not communicate the same information as the image;
+* The image uses colour to convey information, but the text description does not include the information conveyed by colour in the image;
+* The image has a text description but, like a placeholder or file name, it does not communicate the information in the image;
+* The image has a text description that is an exact duplication of content elsewhere on the page.
+##### Useful resources
+* [W3C Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text)
+* [W3C Alt text decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/)
+#### [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
+All content that is audio-only like a podcast, or video-only like a silent movie, must have an appropriate alternative. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
+##### Requirements
+* Audio only content that communicates information (like a podcast) has a text transcript;
+* Video-only content that communicates information (like a silent movie) has a text transcript or is described in audio.
+##### Common issues
+* Audio-only content that communicates information does not have a text transcript;
+* Video-only content that communicates information does not have a text transcript or an audio description;
+* The text transcript for audio-only or video-only content is not clearly labelled as such.
+* The text transcript for audio-only or video-only content is not on the same page, or is not available from a link before the media player in the source order.
+##### Useful resources
+* [What are transcripts?](https://www.nomensa.com/blog/2010/what-are-transcripts/)
+#### [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
+Video content like instructional videos, promotions and interviews, must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
+##### Requirements
+* All video content has captions that are synchronised with the audio content of the video.
+##### Common issues
+* The video does not have synchronised captions;
+* The video has captions but they are not synchronised with the audio content of the video.
+##### Useful resources
+* [What are captions?](https://www.nomensa.com/blog/2010/what-are-captions)
+* [Sounding out the web: accessibility for Deaf and hard of hearing people (Part 2](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
+#### [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
+Video content like instructional videos must have audio description, unless it already has a text alternative. This ensures that information communicated visually in the video is available to people who cannot see it.
+##### Requirements
+* Video content is audio described, or has a text alternative that describes the visual content of the video.
+##### Common issues
+* The video does not have audio description or a text alternative;
+* The audio description is not synchronised to complement the audio content of the video;
+* The text transcript or audio described version of the video is not clearly labelled as such.
+* The text transcript for the video is not on the same page, or is not available from a link before the media player in the source order.
+##### Useful resources
+* [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
+#### [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
+When content structures like tables, lists and headings are communicated visually, they must also be communicated in ways that assistive technologies can understand. This ensures that content structures are available to screen reader, screen magnifier and speech recognition tool users.
+##### Requirements
+* Tabular data is presented using proper HTML markup (```<table>```, ```<tr>```, ```<th>```, and ```<td>``` elements);
+* Lists of items are presented using proper HTML markup (```<ul>```, ```<ol>```, and ```<li>``` elements);
+* Headings are presented using proper HTML markup (```<h1>``` through ```<h6>``` elements);
+* Form fields have properly associated ```<label>``` elements;
+* Sets of radio buttons or checkboxes have a ```<fieldset>``` element to group them together, and a ```<legend>``` element to provide a label for the group; 
+* Form fields with format requirements or other additional information have properly associated hints.
+##### Common issues
+* Tabular data is displayed using CSS to present the appearance of a table, but the proper HTML markup has not been used;
+* A list of items is presented using line breaks to separate each item, and the proper HTML markup has not been used;
+* Headings are text styled with CSS, and the proper HTML markup has not been used;
+* Headings use the proper HTML markup, but do not accurately represent the hierarchy of content on the page (starting with ```<h1>```, then ```<h2>``` for each section, ```<h3>``` for each sub-section and so on);
+* Form fields do not have labels;
+* Form fields have labels but they are not properly associated with their corresponding fields;
+* Sets of radio buttons or checkboxes are not grouped inside a ```<fieldset>``` element, and do not have a ```<legend>``` element to provide a label for the group;
+* Form fields have format requirements or additional information, but it is not properly associated with the corresponding field.
+##### Useful resources
+* [Using HTML headings](https://www.nomensa.com/blog/2010/using-html-headings)
+* [Using HTML lists](https://www.nomensa.com/blog/2011/using-html-lists)
+* [Tables, more than just rows and columns](https://www.nomensa.com/blog/2008/tables-more-than-just-rows-and-cells)
+#### [1.3.2 Meaningful sequence](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html)
+When the order of content is important, the content order must be preserved no matter how it is presented to the user. This ensures that the order of content is meaningful whether someone is looking at it, listening to it with a screen reader, or has stripped out visual styling using a browser plugin.
+##### Requirements
+* The visual order of content matches the underlying code order;
+* Tabular data is presented using proper HTML markup (```<table>```, ```<tr>```, ```<th>```, and ```<td>``` elements).
+##### Common issues
+* The DOM order does not match the visual order because CSS properties like flexbox and grid-layout have been used to alter the visual presentation;
+* When CSS styles are disabled, the content order is meaningless;
+* Tabular data is displayed using CSS to present the appearance of a table, but the proper HTML markup has not been used;
+* The tabindex attribute has been used to force a tab order through the content.
+##### Useful resources
+* [FlexBox and the keyboard navigation disconnect](http://tink.uk/flexbox-the-keyboard-navigation-disconnect/)
+* [Using the tabindex attribute](https://www.paciellogroup.com/blog/2014/08/using-the-tabindex-attribute/)
+#### [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
+Instructions must not depend on sensory characteristics like shape, size, colour, or location. This ensures that instructions can be understood by users who are unable to see or recognise information communicated using sensory characteristics.
+##### Requirements
+* Do not use shape, size, colour, or location to communicate instructions.
+##### Common issues
+* An instruction tells users to "activate the green button";
+* An instruction tells users to "use the menu on the left of the page";
+* An instruction tells users they can "find more information in the square box";
+* An instruction tells users to "follow the biggest link in the tag cloud".
 ##### Useful resources
 * TBC
-#### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
-If it's possible to focus on an element using the keyboard it must also be possible to move focus away from it using the keyboard. This ensures that keyboard users do not get trapped on any part of the page.
+#### [1.4.2 Audio control](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-dis-audio.html)
+When audio or video plays automatically on a page, it should last for less than three seconds or there must be a way to pause/stop it. This ensures that people who listen to content with a screen reader can do so without it being drowned out by the audio/video.
 ##### Requirements
-* TBC
+* Audio or video content that plays automatically lasts for three seconds or less;
+* Audio or video that plays automatically and lasts for more than three seconds, can be paused and/or stopped.
 ##### Common issues
-* TBC
+* Audio or video plays automatically for more than three seconds, but cannot be paused or stopped by the user.
 ##### Useful resources
 * TBC
-* [2.4.1 Bypass blocks](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-skip.html)
-* [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
-* [2.4.3 Focus order](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-order.html)
-* [3.1.1 Language of page](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-doc-lang-id.html)
-* [3.3.2 Labels or instructions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-cues.html)
-* [4.4.1 Parsing](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-parses.html)
-* [4.1.2 Name, role, value](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-rsv.html)
-
-### Level AA
-* [1.4.3 Contrast minimum](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
-* [1.4.4 Resize text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-scale.html)
-* [1.4.5 Images of text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-text-presentation.html)
-* [2.4.5 Multiple ways](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-mult-loc.html)
-* [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
-* [2.4.7 Focus visible](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-visible.html)
-* [3.2.4 Consistent identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html)
-
+#### [2.2.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+It must be possible for someone using a keyboard or touch device to complete all tasks in a service. This ensures that people with mobility impairments who do not use a mouse can successfully complete their goals.
+##### Requirements
+* All interaction and functionality is usable with a keyboard;
+* All interaction and functionality is usable on a touch-screen device.
+##### Common issues
+* A custom widget has been created, but the necessary keyboard support has not been provided;
+* An ```<a>``` element has been used as the basis for a button, but the additional keyboard interaction (activation with the space key) has not been provided;
+* A dialogue opens but cannot be dismissed by touch, because it does not have a close button;
+* The tabindex attribute has been used with a value of "-1" to mistakenly remove it from the tab order.
+##### Useful resources
+* [Keyboard accessibility](http://webaim.org/techniques/keyboard/)
+* [Using the tabindex attribute](https://www.paciellogroup.com/blog/2014/08/using-the-tabindex-attribute/)
+* [Ridiculously easy trick for keyboard accessibility](http://www.karlgroves.com/2014/11/24/ridiculously-easy-trick-for-keyboard-accessibility/)
+#### [2.2.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+When someone using a keyboard to navigate content moves to an element, they must be able to move away from it again. This ensures that people who use a keyboard do not get stuck on any part of the page.
+##### Requirements
+* Keyboard focus can move to an element and away again.
+##### Common issues
+* A dialogue opens but cannot be closed with the keyboard, preventing the user from accessing the original content underneath;
+* Content is presented in an infinite scroll, so a keyboard user is forced to tab through everything before they can exit the scroll area.
+##### Useful resources
+* TBC
+#### [2.2.1 Timing adjustable](https://www.w3.org/TR/UNDERSTANDING-WCAG20/time-limits-required-behaviors.html)
+When a time limit like a session timeout is set, it must be possible for the user to turn it off, delay it, or extend the length of time. This ensures that people who need longer to complete tasks because of cognitive or mobility impairments, are able to do so comfortably.
+##### Requirements
+* A mechanism is available to let users turn off, delay or extend time limits.
+##### Common issues
+* A time limit is set, but a user is unable to turn it off, delay it, or extend it;
+* A time limit warning is displayed, but a user's attention is not drawn to it in an appropriate way.
+##### Useful resources
+* [Accessible timeout notifications](https://www.google.co.uk/search?client=firefox-b-ab&q=tink.uk+%2B+alerts&oq=tink.uk+%2B+alerts&gs_l=serp.3...11843.19075.0.19198.33.31.2.0.0.0.222.2583.24j5j1.30.0....0...1.1.64.serp..1.28.2205.0..0j0i131k1j0i67k1j0i10i67k1j0i10k1j0i13k1j0i13i10k1j0i30k1j0i8i30k1j0i8i10i30k1j0i22i30k1j0i22i10i30k1j0i13i30k1j0i13i5i30k1j0i8i13i30k1j0i8i13i10i30k1j33i160k1j33i21k1.qfLU1yJF7Ig)
+#### [2.2.2 Pause, stop, hide](https://www.w3.org/TR/UNDERSTANDING-WCAG20/time-limits-pause.html)
+When content moves (is animated, blinks or scrolls) automatically for more than five seconds, or when content automatically updates on the page, it must be possible for users to Pause, stop or hide it. This ensures that people with cognitive disabilities that affect focus and concentration, are not distracted by movement.
+##### Requirements
+* A mechanism is available that lets users pause, stop or hide the moving or updating content;
+* Content does not move (animate, blink or scroll) for more than five seconds;
+* Content does not update automatically.
+##### Common issues
+* Content moves for more than five seconds but there is no mechanism for a user to pause, stop or hide it.
+##### Useful resources
+* TBC
+#### [2.3.1 Three flashes or below](https://www.w3.org/TR/UNDERSTANDING-WCAG20/seizure-does-not-violate.html)
+A page must not contain content that flashes more than three times a second. This ensures that people with conditions like photosensitive Epilepsy are protected from harmful seizures.
+##### Requirements
+* Content does not flash more than three times a second.
+##### Common issues
+* Content flashes at more than three times a second.
+##### Useful resources
+* TBC
+#### [2.4.1 Bypass blocks](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-skip.html)
+When there is repeated content (like a header) at the top of the page, there must be a way for keyboard users to move focus directly to the start of the main content area of the page. This ensures that people who do not use a mouse can quickly and easily reach the primary content of the page.
+##### Requirements
+* A "Skip to main content" link is provided, and the link is located close to the start of the page;
+* The ```<main>``` element is used to represent the main content area of the page.
+##### Common issues
+* The ```<main>``` element has been used, but there is no skip link that points to it;
+* A skip link has been provided, but it does not work in all supported browsers;
+* A skip link is provided, but it is only available to screen reader users.
+##### Useful resources
+* TBC
+#### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
+Each page must have a unique title that indicates its topic or purpose. This ensures that people with cognitive disabilities can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
+##### Requirements
+* Each page has a title that is unique within the service;
+* Each page has a title that indicates its topic or purpose.
+##### Common issues
+* The page title is not unique within the service;
+* The page title does not indicate its topic or purpose;
+* The title does not indicate the page is part of a service on Gov.UK;
+* The page title does not change because the service is a Single Page Application (SPA).
+##### Useful resources
+* [How to write better page titles](https://www.nomensa.com/blog/2013/how-to-write-better-page-titles)
+#### [2.4.3 Focus order](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-order.html)
+It must be possible to navigate through content in a way that makes sense. This ensures that content can be navigated in a logical way by screen reader users, keyboard users, and people who choose to use their own CSS style sheets.
+##### Requirements
+* The visible focus order matches the DOM focus order.
+##### Common issues
+* The DOM order does not match the visual order because CSS properties like flexbox and grid-layout have been used to alter the visual presentation;
+* When CSS styles are disabled, the focus order is meaningless;
+* When a user interaction causes content to be displayed, it does so before the trigger control in the DOM order.
+##### Useful resources
+* TBC
+#### [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
+The purpose of every link must be clear from its link text, or its link text plus associated content if assistive technologies recognise the association. This ensures that screen reader users can understand the purpose of links without reading nearby content, and that speech recognition users can target links accurately using voice commands.
+##### Requirements
+* Link text clearly indicates the purpose of the link;
+* Multiple links that point to the same destination have the same link text;
+* Links have accessible names.
+##### Common issues
+* A link has text that does not indicate its purpose;
+* A link points to the same destination as another link, but uses different link text;
+* A link points to a unique destination, but uses the same text as other links;
+* A link has text that depends on nearby content to be understood, but that content is not automatically identified by assistive technologies;
+* A link uses a CSS background image, and has no visible accessible name.
+##### Useful resources
+* [Notes on accessible CSS image sprites](https://www.paciellogroup.com/blog/2012/08/notes-on-accessible-css-image-sprites/)
+* [What is an accessible name?](https://www.paciellogroup.com/blog/2017/04/what-is-an-accessible-name/)
+#### [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
+When an error occurs the user is informed what caused the error, and the error is described in text. This ensures that the error is available to people who cannot see, distinguish colours, or understand icons and other visual cues.
+##### Requirements
+* Each error is described in text;
+* Each error is associated with the field it relates to;
+* Multiple errors are summarised at the top of the form.
+##### Common issues
+* An error is only indicated by a red border around the field;
+* An error is only indicated by an icon near to the field;
+* An error is described in text, but it is not associated with the field it relates to;
+* Multiple errors occur, but no summary is provided;
+* An error summary is provided, but keyboard focus is not taken to it.
+##### Useful resources
+* TBC
+#### [3.3.2 Labels or instructions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-cues.html)
+When data must be entered in a specific format or in a particular way, clear instructions must be associated with the form field. This ensures that everyone understands any requirements for entering data, and does so in a way that ensures that people unable to see the information are made aware of it by their screen readers.
+##### Requirements
+* Instructions are provided for fields that require data to be entered in a specific format;
+* Instructions are properly associated with the relevant form field.
+##### Common issues
+* Data is expected in a specific format, but no iinstructions have been provided;
+* Instructions have been provided, but they are not associated with the relevant field.
+##### Useful resources
+* [Using aria-describedby to provide form hints](https://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/)
+* [Basic form hints](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/forms/Basic_form_hints)
+#### [4.1.1 Parsing](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-parses.html)
+The code of the page must not cause browser or assistive technology conflicts. This ensures that content and functionality is presented in a way that works reliably across all supported browsers and assistive technologies.
+##### Requirements
+* HTML code must conform to the standard identified in the doctype statement;
+* ARIA code must conform to the rules for use with the host language (HTML).
+##### Common issues
+* HTML elements are not well formed (opened and closed properly);
+* HTML elements include invalid attributes;
+* HTML id attributes use duplicate values within the same page;
+* ARIA attributes are invalid.
+##### Useful resources
+* [W3C conformance validator](https://validator.w3.org/nu/)
+#### [4.41.2 Name, role, value](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-rsv.html)
+All interactive components must have an accessible name and role, and the state of the component must be communicated to assistive technologies. This ensures that screen reader users understand the purpose (role) of every component, how to identify it (name), and what state it is in.
+##### Requirements
+* All interactive elements and components have an accessible name;
+* All interactive elements and components have a role (either implicit or explicit);
+* All interactive elements and components communicate information about their state.
+##### Common issues
+* An ```<a>``` or ```<button>``` element contains no text content, and so has no accessible name;
+* A form field has no associated ```<label>``` element, and so has no accessible name;
+* A set of tabs is created using ```<ul>```, ```<li>```, and ```<a>``` elements, but ARIA has not been used to provide the `tablist`, `tab`, and `tabpanel` roles;
+* An ```<a>``` element has been used as the basis for a button, but the ARIA `button` role has not been applied;
+* A button is used as the trigger to disclose content, but the `aria-expanded` attribute has not been used to communicate the disclosure component's current state;
+* A ```<div>``` or ```<span>``` has been used as the basis for an interactive component, but ARIA has not been used to identify the purpose of the component (or its constituent parts).
+##### Useful resources
+* [What is an accessible name?](https://www.paciellogroup.com/blog/2017/04/what-is-an-accessible-name/)
+* [WCAG 2.0 parsing criterion is a PITA](https://www.paciellogroup.com/blog/2015/11/wcag-2-0-parsing-criterion-is-a-pita/)
+* [What does accessibility supported mean?](https://www.paciellogroup.com/blog/2016/08/what-does-accessibility-supported-mean/)
+* [Understanding semantics](http://tink.uk/understanding-semantics/)
 ## Related resources
 * [egghead.io: Start Building Accessible Web Applications Today (VIDEO)](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
