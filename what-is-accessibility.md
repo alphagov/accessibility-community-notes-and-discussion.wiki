@@ -1,6 +1,15 @@
 
 
 ## Some definitions
+
+### Oxford Dictionaries
+1. able to be reached or entered
+1.1 Able to be easily obtained or used.
+1.2 Easily understood or appreciated.
+1.3 Able to be reached, entered, or used by people who have a disability
+2.  friendly and easy to talk to
+https://en.oxforddictionaries.com/definition/accessible
+
 ### Financial Times
 
 "In general terms, something is accessible when it’s easy to approach, reach and use. This definition can be applied directly to anything we build, including websites.
