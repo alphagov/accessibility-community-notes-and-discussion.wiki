@@ -19,7 +19,7 @@
 * [Transport for London Web Accessibility Standard](http://content.tfl.gov.uk/onl-std-010-web-accessibility-standard.pdf)
 * [BBC HTML Accessibility Standards](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/)
 * [Illinois Information Technology Accessibility Act (IITAA) Web Accessibility Standards](http://www.dhs.state.il.us/IITAA/IITAAWebImplementationGuidelines.html)
-* [Barclays: Accessibility Principles](https://www.barclayscorporate.com/content/dam/corppublic/corporate/Documents/Accessibility/Guiding-Principles.pdf)
+* [Barclays: Accessibility Principles](https://www.barclayscorporate.com/content/dam/corppublic/corporate/Documents/Accessibility/Guiding-Principles.pdf) - explanation of 12 WCAG 2.0 guidelines
 
 ## Paid for standards
 * [ISO 9241-20:2008(en) Ergonomics of human-system interaction — Part 20: Accessibility guidelines for information/communication technology (ICT) equipment and services](https://www.iso.org/obp/ui/#iso:std:iso:9241:-20:ed-1:v1:en)
