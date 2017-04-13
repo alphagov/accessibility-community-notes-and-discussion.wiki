@@ -15,6 +15,14 @@
 
 https://en.oxforddictionaries.com/definition/accessible
 
+### Barclays
+
+"ICT Accessibility is about ensuring that our internet sites and systems are easy to see, hear,
+understand, navigate and interact with, regardless of a user’s age, abilities, disabilities or
+circumstances."
+
+https://www.barclayscorporate.com/content/dam/corppublic/corporate/Documents/Accessibility/Guiding-Principles.pdf
+
 ### Financial Times
 
 "In general terms, something is accessible when it’s easy to approach, reach and use. This definition can be applied directly to anything we build, including websites.
