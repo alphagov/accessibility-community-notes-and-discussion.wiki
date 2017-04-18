@@ -5,7 +5,7 @@
 * [GOV.UK: How to create an accessible PDF](https://www.gov.uk/guidance/how-to-publish-on-gov-uk/accessible-pdfs)
 * [Using HTML publications on GOV.UK - part 1](https://insidegovuk.blog.gov.uk/2015/02/03/using-html-publications-on-gov-uk-part-1/)
 * [Improving how we use HTML publications - part 2](https://insidegovuk.blog.gov.uk/2015/02/03/improving-how-we-use-html-publications-part-2/)
-* [EN 301 549: 10. Documents](http://mandate376.standards.eu/standard/technical-requirements/#11)
+* [EN 301 549: 10. Non-web documents](http://mandate376.standards.eu/standard/technical-requirements/#10)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
