@@ -2,6 +2,10 @@
 * [Siteimprove - How to create accessible PDFs](https://cdn2.hubspot.net/hubfs/321800/Content/eBooks_Guides_Whitepapers/EN_How-to-create-accessible-pdfs.pdf)
 * [An overview of PDF inaccessibility](https://www.paciellogroup.com/blog/2017/02/pdf-inaccessibility/)
 * [PDF Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG-TECHS/pdf.html)
+* [GOV.UK: How to create an accessible PDF](https://www.gov.uk/guidance/how-to-publish-on-gov-uk/accessible-pdfs)
+* [Using HTML publications on GOV.UK - part 1](https://insidegovuk.blog.gov.uk/2015/02/03/using-html-publications-on-gov-uk-part-1/)
+* [Improving how we use HTML publications - part 2](https://insidegovuk.blog.gov.uk/2015/02/03/improving-how-we-use-html-publications-part-2/)
+* [EN 301 549: 10. Documents](http://mandate376.standards.eu/standard/technical-requirements/#11)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
