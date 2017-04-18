@@ -2,6 +2,7 @@
 
 ### Articles
 * [Deafness and the User Experience](http://alistapart.com/article/deafnessandtheuserexperience)
+* [“Hard of Hearing,” “Hearing Impaired” or “Deaf”—Which Is Correct?](http://hearinglosshelp.com/blog/hard-of-hearing-hearing-impaired-or-deaf-which-is/)
 
 ### Studies
 * [Deaf People and the Internet: Has the Internet Changed Deaf People's Lives?](http://www.geog.leeds.ac.uk/projects/deafweb/)
