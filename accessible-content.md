@@ -183,6 +183,7 @@ When content is displayed in a language that is different from the primary langu
 ## Other useful resources
 * [W3C: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [How to write accessible content](https://knowhownonprofit.org/how-to/how-to-write-accessible-web-content)
+* [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
 * [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/) - article
 * [plain language.gov](http://www.plainlanguage.gov/)
 * [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
