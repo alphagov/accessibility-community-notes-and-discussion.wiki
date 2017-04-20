@@ -288,3 +288,5 @@ All interactive components must have an accessible name and role, and the state 
 * [WCAG 2.0 filtered by Dev role](http://code.viget.com/interactive-wcag/#responsibility=dev&level=aaa)
 * [WCAG 2.0 filtered by Frontend Dev role](http://code.viget.com/interactive-wcag/#responsibility=fed&level=aaa)
 * [IBM Va11yS: Verified Accessibility Samples](https://ibma.github.io/Va11yS/)
+* [ARIA Examples](http://heydonworks.com/practical_aria_examples/)
+* [Accessible jQuery plugins](https://a11y.nicolas-hoffmann.net/)
