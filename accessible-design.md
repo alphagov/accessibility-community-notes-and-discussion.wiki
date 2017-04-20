@@ -31,6 +31,10 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
 * Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand.
 
+### Service Design
+* Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
+
+
 ## Follow WCAG
 ### Level A
 * [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
