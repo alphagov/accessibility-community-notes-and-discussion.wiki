@@ -15,6 +15,12 @@
 
 https://en.oxforddictionaries.com/definition/accessible
 
+###  The Centre for Excellence in Universal Design
+
+An accessible product or service is one which can be used by all its intended users, taking into account their differing capabilities. A user's ability to make inputs and perceive outputs may be impaired. This can be either permanent or temporary and may be due to various physical, mental or environmental conditions.
+
+http://universaldesign.ie/technology-ict/universal-design-for-ict/introduction-to-accessibility/introduction-to-accessibility.html
+
 ### Barclays
 
 "ICT Accessibility is about ensuring that our internet sites and systems are easy to see, hear,
