@@ -19,6 +19,7 @@ to people without disabilities.
 * [IBM Web Accessibility Checklist 5.2](http://www-03.ibm.com/able/guidelines/web/ibm508wcag.html)
 * [WCAG 2.1 Quick Guide](http://davidmacd.com/blog/wcag-2.1-quick-guide.html)
 * [Denis Boudreau's a11yTips](http://dboudreau.tumblr.com/archive)
+* [WCAG 2.0 - Perceivable(VIDEO)](https://www.youtube.com/watch?v=hXJ5vDVprp0)
 
 ## JSON
 * [The WCAG Standard in a JSON format](https://github.com/karlgroves/wcag-as-json/blob/master/wcag.json)
