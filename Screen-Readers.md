@@ -29,3 +29,4 @@ Provide users with a way to navigate and understand the content on a page
 * [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
 * [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
 * [bocoup: Getting Started with VoiceOver & Accessibility](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
+* [iOS & VoiceOver Mobile Accessibility Cheat Sheet](http://pauljadam.com/demos/iosvocheatsheet.html)
