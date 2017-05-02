@@ -3,10 +3,20 @@
 ## Some definitions
 
 ### Oxford Dictionaries
+1. 1. able to be reached or entered
+1. 1.
+1. 1. Easily understood or appreciated.
+1. 1. Able to be reached, entered, or used by people who have a disability
+1. 2.  friendly and easy to talk to
+
 1. able to be reached or entered
+
 1.1 Able to be easily obtained or used.
+
 1.2 Easily understood or appreciated.
+
 1.3 Able to be reached, entered, or used by people who have a disability
+
 2.  friendly and easy to talk to
 
 https://en.oxforddictionaries.com/definition/accessible
