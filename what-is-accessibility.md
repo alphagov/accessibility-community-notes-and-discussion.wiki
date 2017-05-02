@@ -21,6 +21,13 @@ An accessible product or service is one which can be used by all its intended us
 
 http://universaldesign.ie/technology-ict/universal-design-for-ict/introduction-to-accessibility/introduction-to-accessibility.html
 
+
+### Lars Ballieu Christensen 
+
+"accessibility refers to a set of universal design principles that aim to ensure that digital solutions can be used as widely as possible, irrespective of disabilities, situations and technologies"
+
+https://lists.w3.org/Archives/Public/w3c-wai-ig/2017AprJun/0083.html
+
 ### Barclays
 
 "ICT Accessibility is about ensuring that our internet sites and systems are easy to see, hear,
