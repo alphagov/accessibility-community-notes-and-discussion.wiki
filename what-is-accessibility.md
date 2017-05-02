@@ -86,11 +86,11 @@ Accessible websites prioritise clear content, structure and ease of navigation o
 
 https://www.salford.gov.uk/help/accessibility-statement/
 
-## Al Duggin
+### Al Duggin thoughts
 
 Accessibility is about ensuring that people with disabilities/impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
 
-### People that can not distinguish colours can understand all information
+#### People that can not distinguish colours can understand all information
 - avoid instruction that rely on colour
 - don't communicate through colour alone
 
