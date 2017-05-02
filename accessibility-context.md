@@ -2,11 +2,11 @@
 * What is disability?
 * Assistive technologies
 * Layers of accessibility
-* * Simple and intuitive
-* * Accessible defaults
-* * Customisable
-* * Compatible with AT
-* * Alternatives
+  * Simple and intuitive
+  * Accessible defaults
+  * Customisable
+  * Compatible with AT
+  * Alternatives
 * Standards and Guidelines
 * Process
 * Common Barriers
