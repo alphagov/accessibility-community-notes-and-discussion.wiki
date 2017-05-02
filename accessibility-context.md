@@ -2,7 +2,7 @@
 * What is disability?
 * Assistive technologies
 * Layers of accessibility
-  * Simple and intuitive with clear focus
+  * Simple and intuitive, meeting user needs
   * Accessible defaults
   * Customisable
   * Compatible with AT
