@@ -71,3 +71,4 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
 * [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
 * [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
 * [Practical Plans for Accessible Architectures](http://boxesandarrows.com/practical-plans-for-accessible-architectures/)
+* [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
