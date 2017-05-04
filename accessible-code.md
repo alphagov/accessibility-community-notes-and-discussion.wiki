@@ -275,6 +275,118 @@ All interactive components must have an accessible name and role, and the state 
 * [WCAG 2.0 parsing criterion is a PITA](https://www.paciellogroup.com/blog/2015/11/wcag-2-0-parsing-criterion-is-a-pita/)
 * [What does accessibility supported mean?](https://www.paciellogroup.com/blog/2016/08/what-does-accessibility-supported-mean/)
 * [Understanding semantics](http://tink.uk/understanding-semantics/)
+### Level AA
+#### [1.2.4Captions (live)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html)
+Live broadcast video must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
+##### Requirements
+* All live video content has captions that are synchronised with the audio content of the video.
+##### Common issues
+* The live video does not have synchronised captions;
+* The live video has captions but they are not synchronised with the audio content of the video.
+##### Useful resources
+* [What are captions?](https://www.nomensa.com/blog/2010/what-are-captions)
+* [Sounding out the web: accessibility for Deaf and hard of hearing people (Part 2](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
+#### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
+Video content like instructional videos must have audio description. This ensures that information communicated visually in the video is available to people who cannot see it.
+##### Requirements
+* Video that includes important visual information has audio description;
+* The audio description is selectable by the user.
+##### Common issues
+* A video includes important visual information but does not have audio description;
+* The audio description does not describe important information communicated visually in the video;
+* The audio description is not synchronised to complement the audio content of the video.
+##### Useful resources
+* [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
+#### [1.4.3 Contrast minimum](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
+Text must have a contrast ratio of at least 4.5:1 against its background colour. This makes content easier for everyone to read, but especially partially sighted people.
+##### Requirements
+* Text (whether plain text or in an image) has a contrast ratio of at least 4.5:1 against its background colour.
+##### Common issues
+* Text does not have a contrast ratio of at least 4.5:1 against its background colour.
+##### Useful resources
+* TBC
+#### [1.4.4 Resize text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-scale.html)
+It must be possible for people to increase the size of text by up to 200%. This ensures that partially sighted people can comfortably read content.
+##### Requirements
+* We need to decide whether we want to use text resize or zoom as the preferred mechanism.
+#### [1.4.5 Images of text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-text-presentation.html)
+Text must not be presented as part of an image because it cannot be resized, and it deteriorates in quality when magnified. This means that everyone is able to read and access information presented in text.
+##### Requirements
+* Text is not presented as part of an image;
+* Text is presented using plain text and styled with CSS.
+##### Common issues
+* Images contain text.
+##### Useful resources
+* TBC.
+#### [2.4.5 Multiple ways](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-mult-loc.html)
+Unless the service is a series of steps, there must be different ways for people to locate and navigate content. Different people will have different preferences, for example someone with a cognitive disability may prefer to browse a sitemap to locate content, whereas someone using magnification may prefer to use search instead of scroll through a lengthy navigation block.
+##### Requirements
+* Hmm. Difficult to phrase this in a way that's relevant for GDS.
+#### [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
+Headings must indicate the topic or purpose of the content in that section of the page, and labels must indicate the purpose of the field they relate to. This ensures people with reading difficulties can understand the purpose of content, and that screen reader users can easily navigate to relevant sections of content on the page.
+##### Requirements
+* Headings describe the purpose or topic of the content that follows;
+* Labels indicate the purpose of the fields they relate to.
+##### Common issues
+* A heading does not indicate the purpose or topic of the content that follows;
+* A label does not indicate the purpose of the field it relates to.
+##### Useful resources
+* TBC
+#### [2.4.7 Focus visible](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-visible.html)
+It must be easy to tell which element has keyboard focus. This helps sighted keyboard users orient themselves within the page, and confidently interact with it.
+##### Requirements
+* Interactive elements like links, buttons, and form fields, have a visible focus indicator.
+##### Common issues
+* The browser default focus indicator has not been replaced with something that is easier to see;
+* An indicator has been provided for mouse hover, but not duplicated for keyboard focus.
+##### Useful resources
+* TBC.
+#### [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
+When content is displayed in a language that is different from the primary language of the page, it must be indicated in a way that assistive technologies understand. This ensures that screen readers switch to the appropriate accent and pronunciation for that language.
+##### Requirements
+* Content that is written in a different language from the primary language of the page, is identified using HTML (the lang attribute).
+##### Common issues
+* Content uses a different language, but the change in language is not identified in the HTML;
+* Content uses a different language, and the wrong language is identified in the HTML.
+##### Useful resources
+* [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
+#### [3.2.3 Consistent navigation](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-locations.html)
+When ways to navigate content are repeated on multiple pages, they must be presented in a consistent manner. This makes it easier for people to learn how to navigate the service, and it enables people to develop strategies (like using screen reader shortcuts) for more efficient navigation.
+##### Requirements
+* Navigation mechanisms are presented consistently wherever they are used.
+##### Common issues
+* A main navigation block is used on multiple pages, but is located in a different place on each page;
+* A breadcrumb navigation is used on multiple pages, but is presented in a different format on each page.
+##### Useful resources
+* TBC.
+#### [3.2.4 Consistent identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html)
+When features with the same functionality are used in multiple places, they must be identified in a consistent way. This helps screen reader users correctly identify the type and purpose of the functionality.
+##### Requirements
+* An icon has the same alternative text wherever it is used;
+* Buttons for "Next", "Previous", and "Continue", are labelled consistently wherever they are used;
+* Form fields with the same purpose are consistently labelled wherever they are used.
+##### Common issues
+* An icon is used to denote a file download, but has a different alternate text whenever it is used;
+* A search facility is provided on every page, but the text field and button have different labels on each page.
+##### Useful resources
+* TBC.
+#### [3.3.3 Error suggestion](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-suggestions.html)
+When an error is detected, suggestions for correcting the issue must be provided unless the suggestion comprimises security. This helps everyone resolve issues more easily, but especially people with cognitive disabilities who find processing information difficult.
+##### Requirements
+* When an error is detected, a suggestion is provided to help the user correct the issue.
+##### Common issues
+* An error is detected and the user is notified, but no suggestion is given to help them resolve it;
+A login error is detected and a suggestion is provided, but it comprimises security by revelaing that a particular username exists.
+##### Useful resources
+* TBC.
+#### [3.3.4 Error prevention (legal, financial, data](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-reversible.html)
+When completion of a form causes a legal commitment, triggers a financial transaction, or gives consent for personal data to be updated or changed, the user must be able to review, correct, and confirm that the information they have entered is correct, or they must be able to reverse the decision. This provides safeguards to help people with all disabilities, but especially those who are vulnerable to making mistakes.
+##### Requirements
+* When data is submitted leading to a legal commitment, financial transaction, or to update or change personal data, an interim page is presented that allows the user to review, correct, and confirm the information they have entered.
+##### Common issues
+* TBC.
+##### Useful resources
+* TBC.
 ## Related resources
 * [egghead.io: Start Building Accessible Web Applications Today (VIDEO)](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
