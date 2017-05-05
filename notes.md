@@ -16,11 +16,11 @@
 * [[Checklists and handbooks|checklists-and-handbooks]]
 
 ## [[Responsibility by role|responsibility-by-role]]
-* [[Accessibility context for everyone|accessibility-context]]
+* [[Accessibility context for everyone|Accessibility-context-for-everyone]]
 * [[Accessible Content|accessible-content]]
 * [[Accessible Design|accessible-design]]
 * [[Accessible Code|accessible-code]]
-* [[Accessible user research|accessible-user-research]]
+* [[Accessibility for user researchers|accessible-user-research]]
 
 ## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
