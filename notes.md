@@ -16,7 +16,7 @@
 * [[Checklists and handbooks|checklists-and-handbooks]]
 
 ## [[Responsibility by role|responsibility-by-role]]
-* [[Accessibility context|accessibility-context]]
+* [[Accessibility context for everyone|accessibility-context]]
 * [[Accessible Content|accessible-content]]
 * [[Accessible Design|accessible-design]]
 * [[Accessible Code|accessible-code]]
