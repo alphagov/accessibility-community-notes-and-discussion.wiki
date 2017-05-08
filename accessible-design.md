@@ -11,6 +11,25 @@ There are four main strategies for Accessible Design:
 
 http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement
 
+### An Accessible Design Maturity Continuum
+
+#### 1. No Conscious Design
+Accessibility isn’t recognized in the design process. Any accessibility happens by chance.
+
+#### 2. Style
+Efforts are limited to addition of a few cosmetic accessibility features, with little positive impact on users.
+
+#### 3. Function and Form
+Focus is on following accessibility guidelines in order to achieve technical compliance. Improvements are made, but users are not directly part of the accessible design process.
+
+#### 4. Problem Solving
+A more strategic process of researching and designing solutions to support accessible task completion, but still within a pre-defined design concept.
+
+#### 5. Framing
+Accessibility and diversity are integrated into the design process, driving creative thought and sparking innovation.
+
+https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
+
 ### Visual design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
