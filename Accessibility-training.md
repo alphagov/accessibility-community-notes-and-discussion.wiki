@@ -1,9 +1,10 @@
 ## General
 * [[Understanding Accessibility|]]
-* [[Disability and being human|]]
+* [[Who is everyone|]]
 * [[Assistive technology|]]
-* [[How to make an accessible service|]]
+* [[Disability is an engine of innovation|]]
 * [[Introduction to WCAG|]]
+* [[How to make an accessible service|]]
 * [[Accessibility and law|]]
 
 ## Creating content to publish
