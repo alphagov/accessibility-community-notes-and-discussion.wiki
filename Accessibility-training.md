@@ -31,7 +31,7 @@
 * [[Accessible CSS |]]
 * [[Accessible JavaScript|]]
 * [[WAI-ARIA|]]
-* [[Automated accessibility testing|]]
+* [[Using an automated accessibility testing tool|]]
 * [[Manually checking for accessibility|]]
 * [[Utilising progressive enhancement for accessibility|]]
 * [[Creating an accessible page template|]]
