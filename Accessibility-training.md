@@ -12,11 +12,10 @@
 * [[Headings and lists|]]
 * [[Links|]]
 * [[Images and video|]]
-* [[Forms|]]
-* [[Tables|]]
-* [[Creating PDFs|]]
+* [[Tables and forms|]]
 * [[The HTML vs PDF debate|]]
-* [[Alternative formats|]]
+* [[Creating accessible PDFs|]]
+* [[Providing alternative formats|]]
 
 ## Designing services and interfaces
 * [[Design for legibility and understandability|]]
@@ -31,7 +30,6 @@
 * [[WAI-ARIA|]]
 * [[Automated accessibility testing tools|]]
 * [[Manual checks for accessibility|]]
-* [[An accessible page template|]]
-* [[An accessible component|]]
 * [[Utilising progressive enhancement for accessibility|]]
-
+* [[Creating an accessible page template|]]
+* [[Creating an accessible component|]]
