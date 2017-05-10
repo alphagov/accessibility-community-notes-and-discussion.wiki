@@ -1,4 +1,4 @@
 * [User needs](user-needs)
-* [Notes](notes)
-* [Trainining](training)
+* [Accessibility notes](notes)
+* [Accessibility training](training)
 
