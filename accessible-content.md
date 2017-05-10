@@ -1,6 +1,6 @@
 # Notes for content producers
 
-## Best practice notes
+## Best practice notes (Non-WCAG)
 ### Make content easy to read and understand
 Things that can help make content more readable and understandable are:
 * Develop the information from bite, to snack, to meal.
