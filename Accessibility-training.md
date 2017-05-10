@@ -1,5 +1,5 @@
 ## Accessibility basics for everyone
-* [[What we mean by accessible|]]
+* [[What it means to be accessible|]]
 * [[Who is everyone|]]
 * [[Assistive technology|]]
 * [[Introduction to WCAG|]]
