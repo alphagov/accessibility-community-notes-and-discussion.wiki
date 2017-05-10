@@ -32,34 +32,36 @@ Things that can help make content more readable and understandable are:
 ### When using a CMS
 * Do not use your Content Management System (CMS) to override the default Gov.UK styles.
 
+### Transcript and captions
+* Ensure users can tell who is speaking
+
 ## WCAG notes
 ### Level A
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
 All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
 ##### Requirements
-* Images (like logos) that communicate information have short text descriptions;
-* Images (like infographics) that communicate complex information also have longer text descriptions within the same page;
+* Images (like logos and icons) that communicate information have short text descriptions;
+* Editorial images that support the text around them have short descriptions;
+* Images (like infographics, charts and diagrams) that communicate complex information also have longer text descriptions within the same page;
 * Decorative images have empty text descriptions.
 ##### Common issues
 * The image communicates information but does not have a text description;
 * The text description does not communicate the same information as the image;
-* The image uses colour to convey information, but the text description does not include the information conveyed by colour in the image;
 * The image has a text description but, like a placeholder or file name, it does not communicate the information in the image;
 * The image has a text description that is an exact duplication of content elsewhere on the page.
 ##### Useful resources
 * [W3C Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text)
 * [W3C Alt text decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/)
 #### [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
-All content that is audio-only like a podcast, or video-only like a silent movie, must have an appropriate alternative. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
+All content that is audio-only like a podcast, or video-only like a silent movie, must have a text description. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
 ##### Requirements
 * Audio only content that communicates information (like a podcast) has a text transcript;
-* Video-only content that communicates information (like a silent movie) has a text transcript or is described in audio.
+* Video-only content that communicates information (like a silent movie) has a text transcript.
 ##### Common issues
 * Audio-only content that communicates information does not have a text transcript;
-* Video-only content that communicates information does not have a text transcript or an audio description;
+* Video-only content that communicates information does not have a text transcript;
 * The text transcript for audio-only content does not include all spoken dialogue and sound effects;
 * The text transcript for video-only content does not include descriptions of all important visual information;
-* The audio description for video-only content does not describe all important visual information;
 * The text transcript for audio-only or video-only content is not clearly labelled as such.
 ##### Useful resources
 * [What are transcripts?](https://www.nomensa.com/blog/2010/what-are-transcripts/)
