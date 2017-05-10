@@ -21,6 +21,7 @@ Source: http://christopher.org/introducing-colorfuzz/
 * [A Pocket Guide to Colour Accessibility](https://gumroad.com/l/loura11y)
 * [Designing for Colour Blindness](https://medium.com/@sidgtl/designing-for-colour-blindness-b74a9d012ef2#.zgtmzqtip)
 * [Colour Blind Awareness](http://www.colourblindawareness.org/)
+* [Accessibility: Improving The UX For Color-Blind Users](https://www.smashingmagazine.com/2016/06/improving-ux-for-color-blind-users/)
 
 ### Tools
 * [Colorfuzz](http://colorfuzz.com/) - simple accessibility color blindness testing site
