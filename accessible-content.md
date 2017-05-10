@@ -139,6 +139,7 @@ The purpose of every link must be clear from its link text, or its link text plu
 * A link has text that depends on nearby content to be understood, but that content is not automatically identified by assistive technologies.
 ##### Useful resources
 * [Writing good link text](https://www.nomensa.com/blog/2011/writing-good-link-text)
+* [GOV.UK: Using links in content](https://www.gov.uk/guidance/content-design/links#using-links-in-content)
 #### [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
 When an error occurs the user is informed what caused the error, and the error is described in text. This ensures that the error is available to people who cannot see, distinguish colours, or understand icons and other visual cues.
 ##### Requirements
