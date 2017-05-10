@@ -2,9 +2,9 @@
 * [[What it means to be accessible|]]
 * [[Who is everyone|]]
 * [[Assistive technology|]]
-* [[Introduction to WCAG|]]
-* [[Disability is an engine of innovation|]]
+* [[Understanding WCAG|]]
 * [[Tips for delivering an accessible service|]]
+* [[Disability is an engine of innovation|]]
 * [[Accessibility and law|]]
 
 ## Creating accessible content to publish
