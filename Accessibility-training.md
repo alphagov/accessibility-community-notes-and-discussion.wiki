@@ -4,6 +4,7 @@
 * [[Assistive technology|]]
 * [[How to make an accessible service|]]
 * [[Introduction to WCAG|]]
+* [[Accessibility and law|]]
 
 ## Creating content to publish
 * [[Writing content that is easy to understand|]]
