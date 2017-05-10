@@ -1,6 +1,6 @@
 ## Accessibility basics for everyone
 * [[What it means to be accessible|]]
-* [[Who is everyone|]]
+* [[Who is everyone and what is disability|]]
 * [[Assistive technology|]]
 * [[Understanding WCAG|]]
 * [[Tips for delivering an accessible service|]]
