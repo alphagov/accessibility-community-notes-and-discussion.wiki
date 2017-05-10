@@ -96,9 +96,9 @@ When content structures like tables, lists and headings are communicated visuall
 * Lists of items are presented using proper HTML markup (```<ul>```, ```<ol>```, and ```<li>``` elements);
 * Headings are presented using proper HTML markup (```<h1>``` through ```<h6>``` elements).
 ##### Common issues
-* Tabular data is displayed using CSS to present the appearance of a table, but the proper HTML markup has not been used;
+* Table headings not used correctly
 * A list of items is presented using line breaks to separate each item, and the proper HTML markup has not been used;
-* Headings are text styled with CSS, and the proper HTML markup has not been used;
+* Headings are created using the correct marup, for example ```<stong>`` instead of ```<h3>```
 * Headings use the proper HTML markup, but do not accurately represent the hierarchy of content on the page (starting with ```<h1>```, then ```<h2>``` for each section, ```<h3>``` for each sub-section and so on).
 ##### Useful resources
 * [Using HTML headings](https://www.nomensa.com/blog/2010/using-html-headings)
