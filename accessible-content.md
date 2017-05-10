@@ -117,7 +117,7 @@ Instructions must not depend on sensory characteristics like shape, size, colour
 ##### Useful resources
 * TBC
 #### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
-Each page must have a unique title that indicates its topic or purpose. This ensures that people with cognitive disabilities can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
+Each page must have a unique title that indicates its topic or purpose. This ensures that people can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
 ##### Requirements
 * Each page has a title that is unique within the service;
 * Each page has a title that indicates its topic or purpose.
