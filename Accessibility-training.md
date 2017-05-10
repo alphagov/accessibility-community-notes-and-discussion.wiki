@@ -4,7 +4,7 @@
 * [[Assistive technology|]]
 * [[Introduction to WCAG|]]
 * [[Disability is an engine of innovation|]]
-* [[How to approach accessibility|]]
+* [[Tips for delivering an accessible service|]]
 * [[Accessibility and law|]]
 
 ## Creating accessible content to publish
