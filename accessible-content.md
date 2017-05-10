@@ -1,9 +1,8 @@
 # Notes for content producers
 
-The notes here describe what content producers need to do to make sure services meet WCAG 2.0 Level AA. The notes also include best practice advice and useful resources, to help content producers create services that go beyond basic requirements.
-
 ## Best practice notes
-### Make content easy to read
+### Make content easy to read and understand
+Things that can help make content more readable and understandable are:
 * Develop the information from bite, to snack, to meal.
 * Show the structure with an informative title, headings, and links.
 * Break up the information with short sections, lists, paragraphs, and sentences.
@@ -12,17 +11,15 @@ The notes here describe what content producers need to do to make sure services 
 * Aim for one idea per sentence.
 * Aim for 25 or fewer words per sentence.
 * Use simple contractions (like "can't" or "don't").
+* Avoid more more complex contractions such as ("should've").
 * Avoid Latin abbreviations (like "ie" and "eg")
 * Use the full version of a name with the abbreviation or acronym in parenthesis after it, before using the abbreviation or acronym elsewhere in the content.
-* Design for visual clarity.
-* Do not use your Content Management System (CMS) to override the default Gov.UK styles.
-* Ensure text descriptions convey the same information or purpose as the image itself
 
 ### Use helpful content structures
 * Keep tables simple. Complex tables will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
 * Ensure error messages help people correct mistakes and successfully submit information
-* Ensure headings help people locate and understand content
+* Ensure headings indicate the content that follows. This will help people locate and understand content
 * Keep content clutter free and simple
 
 ### Provide content in accessible formats
@@ -30,6 +27,10 @@ The notes here describe what content producers need to do to make sure services 
 * Pick the most appropriate format. HTML is more accessible than PDF
 * If creating non-HTML (eg PDF and Word) make them as accessible as possible. Use a tool to check them for accessibility issues.
 * Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
+* Consider providing a tool that can read content out to users. Many users struggle to read text (people with dyslexia and people who have English as a second language). Listening to content is much more understandable for some people.
+
+### When using a CMS
+* Do not use your Content Management System (CMS) to override the default Gov.UK styles.
 
 ## WCAG notes
 ### Level A
