@@ -1,13 +1,13 @@
-## General
-* [[Understanding Accessibility|]]
+## Accessibility basics for everyone
+* [[What we mean by accessible|]]
 * [[Who is everyone|]]
 * [[Assistive technology|]]
-* [[Disability is an engine of innovation|]]
 * [[Introduction to WCAG|]]
-* [[How to make an accessible service|]]
+* [[Disability is an engine of innovation|]]
+* [[How to approach accessibility|]]
 * [[Accessibility and law|]]
 
-## Creating content to publish
+## Creating accessible content to publish
 * [[Writing content that is easy to understand|]]
 * [[Headings and lists|]]
 * [[Links|]]
@@ -17,13 +17,15 @@
 * [[Creating accessible PDFs|]]
 * [[Providing alternative formats|]]
 
-## Designing services and interfaces
+## Designing accessible services and interfaces
 * [[Design for legibility and understandability|]]
 * [[Using colour|]]
-* [[Accessible charts and data|]]
-* [[Creating accessible maps|]]
+* [[Designing accessible charts|]]
+* [[Designing accessible maps|]]
+* [[Accessibile interactions|]]
+* [[Inclusive service design|]]
 
-## Writing frontend code
+## Writing accessible frontend code
 * [[Accessible markup|]]
 * [[Accessible CSS |]]
 * [[Accessible JavaScript|]]
