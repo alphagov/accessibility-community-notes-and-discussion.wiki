@@ -1,17 +1,15 @@
 ## General
-* [[What is accessibility|]]
+* [[Understanding Accessibility|]]
 * [[Disability and being human|]]
 * [[Assistive technology|]]
 * [[How to make an accessible service|]]
 * [[Introduction to WCAG|]]
-* [[Accessibility and the law|]]
 
 ## Creating content to publish
 * [[Writing content that is easy to understand|]]
 * [[Headings and lists|]]
 * [[Links|]]
-* [[Images|]]
-* [[Video|]]
+* [[Images and video|]]
 * [[Forms|]]
 * [[Tables|]]
 * [[Creating PDFs|]]
