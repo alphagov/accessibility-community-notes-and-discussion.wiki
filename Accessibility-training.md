@@ -19,7 +19,7 @@
 * [[Providing alternative formats|]]
 
 ## Designing accessible services and interfaces
-* [[Design for legibility and understandability|]]
+* [[Designing for legibility and understandability|]]
 * [[Using colour|]]
 * [[Designing accessible charts|]]
 * [[Designing accessible maps|]]
