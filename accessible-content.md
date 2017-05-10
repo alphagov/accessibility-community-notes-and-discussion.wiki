@@ -32,6 +32,11 @@ Things that can help make content more readable and understandable are:
 ### When using a CMS
 * Do not use your Content Management System (CMS) to override the default Gov.UK styles.
 
+### Content for assistive technology
+* Don't write content that you think will specifically benefit screen readers - just write good quality content. 
+See Léonie's blog post: [How to create content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)
+* Visually hidden text can be used to improve the usability of some content for screen reader users - care needs to be taken though. Need to ensure that it doesn't cause a problem for speech recognition users - and that it doesn't get out of date.
+
 ### Transcript and captions
 * Ensure users can tell who is speaking
 
