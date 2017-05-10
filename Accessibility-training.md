@@ -4,6 +4,7 @@
 * [[Assistive technology|]]
 * [[Understanding WCAG|]]
 * [[Tips for delivering an accessible service|]]
+* [[The most common accessibility barriers and how to avoid them|]]
 * [[Disability is an engine of innovation|]]
 * [[Accessibility and law|]]
 
