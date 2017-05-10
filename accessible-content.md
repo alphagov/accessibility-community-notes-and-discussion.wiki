@@ -53,10 +53,10 @@ All non-text content like images, charts, icons and infographics, must have an a
 * [W3C Requirements for providing text to act as an alternative for images](https://www.w3.org/TR/html51/semantics-embedded-content.html#alt-text)
 * [W3C Alt text decision tree](https://www.w3.org/WAI/tutorials/images/decision-tree/)
 #### [1.2.1 Audio-only and video-only](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-av-only-alt.html)
-All content that is audio-only like a podcast, or video-only like a silent movie, must have a text description. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
+All content that is audio-only like a podcast, or video-only like a silent movie, must have a text description or an audio description. This ensures that information communicated for sight and sound is available to people who cannot see or hear.
 ##### Requirements
 * Audio only content that communicates information (like a podcast) has a text transcript;
-* Video-only content that communicates information (like a silent movie) has a text transcript.
+* Video-only content that communicates information (like a silent movie) has a text transcript that describes the video or a audio description.
 ##### Common issues
 * Audio-only content that communicates information does not have a text transcript;
 * Video-only content that communicates information does not have a text transcript;
