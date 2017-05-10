@@ -7,11 +7,10 @@
 ### Make the video content accessible
 * Obey same rules as images - don't communicate through colour alone
 * Make sure audio accessible for people that can't hear
-
-** Audio has good sound quality so can be heard by people with poor hearin
-** Volume can be turned
-** captions - not too quick, legible, indicate who is speaking 
-** transcript
+* * Audio has good sound quality so can be heard by people with poor hearin
+* * Volume can be turned
+* * captions - not too quick, legible, indicate who is speaking 
+* * transcript
 * Make sure visuals accessible for people that can't see - audio descriptions for important information that is only communicated visually
 
 ### Ensuring the player is accessible
