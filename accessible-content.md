@@ -59,10 +59,11 @@ All content that is audio-only like a podcast, or video-only like a silent movie
 * Video-only content that communicates information (like a silent movie) has a text transcript that describes the video or a audio description.
 ##### Common issues
 * Audio-only content that communicates information does not have a text transcript;
-* Video-only content that communicates information does not have a text transcript;
+* Video-only content that communicates information does not have a text transcript or an audio description;
 * The text transcript for audio-only content does not include all spoken dialogue and sound effects;
 * The text transcript for video-only content does not include descriptions of all important visual information;
 * The text transcript for audio-only or video-only content is not clearly labelled as such.
+* The audio description for video-only content does not include descriptions of all important visual information;
 ##### Useful resources
 * [What are transcripts?](https://www.nomensa.com/blog/2010/what-are-transcripts/)
 #### [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
