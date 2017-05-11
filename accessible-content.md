@@ -1,6 +1,6 @@
-# Notes for content producers
+# Notes for people creating content to publish
 
-## Best practice notes (Non-WCAG)
+## Best practice notes (that is outside of the Web Content Accessibility Guidelines)
 ### Make content easy to read and understand
 Things that can help make content more readable and understandable are:
 * Develop the information from bite, to snack, to meal.
@@ -14,31 +14,32 @@ Things that can help make content more readable and understandable are:
 * Avoid more more complex contractions such as ("should've").
 * Avoid Latin abbreviations (like "ie" and "eg")
 * Use the full version of a name with the abbreviation or acronym in parenthesis after it, before using the abbreviation or acronym elsewhere in the content.
+* Try to be succinct - but clarity is more important than succinctness
+* Avoid unnecessary content
 
 ### Use helpful content structures
 * Keep tables simple. Complex tables will not be understood by many people.
 * Ensure forms are easy to understand and provide the information that people need to complete them
 * Ensure error messages help people correct mistakes and successfully submit information
 * Ensure headings indicate the content that follows. This will help people locate and understand content
-* Keep content clutter free and simple
+* Ensure each page has 1 (and only 1) H1 and that this describes what the page is about
+* Avoid having the same h1 on multiple pages - as this confuse users
 
-### Provide content in accessible formats
-* Consider using appropriate icons, images and video to supplement your text context - it will make your content easier to understand for the many people that struggle to process or understand text (people with dyslexia, on the autistic spectrum or have English as a second language)
-* Pick the most appropriate format. HTML is more accessible than PDF
-* If creating non-HTML (eg PDF and Word) make them as accessible as possible. Use a tool to check them for accessibility issues.
-* Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
-* Consider providing a tool that can read content out to users. Many users struggle to read text (people with dyslexia and people who have English as a second language). Listening to content is much more understandable for some people.
-
-### When using a CMS
-* Do not use your Content Management System (CMS) to override the default Gov.UK styles.
-
-### Content for assistive technology
+### Content for screen reader
 * Don't write content that you think will specifically benefit screen readers - just write good quality content. 
 See Léonie's blog post: [How to create content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)
 * Visually hidden text can be used to improve the usability of some content for screen reader users - care needs to be taken though. Need to ensure that it doesn't cause a problem for speech recognition users - and that it doesn't get out of date.
 
-### Transcript and captions
-* Ensure users can tell who is speaking
+### Visual design
+* Do not create blocks of text that are all caps, italic or justified - as they are difficult for some people to read, especially people with dyslexia
+* Do not give text that is not a link an underline - as this causes confusion for people
+
+### Provide content in accessible formats
+* Consider using appropriate icons, images and video to supplement your text context - it will make your content easier to understand for the many people that struggle to process or understand text (people with dyslexia, on the autistic spectrum or have English as a second language)
+* Consider providing a tool that can read content out to users. Many users struggle to read text (people with dyslexia and people who have English as a second language). Listening to content is much more understandable for some people.
+* Pick the most appropriate format. HTML is more accessible than PDF
+* If creating non-HTML (eg PDF and Word) make them as accessible as possible. Use a tool to check them for accessibility issues.
+* Ensure alternative formats are available as not everyone has access to the internet (25% of disable people have never used the internet). Make sure there is a process in place that enable people to get content in large print, audio, braille, easy read and BSL.
 
 ## WCAG notes
 ### Level A
