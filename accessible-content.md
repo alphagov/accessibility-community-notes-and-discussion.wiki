@@ -164,7 +164,6 @@ When an error occurs the user is informed what caused the error, and the error i
 Video content like instructional videos must have audio description. This ensures that information communicated visually in the video is available to people who cannot see it.
 ##### Requirements
 * Video that includes important visual information has audio description;
-* The audio description is selectable by the user.
 ##### Common issues
 * A video includes important visual information but does not have audio description;
 * The audio description does not describe important information communicated visually in the video;
