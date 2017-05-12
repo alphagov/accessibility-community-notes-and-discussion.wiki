@@ -1,10 +1,10 @@
-* [[Accessibility context for everyone|Accessibility-context-for-everyone]]
-* [[Accessibility and content|accessible-content]]
-* [[Accessibility and design|accessible-design]]
-* [[Accessibility and code|accessible-code]]
-* [[Accessibility and user researchers|accessible-user-research]]
-* [[Accessibility and product managers|product-manager]]
-* [[Accessibility and testers|testers]]
+* [[Everyone|Accessibility-context-for-everyone]]
+* [[Content|accessible-content]]
+* [[Design|accessible-design]]
+* [[Code|accessible-code]]
+* [[User researchers|accessible-user-research]]
+* [[Product managers|product-manager]]
+* [[Testers|testers]]
 
 ## Resources
 * [Accessibility is everyone’s job: a role-based model for teams](http://simplyaccessible.com/article/role-based-a11y/)
