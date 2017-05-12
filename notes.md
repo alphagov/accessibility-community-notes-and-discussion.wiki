@@ -16,13 +16,7 @@
 * [[Checklists and handbooks|checklists-and-handbooks]]
 
 ## [[Responsibility by role|responsibility-by-role]]
-* [[Accessibility context for everyone|Accessibility-context-for-everyone]]
-* [[Accessibility and content|accessible-content]]
-* [[Accessibility and design|accessible-design]]
-* [[Accessibility and code|accessible-code]]
-* [[Accessibility and user researchers|accessible-user-research]]
-* [[Accessibility and product managers|product-manager]]
-* [[Accessibility and testers|testers]]
+Accessibility is everyone's responsibility. What do people in different roles need to know?
 
 ## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
