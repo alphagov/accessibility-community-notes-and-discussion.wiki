@@ -1,5 +1,7 @@
 # Notes for people creating content to publish
 
+This is a work in progress!
+
 ## Best practice notes (that is outside of the Web Content Accessibility Guidelines)
 ### Make content easy to read and understand
 Things that can help make content more readable and understandable are:
