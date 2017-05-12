@@ -26,6 +26,8 @@ Unfortunately, many teams do not have dedicated front-end developers. Often team
 * HTML sectioning elements are used to structure landmark chunks of the page.
 * WAI-ARIA only added when it is needed
 * If WAI-ARIA is used it is used correctly
+* Run an automated tool such as aXe to identify common accessibility issues early and easily
+* Perform manual checks to identify issues that a tool can't pick up
 
 ## WCAG notes
 ### Level A
