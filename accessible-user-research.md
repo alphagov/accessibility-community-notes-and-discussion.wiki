@@ -3,7 +3,7 @@
 * How to recruit people
 * Different types of user research
 * How to interact with people with disabilities
-* * Visual impairments
-* * Hearing impairments
-* * Mobility impairments
-* * Cognitive impairments
+  * Visual impairments
+  * Hearing impairments
+  * Mobility impairments
+  * Cognitive impairments
