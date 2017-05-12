@@ -17,10 +17,11 @@
 
 ## [[Responsibility by role|responsibility-by-role]]
 * [[Accessibility context for everyone|Accessibility-context-for-everyone]]
-* [[Accessible Content|accessible-content]]
-* [[Accessible Design|accessible-design]]
-* [[Accessible Code|accessible-code]]
-* [[Accessibility for user researchers|accessible-user-research]]
+* [[Accessibility and content|accessible-content]]
+* [[Accessibility and design|accessible-design]]
+* [[Accessibility and code|accessible-code]]
+* [[Accessibility and user researchers|accessible-user-research]]
+* [[Accessibility and product manager|product-manager]]
 
 ## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
