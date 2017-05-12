@@ -1,6 +1,6 @@
 # Notes for developers
 
-The notes here describe what developers need to do to make sure services meet WCAG 2.0 Level AA. The notes also include best practice advice and useful resources, to help developers create services that go beyond basic requirements.
+This is a work in progress - there is much more to add!
 
 ## Best practice notes
 * Images have alternative text (so if you can't see the image you can still read the text).
