@@ -21,7 +21,7 @@
 * [[Accessibility and design|accessible-design]]
 * [[Accessibility and code|accessible-code]]
 * [[Accessibility and user researchers|accessible-user-research]]
-* [[Accessibility and product manager|product-manager]]
+* [[Accessibility and product managers|product-manager]]
 
 ## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
