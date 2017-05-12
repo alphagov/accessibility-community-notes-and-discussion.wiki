@@ -1,4 +1,6 @@
-## Notes
+## Notes for people designing service and interfaces
+
+This is a work in progress - there is much more to add!
 
 ### Strategies for Accessible Design
 
