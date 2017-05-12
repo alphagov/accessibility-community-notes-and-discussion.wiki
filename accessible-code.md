@@ -3,19 +3,22 @@
 This is a work in progress - there is much more to add!
 
 ## Best practice notes
+* Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
 * Images have alternative text (so if you can't see the image you can still read the text).
 * Text re-sizes according to user preference. 
 * Headings are correctly used (they're not just ordinary text made to look big and bold).
 * Headings correctly convey section structure.
- * Tables are used for laying out tabular information and have proper headings and summaries.
+* Tables are used for laying out tabular information and have proper headings and summaries.
 * Groups of related items are marked up as lists (ordered or unordered as appropriate). 
 * Forms use correct markup so labels, hints and errors are associated with correct fields.
-* Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
 * Most appropriate HTML elements are used for content and interactive elements
+* Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
 * Information that is communicated visually is also provided in code (so can be announced by screen readers)
 * Everything works with a keyboard, with no keyboard traps
 * Everything works with touch.
 * HTML sectioning elements are used to structure landmark chunks of the page.
+* WAI-ARIA only added when it is needed
+* If WAI-ARIA is used it is used correctly
 
 ## WCAG notes
 ### Level A
