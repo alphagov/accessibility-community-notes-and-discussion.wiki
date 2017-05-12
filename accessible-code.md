@@ -4,7 +4,7 @@ This is a work in progress - there is much more to add!
 
 ## Different types of developer
 * Front end developer - works predominantly on the user interface
-* Full stack developer - works on both the frontend and back
+* Full stack developer - works on both the front end and back
 * Backend developer - predominantly works on the back end
 
 Unfortunately, many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience.
@@ -12,22 +12,25 @@ Unfortunately, many teams do not have dedicated front-end developers. Often team
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
 * Images have alternative text (so if you can't see the image you can still read the text).
-* Text re-sizes according to user preference. 
 * Headings are correctly used (they're not just ordinary text made to look big and bold).
 * Headings correctly convey section structure.
 * Tables are used for laying out tabular information and have proper headings and summaries.
 * Groups of related items are marked up as lists (ordered or unordered as appropriate). 
 * Forms use correct markup so labels, hints and errors are associated with correct fields.
 * Most appropriate HTML elements are used for content and interactive elements
+* HTML sectioning elements are used to structure landmark chunks of the page.
 * Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
 * Information that is communicated visually is also provided in code (so can be announced by screen readers)
 * Everything works with a keyboard, with no keyboard traps
 * Everything works with touch.
-* HTML sectioning elements are used to structure landmark chunks of the page.
-* WAI-ARIA only added when it is needed
+* Text re-sizes according to user preference. 
+* WAI-ARIA is only added when it is needed
 * If WAI-ARIA is used it is used correctly
 * Run an automated tool such as aXe to identify common accessibility issues early and easily
 * Perform manual checks to identify issues that a tool can't pick up
+* Do some basic testing in JAWS and IE, NVDA and firefox and VoiceOver and Safari.
+* Do some testing in Dragon
+* Do some testing in ZoomText
 
 ## WCAG notes
 ### Level A
