@@ -2,6 +2,13 @@
 
 This is a work in progress - there is much more to add!
 
+## Different types of developer
+* Front end developer - works predominantly on the user interface
+* Full stack developer - works on both the frontend and back
+* Backend developer - predominantly works on the back end
+
+Unfortunately, many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience.
+
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
 * Images have alternative text (so if you can't see the image you can still read the text).
