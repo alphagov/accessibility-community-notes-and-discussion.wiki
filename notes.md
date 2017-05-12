@@ -22,6 +22,7 @@
 * [[Accessibility and code|accessible-code]]
 * [[Accessibility and user researchers|accessible-user-research]]
 * [[Accessibility and product managers|product-manager]]
+* [[Accessibility and testers|testers]]
 
 ## Accessibility approaches and evaluation methods
 * [[Ethnographic research|ethnographic-research]]
