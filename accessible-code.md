@@ -388,6 +388,7 @@ When completion of a form causes a legal commitment, triggers a financial transa
 ##### Useful resources
 * TBC.
 ## Related resources
+* [BBC: Accessibility, News and Developers](https://bbc-news.github.io/accessibility-news-and-you/accessibility-news-and-developers)
 * [egghead.io: Start Building Accessible Web Applications Today (VIDEO)](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
 * [Writing HTML with accessibility in mind](https://medium.com/@matuzo/writing-html-with-accessibility-in-mind-a62026493412#.klmu8kg4r)
