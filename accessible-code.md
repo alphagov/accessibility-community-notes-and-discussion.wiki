@@ -58,7 +58,6 @@ Accessibility knowledge and experience is commonly low in developers.
 ## Common content barriers
 * Content not in logical order
 * Appropriate alternative text for images not provided
-* Text in image rather than HTML
 * Captions not provided
 * Transcript not provided
 * Summary information not provided for complex tables - caption, in page explanation
@@ -74,6 +73,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * Poor typography - small font size, long line length, extreme line height
 * Links that are not distinctive
 * Poor usage of headings
+* Text in image rather than HTML
 
 ## Common HTML barriers
 * Language not set for page
