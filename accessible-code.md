@@ -27,10 +27,10 @@ Accessibility knowledge and experience is commonly low in developers.
 * Common issues/gotchas
 
 ## The responsibility of a developer
-* Identify accessibility issues caused by to content and design and ask the person responsible for them to provide accessible versions
+* Identify accessibility issues in content and design and ask the person responsible for them to provide accessible versions before implementing in code
 * Build with accessibility in mind when implementing an interface - this includes complying with WCAG, following usability best practice and ensuring compatible with different modes of interaction and assistive technologies
 * Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
-* Fix any issues identified by an audit or usability testing
+* Help come up with solutions and fixes to issues identified by an audit or usability testing
 
 ## Modes of interaction
 ### input mechanisms
@@ -82,15 +82,15 @@ Accessibility knowledge and experience is commonly low in developers.
 * Table headings and data not associated
 * Forms labels not associated with inputs - for and id
 * Placeholder used instead of label
-* Sets of radio buttons or checkboxe not using fieldset and legend
-* Sets of radio buttonds and checkboxes not having unique labels
+* Sets of radio buttons or checkboxes not using fieldset and legend
+* Sets of radio buttons and checkboxes not having unique labels
 * Required fields not indicated in markup - (which is better accessibility supported?)
 * Form hints not associated with inputs
 * Form errors not associated with fields
 * Missing alt attribute
 * Alternative text duplicates text already on page
 * links wrapped around too many elements / content - eg link text and summary
-* title attribue used (only okay to use to give accessible name to a firm field)
+* title attribute used (only okay to use to give accessible name to a firm field)
 * duplicate links - eg image and text
 * Aural clutter caused by tool much structural HTML (eg links inside heading inside list and forms inside lists)
 * Landmarks not used
@@ -116,7 +116,7 @@ Take care of changing order of content using css - could result in issues for ke
 ## Common JS barriers
 * Screen updates not announced - progress, loading
 * Focus not moved to new content - eg modal dialog and ajax content
-* Focus not constraned to dialogs
+* Focus not constrained to dialogs
 * Form submits without button being selected
 * Video/audio auto playing
 * Content updating automatically
@@ -146,7 +146,7 @@ Take care of changing order of content using css - could result in issues for ke
 
 ## Ideas for developer modules/workshops
 * Using progressive enhancement to get lots of accessibility for free
-* Understanding accessibility mechanics - accessibiility tree, Accessible name, role and state, keyboard interaction
+* Understanding accessibility mechanics - accessibility tree, Accessible name, role and state, keyboard interaction
 * Keyboard interaction
 * Focus management
 * Intro to WAI-ARIA
@@ -155,7 +155,7 @@ Take care of changing order of content using css - could result in issues for ke
 * How to test for accessibility
 * How to use a screen reader
 * How to use a speech recognition software (Dragon)
-* How to use screen magnification softare (ZoomText)
+* How to use screen magnification software (ZoomText)
 * How to verify if you have an AT support issues (isolate problem in a test case, test it with a combination of AT and browsers, ask the community to discuss/validate).
 * How to report issues - browsers and ATs
 
