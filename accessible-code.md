@@ -13,7 +13,7 @@ Accessibility knowledge and experience is commonly low in developers.
 
 ## What a developer building a web interface should know
 * A developer's responsibility with regard to accessibility
-* To be aware of different modes of interaction (input/output - assistive tech)
+* To different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
 * It's easy to accidentally introduce barriers in your HTML, CSS, JS and WAI-ARIA
 * Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
