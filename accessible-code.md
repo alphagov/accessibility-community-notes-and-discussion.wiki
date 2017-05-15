@@ -11,11 +11,28 @@ Many teams do not have dedicated front-end developers. Often teams rely on 'full
 
 Accessibility knowledge is commonly quite low in developers.
 
+
+
+## Things that it would be good for developers to know
+* The responsibility of developer with regard to accessibility
+* To be aware of different modes of interaction
+* familiarity with WCAG
+* That it's easy to introduce barriers in HTML, CSS, JS and WAI-ARIA
+* Following some basic principles will make you life easier - progressive enhancement, semantic HTML
+* The rules of WAI-ARIA 
+* An understanding of the Accessibility API and accessible names etc
+* There are Lots of free tools to help you test - including free access to assistive tech
+* How to get tools and set them up
+* What and how to test
+* How to test with keyboard on a MAC
+* How to use PC assistive tech on a MAC (JAWS, NVDA)
+* here to go for help - to learn, to implement, to test, to fix
+* Common issues/gotchas
+
 ## The responsibility of a developer
 * Identify accessibility issues caused by to content and design and ask the person responsible for them to fix them
 * Build with accessibility in mind when implementing an interface - this includes complying with WCAG, following usability best practice and being compatible with different modes of interaction and assistive technologies
 * Check the accessibility of an implementation and fix any issues identified
-
 
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
