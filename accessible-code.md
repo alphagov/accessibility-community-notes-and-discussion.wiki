@@ -56,16 +56,18 @@ Accessibility knowledge and experience is commonly low in developers.
 6. Check for accessibility issues
 
 ## Common content barriers
-* Content not in logical order
+## Caused by developer
+* Content added to source file in a non-logical order
+* Unique page titles not provided
+## Caused by person responsible writing content
 * Appropriate alternative text for images not provided
 * Captions not provided
 * Transcript not provided
 * Summary information not provided for complex tables - caption, in page explanation
 * Form missing informative error messages
-* Inappropriate link text - eg click here
-* Unique page titles not provided
 
 ## Common design barriers
+Barriers which are the responsibility of the designer rather than the developer
 * Elements to close together
 * Forms without submit buttons
 * Interactions without adequate physical controls - eg maps
@@ -74,6 +76,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * Links that are not distinctive
 * Poor usage of headings
 * Text in image rather than HTML
+* Inappropriate link text - eg click here
 
 ## Common HTML barriers
 * Language not set for page
