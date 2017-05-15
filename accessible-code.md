@@ -1,13 +1,21 @@
 # Accessibility for Developers
 
-This is a work in progress - there is much more to add!
+This is a work in progress!
 
 ## Different types of developer
 * Front end developer - works predominantly on the user interface
 * Full stack developer - works on both the front end and back
 * Backend developer - predominantly works on the back end
 
-Unfortunately, many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience.
+Many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience. Backend developers can sometimes be responsible for implementing front end code.
+
+Accessibility knowledge is commonly quite low in developers.
+
+## The responsibility of a developer
+* Identify accessibility issues caused by to content and design and ask the person responsible for them to fix them
+* Build with accessibility in mind when implementing an interface - this includes complying with WCAG, following usability best practice and being compatible with different modes of interaction and assistive technologies
+* Check the accessibility of an implementation and fix any issues identified
+
 
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
