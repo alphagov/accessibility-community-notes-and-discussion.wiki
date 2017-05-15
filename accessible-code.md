@@ -36,7 +36,9 @@ Accessibility knowledge and experience is commonly low in developers.
 ### input mechanisms
 * Use a keyboard
 * Use touch
-* Use speech recognition - dragon, windows speech recognition, dictation (also Speech assistance -  siri, google talk, cortana and Voice interfaces - alexa google home)
+* Use speech recognition - dragon, windows speech recognition, dictation
+  * also Speech assistance -  Siri, Google Talk, Cortana 
+  * and Voice interfaces - Alexa and Google Home
 * Alternate input devices - sip and puff, eye gaze tracking, switch device (on screen keyboard)
 ### Output mechanisms
 * Increase font size
