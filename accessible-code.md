@@ -9,30 +9,155 @@ This is a work in progress!
 
 Many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience. Backend developers can sometimes be responsible for implementing front end code.
 
-Accessibility knowledge is commonly quite low in developers.
-
-
+Accessibility knowledge and experience is commonly low in developers.
 
 ## Things that it would be good for developers to know
 * The responsibility of developer with regard to accessibility
 * To be aware of different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
 * That it's easy to introduce barriers in HTML, CSS, JS and WAI-ARIA
-* Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the rules of WAI-ARIA 
+* Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
 * An understanding of the Accessibility API and accessible names etc
 * There are Lots of free tools to help you test - including free assistive tech
 * How to get tools and set them up
 * How to test and what to look out for
 * How to test with keyboard on a MAC
-* How to use PC assistive tech on a MAC (JAWS, NVDA)
+* How to use PC assistive technology on a MAC (JAWS, NVDA) if using a MAC
 * Where to go for help - to learn, to implement, to test, to fix
 * Common issues/gotchas
 
 ## The responsibility of a developer
 * Identify accessibility issues caused by to content and design and ask the person responsible for them to provide accessible versions
 * Build with accessibility in mind when implementing an interface - this includes complying with WCAG, following usability best practice and ensuring compatible with different modes of interaction and assistive technologies
-* Check the accessibility of an implementation and fix any issues identified
+* Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
 * Fix any issues identified by an audit or usability testing
+
+## Modes of interaction
+* Use a keyboard
+* Use touch
+* Use speech recognition - dragon, windows speech recognition, dictation
+* Speech assitance -  siri, google talk, cortana
+* Voice interfaces - alexa google home
+* Increase font size
+* Change colours
+* Use screen magnification
+* Use Text to audio - screen reader, literacy software
+* Use Text to touch - electronic braille
+* Alternate input devices - sip and puff, eye gaze tracking, switch device (on screen keyboard)
+
+## How to build with accessibility in mind
+1. Add content in a logical order
+2. Pick most appropriate markup (HTML, aria landmark roles and and aria attributes not dependent on JS)
+3. Add CSS - ensure no barriers introduced
+4. Add JS - ensure no barriers introduced
+5. Add WAI-ARIA required with JS interaction (add with JS)
+6. Check for accessibility issues
+
+## Common content barriers
+* Content not in logical order
+* Appropriate alternative text for images not provided
+* Text in image rather than HTML
+* Captions not provided
+* Transcript not provided
+* Summary information not provided for complex tables - caption, in page explanation
+* Form missing informative error messages
+* Inappropriate link text - eg click here
+* Unique page titles not provided
+
+## Common design barriers
+* Elements to close together
+* Forms without submit buttons
+* Interactions without adequate physical controls - eg maps
+* Poor colour contrast
+* Poor typography - small font size, long line length, extreme line height
+* Links that are not distinctive
+* Poor usage of headings
+
+## Common HTML barriers
+* Language not set for page
+* Page title not unique
+* Headings not implemented correctly - bad markup and/or not hierachical
+* Links/buttons using incorrect markup
+* incorrect use of tabindex
+* Table headings and data not associated
+* Forms labels not associated with inputs - for and id
+* Placeholder used instead of label
+* Sets of radio buttons or checkboxe not using fieldset and legend
+* Sets of radio buttonds and checkboxes not having unique labels
+* Required fields not indicated in markup - (which is better accessibility supported?)
+* Form hints not associated with inputs
+* Form errors not associated with fields
+* Missing alt attribute
+* Alternative text duplicates text already on page
+* links wrapped around too many elements / content - eg link text and summary
+* title attribue used (only okay to use to give accessible name to a firm field)
+* duplicate links - eg image and text
+* Aural clutter caused by tool much structural HTML (eg links inside heading inside list and forms inside lists)
+* Landmarks not used
+* Appropriate titles not provided for multiple nav element
+* missing roles from landmarks (required to support IE). Ignore W3C conformance checker warning
+* skip link not working as no tabindex=-1 provided (need to check)
+* main element wrapped around navigation elements
+
+## Common CSS barriers
+* Foreground and background colour not set
+* Forms inputs not having a border
+* Colour contrast not sufficient
+* Visible focus removed
+* Using display none to hide content that needs to be available to screen readers (e.g form label)
+* links and buttons missing accessible name - only communicated visually
+* Setting height using pixels on containers which won't resize
+* Generating core content using CSS
+* Using !important in CSS to set font size, foreground and background colour
+
+Take care of changing order of content using css - could result in issues for keyboard users and order of visual focus
+@todo: Investigate - does display:table result in screen readers treating that content as tables
+
+## Common JS barriers
+* Screen updates not announced - progress, loading
+* Focus not moved to new content - eg modal dialog and ajax content
+* Focus not constraned to dialogs
+* Form submits without button being selected
+* Video/audio auto playing
+* Content updating automatically
+* No way to stop moving content - eg carousel
+* Revealed content appears after button
+* link looks like button but button behaviour (space bar) not implemented
+* javascript keyboard short cuts don't work with windows screen readers - therefore musn't be the only way to do it (eg load more tweets)
+
+## Common WAI-ARIA barriers
+* invalid aria attribute or value used (can be found with https://validator.w3.org/nu/)
+* mode=application used 
+* wai-aria used instead of native HTML or attribute
+* native semantics changed using WAI-ARIA (eg heading changed into a button)
+* interactive ARIA controls not usable with the keyboard
+* role="presentation" or aria-hidden="true" used on a visible focusable element
+* interactive element does not have an accessible name.
+* link with role=button does not have keyboard functionality added
+* expected keyboard interactions not implemented for an interactive component (e.g tabs) - see https://www.w3.org/TR/wai-aria-practices-1.1/
+* aria attributes that support javascript functionality are in original markup rather than added with js (eg sortable table)
+* aria live announcements not usable - too much content announced or too frequent (eg search results)
+* aria live announcements not usable - tiny amount of information too infrequently announced (eg text field limit counter)
+* accessible name override with something that is completely different (as this won't work for speech recognition)
+
+## Common Backend barriers
+* Captcha used 
+* Time limit set for submitting a form with no way to override or extend
+
+## Ideas for developer modules/workshops
+* Using progressive enhancement to get lots of accessibility for free
+* Understanding accessibility mechanics - accessibiility tree, Accessible name, role and state, keyboard interaction
+* Keyboard interaction
+* Focus management
+* Intro to WAI-ARIA
+* WAI-ARIA misuse
+* Picking an automated accessibility testing tools
+* How to test for accessibility
+* How to use a screen reader
+* How to use a speech recognition software (Dragon)
+* How to use screen magnification softare (ZoomText)
+* How to verify if you have an AT support issues (isolate problem in a test case, test it with a combination of AT and browsers, ask the community to discuss/validate).
+* How to report issues - browsers and ATs
 
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
@@ -56,6 +181,23 @@ Accessibility knowledge is commonly quite low in developers.
 * Do some basic testing in JAWS and IE, NVDA and firefox and VoiceOver and Safari.
 * Do some testing in Dragon
 * Do some testing in ZoomText
+
+## How to check for accessibility issues
+1. Run an automated tool - aXe, Tenon - as part of build if possible. Feed back any issues to manufacturer.
+2. Run HTML validator
+3. Test with keyboard
+4. Check colour contrast
+5. Change colour - override CSS (firefox)
+6. Change colour - windows 10 + edge
+7. Check with no colour
+8. Test for zoom
+9. Test for text resize in the browser - http://www.bbc.co.uk/guidelines/futuremedia/accessibility/html/resize-zoom.shtml https://alastairc.ac/2013/08/browser-zoom-great-for-accessibility/
+10. Turn of CSS / run in Lynx
+11. Inspect accessible name, role and state - chrome
+12. Check WCAG compliance using a manual checklist (18F / NZGOV)
+13. Check in screen readers
+14. Check with voice recogntion
+15. Check with screen magnification
 
 ## WCAG notes
 ### Level A
