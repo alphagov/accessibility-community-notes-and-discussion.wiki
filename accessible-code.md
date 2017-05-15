@@ -33,17 +33,17 @@ Accessibility knowledge and experience is commonly low in developers.
 * Fix any issues identified by an audit or usability testing
 
 ## Modes of interaction
+### input mechanisms
 * Use a keyboard
 * Use touch
-* Use speech recognition - dragon, windows speech recognition, dictation
-* Speech assitance -  siri, google talk, cortana
-* Voice interfaces - alexa google home
+* Use speech recognition - dragon, windows speech recognition, dictation (also Speech assistance -  siri, google talk, cortana and Voice interfaces - alexa google home)
+* Alternate input devices - sip and puff, eye gaze tracking, switch device (on screen keyboard)
+### Output mechanisms
 * Increase font size
 * Change colours
 * Use screen magnification
 * Use Text to audio - screen reader, literacy software
 * Use Text to touch - electronic braille
-* Alternate input devices - sip and puff, eye gaze tracking, switch device (on screen keyboard)
 
 ## How to build with accessibility in mind
 1. Add content in a logical order
