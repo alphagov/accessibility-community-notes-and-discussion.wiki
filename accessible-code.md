@@ -12,7 +12,7 @@ In government, many delivery teams do not have dedicated front-end developers. O
 Accessibility knowledge and experience is commonly low in developers.
 
 ## What a developer building a web interface should know
-* A developer responsibility with regard to accessibility
+* A developer's responsibility with regard to accessibility
 * To be aware of different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
 * It's easy to accidentally introduce barriers in your HTML, CSS, JS and WAI-ARIA
@@ -24,7 +24,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * How to test with keyboard on a MAC
 * How to use PC assistive technology on a MAC (JAWS, NVDA) if using a MAC
 * Where to go for help - to learn, to implement, to test, to fix
-* Common issues/gotchas
+* Common barriers/issues/gotchas
 
 ## The responsibility of a developer
 * Identify accessibility issues in content and design and ask the person responsible for them to provide accessible versions before implementing in code
@@ -78,7 +78,7 @@ Accessibility knowledge and experience is commonly low in developers.
 ## Common HTML barriers
 * Language not set for page
 * Page title not unique
-* Headings not implemented correctly - bad markup and/or not hierachical
+* Headings not implemented correctly - bad markup and/or not hierarchical
 * Links/buttons using incorrect markup
 * incorrect use of tabindex
 * Table headings and data not associated
