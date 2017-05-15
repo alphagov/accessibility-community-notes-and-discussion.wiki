@@ -56,10 +56,9 @@ Accessibility knowledge and experience is commonly low in developers.
 6. Check for accessibility issues
 
 ## Common content barriers
-## Caused by developer
+### Caused by developer
 * Content added to source file in a non-logical order
-* Unique page titles not provided
-## Caused by person responsible writing content
+### Caused by person responsible writing content
 * Appropriate alternative text for images not provided
 * Captions not provided
 * Transcript not provided
