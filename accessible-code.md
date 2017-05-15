@@ -7,7 +7,7 @@ This is a work in progress!
 * Full stack developer - works on both the front end and back
 * Backend developer - predominantly works on the back end
 
-Many teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who often place less importance on the interface and user experience. Backend developers can sometimes be responsible for implementing front end code.
+In government, many delivery teams do not have dedicated front-end developers. Often teams rely on 'full stack developers' who may place less importance on the interface and user experience. Furthermore, backend developers can often be responsible for implementing front end code.
 
 Accessibility knowledge and experience is commonly low in developers.
 
