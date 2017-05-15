@@ -196,10 +196,10 @@ Take care of changing order of content using css - could result in issues for ke
 11. Inspect accessible name, role and state - chrome
 12. Check WCAG compliance using a manual checklist (18F / NZGOV)
 13. Check in screen readers
-14. Check with voice recogntion
+14. Check with voice recognition
 15. Check with screen magnification
 
-## WCAG notes
+## WCAG success criteria related to code and developers
 ### Level A
 #### [1.1.1 Non-text content](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html)
 All non-text content like images, charts, icons and infographics, must have an appropriate text equivalent. This ensures that information conveyed by non-text content is available to people who cannot see it, like screen reader users.
