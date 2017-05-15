@@ -15,7 +15,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * The responsibility of developer with regard to accessibility
 * To be aware of different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
-* That it's easy to introduce barriers in HTML, CSS, JS and WAI-ARIA
+* It's easy to accidentally introduce barriers in HTML, CSS, JS and WAI-ARIA
 * Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
 * An understanding of the Accessibility API and accessible names etc
 * There are Lots of free tools to help you test - including free assistive tech
