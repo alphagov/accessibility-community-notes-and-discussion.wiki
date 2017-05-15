@@ -12,7 +12,7 @@ In government, many delivery teams do not have dedicated front-end developers. O
 Accessibility knowledge and experience is commonly low in developers.
 
 ## What a developer building a web interface should know
-* The responsibility of developer with regard to accessibility
+* A developer responsibility with regard to accessibility
 * To be aware of different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
 * It's easy to accidentally introduce barriers in HTML, CSS, JS and WAI-ARIA
