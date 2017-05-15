@@ -11,7 +11,7 @@ Many teams do not have dedicated front-end developers. Often teams rely on 'full
 
 Accessibility knowledge and experience is commonly low in developers.
 
-## Things that it would be good for developers to know
+## What a developer building a web interface should know
 * The responsibility of developer with regard to accessibility
 * To be aware of different modes of interaction (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
