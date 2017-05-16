@@ -18,13 +18,14 @@ Accessibility knowledge and experience is commonly low in developers.
 * It's easy to accidentally introduce barriers in your HTML, CSS, JS and WAI-ARIA
 * Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
 * An understanding of the Accessibility API and accessible names etc
-* There are Lots of free tools to help you test - including free assistive tech
-* How to get tools and set them up
-* How to test and what to look out for
-* How to test with keyboard on a MAC
-* How to use PC assistive technology on a MAC (JAWS, NVDA) if using a MAC
-* Where to go for help - to learn, to implement, to test, to fix
 * Common barriers/issues/gotchas
+* There are lots of free tools to help you test - including free assistive tech
+* How to test and what to look out for
+* Where to go for help - to learn, to implement, to test, to fix
+### Other stuff that could be useful
+* [How to to enable full keyboard access on a Mac](http://www.cultofmac.com/230346/enable-and-use-full-keyboard-access-on-your-mac-os-x-tips/)
+* How to use PC assistive technology on a MAC (JAWS, NVDA) if using a MAC
+* How to get tools and set them up
 
 ## The responsibility of a developer
 * Identify accessibility issues in content and design and ask the person responsible for them to provide accessible versions before implementing in code
