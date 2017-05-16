@@ -116,6 +116,7 @@ Barriers which are the responsibility of the designer rather than the developer
 * Using !important in CSS to set font size, foreground and background colour
 
 Take care of changing order of content using css - could result in issues for keyboard users and order of visual focus
+
 @todo: Investigate - does display:table result in screen readers treating that content as tables
 
 ## Common JS barriers
