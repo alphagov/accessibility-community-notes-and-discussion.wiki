@@ -208,6 +208,7 @@ When content is displayed in a language that is different from the primary langu
 * [WCAG 2.0 filtered by content role](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
 * [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-content-editors.html)
 * [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
+* [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
