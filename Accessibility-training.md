@@ -9,7 +9,7 @@
 
 ## Creating accessible content to publish
 * [[Writing content that is easy to understand|]]
-* [[Headings and lists|]]
+* [[structured content: headings and lists|]]
 * [[Links|]]
 * [[Images and video|]]
 * [[Tables and forms|]]
