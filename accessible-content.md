@@ -209,6 +209,7 @@ When content is displayed in a language that is different from the primary langu
 * [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-content-editors.html)
 * [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
 * [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
+* [Writing in a readable style](http://4syllables.com.au/resources/readable-tips/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
