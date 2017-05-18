@@ -33,3 +33,5 @@
 ### Online training and courses (paid)
 * [Deque University](https://dequeuniversity.com/)
 * [Access IQ: Professional Resources](http://www.accessiq.org/professional-resources)
+* [Professional Certificate in Web Accessibility](http://www.unisa.edu.au/education-arts-and-social-sciences/communication-international-studies-and-languages/pcwa/)
+* [IAAP Webinar Series](http://www.accessibilityassociation.org/content.asp?contentid=161)
