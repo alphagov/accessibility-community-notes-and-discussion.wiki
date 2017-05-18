@@ -1,6 +1,6 @@
 ## Accessibility basics for everyone
+* [[Everyone is different - understanding the range of human capability|]]
 * [[Understanding accessibility|]]
-* [[Understanding the range of human capability|]]
 * [[Assistive technology|]]
 * [[Understanding WCAG|]]
 * [[The process for delivering an accessible service|]]
