@@ -16,11 +16,15 @@ Allowing users to operate your application using a variety of methods and forms 
 * **Navigable** – ways to navigate and  nd content easily
 
 ## Understandable
+All your content should be understandable, clear and concise and you should allow users to explore it at their own pace
+
 * **Readable** simplify text content
 * **Predictable pages** which operate in a consistent way
 * **Input assistance** helping users avoid and correct mistakes
 
 ## Robust
+All your content should be understandable, clear and concise and you should allow users to explore it at their own pace
+
 * **Compatible** with other products including assistive technologies e.g. screen readers and magnifiers
 
 ## Resources
