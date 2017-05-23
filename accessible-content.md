@@ -210,6 +210,7 @@ When content is displayed in a language that is different from the primary langu
 * [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
 * [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
 * [Writing in a readable style](http://4syllables.com.au/resources/readable-tips/)
+* [Specifying a reading age for web content](http://contentdesign.london/reading/specifying-a-reading-age-for-web-content/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
