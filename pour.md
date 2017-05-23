@@ -21,5 +21,10 @@ Allowing users to operate your application using a variety of methods and forms 
 * **Input assistance** helping users avoid and correct mistakes
 
 ## Robust
-* **Compatible** with other products including assistive technologies e.g. screen readers and magni ers
+* **Compatible** with other products including assistive technologies e.g. screen readers and magnifiers
+
+## Resources
+* [Four part series on POUR](http://www.webaxe.org/perceivable-operable-understandable-and-robust/)
+* [WCAG: Understanding the Four Principles of Accessibility](https://www.w3.org/TR/UNDERSTANDING-WCAG20/intro.html#introduction-fourprincs-head)
+* [Overview of Design Principles](https://www.w3.org/2004/10/wcag2-nav/wcag20princ.html)
 
