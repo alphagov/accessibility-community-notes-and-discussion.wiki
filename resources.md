@@ -28,7 +28,7 @@
 * [Teach Access Tutorial](https://teachaccess.github.io/tutorial/)
 * [Future Learn: Digital Accessibility - Enabling Participation in the Information Society](https://www.futurelearn.com/courses/digital-accessibility/)
 * [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
-* [Accessibility fundamentals](https://developers.google.com/web/fundamentals/accessibility/)
+* [Google: Web fundamentals - Accessibility](https://developers.google.com/web/fundamentals/accessibility/)
 
 #### Videos and screen casts
 * [egghead.io: Start Building Accessible Web Applications Today](https://egghead.io/courses/start-building-accessible-web-applications-today)
