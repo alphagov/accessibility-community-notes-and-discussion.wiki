@@ -94,3 +94,4 @@ https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
 * [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
 * [Practical Plans for Accessible Architectures](http://boxesandarrows.com/practical-plans-for-accessible-architectures/)
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
+* [Google: Material Design - Accessibility](https://material.io/guidelines/usability/accessibility.html)
