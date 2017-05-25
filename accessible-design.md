@@ -165,6 +165,8 @@ People can understand and use information contained in media, such as images, au
 * Use dynamic elements carefully.
 * Make presentations accessible.
 
+http://rosenfeldmedia.com/books/a-web-for-everyone/
+
 ## WCAG success criteria most relevant to design
 ### Level A
 * [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
