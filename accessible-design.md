@@ -57,7 +57,8 @@ Appropriate size and space is provided for approach, reach, manipulation, and us
 
 http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 
-### Visual design
+### Best practices by type of design
+#### Visual design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
@@ -69,7 +70,7 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 * Colour or shape should not be used as the only means of conveying information.
 * Logical chunks of content should be grouped together visually.
 
-### Interaction design
+#### Interaction design
 * Text should be able to dynamically resize without requiring the user to scroll horizontally
 * It should be possible to zoom content without loss of display or function.
 * Interactive components should look and feel the same wherever they're used.
@@ -77,11 +78,11 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 * Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand.
 
-### Service Design
+#### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
 
 
-## Follow WCAG
+## WCAG success criteria most relevant to design
 ### Level A
 * [1.3.1 Info and relationships](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-programmatic.html)
 * [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
