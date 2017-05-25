@@ -25,3 +25,4 @@ YouTube is now pretty accessible (we need to check) - could we stop using nomens
 
 ## Resources
 * [[3playmedia Audio Description Services|http://www.3playmedia.com/services-features/services/audio-description/]]
+* [Audio description - best practice](http://www.ami.ca/what-described-video)
