@@ -58,7 +58,7 @@ Appropriate size and space is provided for approach, reach, manipulation, and us
 http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 
 ### Best practices by type of design
-#### Visual design
+#### Graphic design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
@@ -81,8 +81,6 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
-
-
 
 ## WCAG success criteria most relevant to design
 ### Level A
