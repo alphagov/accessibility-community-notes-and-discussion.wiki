@@ -2,8 +2,32 @@
 
 This is a work in progress - there is much more to add!
 
-### Strategies for Accessible Design
+### Best practices by type of design
+#### Graphic design
+* Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
+* Text is never aligned justified
+* Line spacing between lines of text should be at least a space-and-a-half depending on text size
+* Spaces between paragraphs should be at least 1.5x larger than line height
+* Default text size should be (??).
+* Do not use text in images
+* Headings should visually reflect their level (h1, h2 etc.).
+* Links should be easily detectable when visually scanning the page.
+* Colour or shape should not be used as the only means of conveying information.
+* Logical chunks of content should be grouped together visually.
 
+#### Interaction design
+* Text should be able to dynamically resize without requiring the user to scroll horizontally
+* It should be possible to zoom content without loss of display or function.
+* Interactive components should look and feel the same wherever they're used.
+* It should be easy to tell which interactive element currently has keyboard focus.
+* Manage keyboard focus
+* Forms should be submitted by activating a button.
+* Audio/video should be controlled on demand.
+
+#### Service Design
+* Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
+
+### Strategies for Accessible Design
 There are four main strategies for Accessible Design:
 
 * design for most users without modifications,
@@ -32,7 +56,7 @@ Accessibility and diversity are integrated into the design process, driving crea
 
 https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
 
-### Universal design: 7 Principles
+### Principles of Universal design
 
 #### Principle 1: Equitable Use
 The design is useful and marketable to people with diverse abilities.
@@ -57,30 +81,33 @@ Appropriate size and space is provided for approach, reach, manipulation, and us
 
 http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 
-### Best practices by type of design
-#### Graphic design
-* Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
-* Text is never aligned justified
-* Line spacing between lines of text should be at least a space-and-a-half depending on text size
-* Spaces between paragraphs should be at least 1.5x larger than line height
-* Default text size should be (??).
-* Do not use text in images
-* Headings should visually reflect their level (h1, h2 etc.).
-* Links should be easily detectable when visually scanning the page.
-* Colour or shape should not be used as the only means of conveying information.
-* Logical chunks of content should be grouped together visually.
+### Accessible UX Principle and Guidelines
 
-#### Interaction design
-* Text should be able to dynamically resize without requiring the user to scroll horizontally
-* It should be possible to zoom content without loss of display or function.
-* Interactive components should look and feel the same wherever they're used.
-* It should be easy to tell which interactive element currently has keyboard focus.
-* Manage keyboard focus
-* Forms should be submitted by activating a button.
-* Audio/video should be controlled on demand.
+#### People First: Designing for Differences
+People are the first consideration, and sites are designed with the needs of everyone in the audience in mind.
 
-#### Service Design
-* Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
+* Know your audience
+
+#### People First: Designing for differences
+People enjoy products that are designed for the audience and guided by a defined purpose and goals.
+
+* Start with purpose and goals. 
+* Design for clarity and simplicity. 
+* Think “accessibility first.”
+* Make templates accessible. 
+* Choose an accessibility strategy.
+
+#### Clear Purpose: Well-defined goals
+#### Solid Structure: Built to standards
+#### Easy Interaction: Everything works
+#### Helpful Wayfinding: Guides users
+#### Clean Presentation: Visual design supports meaning
+#### Plain Language: Creates a conversation
+#### Accessible Media: Supports all senses
+#### Universal Usability: Creates delight
+#### An Integrated Process
+#### The Future: Design for all
+#### WCAG 2.0 Cross Check
 
 ## WCAG success criteria most relevant to design
 ### Level A
