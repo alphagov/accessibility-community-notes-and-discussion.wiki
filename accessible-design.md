@@ -87,7 +87,7 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 #### People First: Designing for differences
 People are the first consideration, and sites are designed with the needs of everyone in the audience in mind.
 
-* Know your audience.
+* Know your audience. (familiarise yourself with accessibility personas and with full range of human capability)
 
 #### Clear Purpose: Well-defined goals
 People enjoy products that are designed for the audience and guided by a defined purpose and goals.
