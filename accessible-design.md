@@ -8,7 +8,7 @@ This is a work in progress - there is much more to add!
 * Text is never aligned justified
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
 * Spaces between paragraphs should be at least 1.5x larger than line height
-* Default text size should be (??).
+* Default text size should be too small
 * Do not use text in images
 * Headings should visually reflect their level (h1, h2 etc.).
 * Links should be easily detectable when visually scanning the page.
