@@ -75,11 +75,13 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 * It should be possible to zoom content without loss of display or function.
 * Interactive components should look and feel the same wherever they're used.
 * It should be easy to tell which interactive element currently has keyboard focus.
+* Manage keyboard focus
 * Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand.
 
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
+
 
 
 ## WCAG success criteria most relevant to design
