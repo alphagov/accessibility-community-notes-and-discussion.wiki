@@ -213,6 +213,7 @@ When content is displayed in a language that is different from the primary langu
 * [Specifying a reading age for web content](http://contentdesign.london/reading/specifying-a-reading-age-for-web-content/)
 * [How many illiterate adults are there in England?](http://www.literacytrust.org.uk/adult_literacy/illiterate_adults_in_england)
 * [Vocabulary Development (PDF) ](https://www.superduperinc.com/handouts/pdf/149_vocabularydevelopment.pdf)
+* [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
