@@ -113,8 +113,12 @@ People can use the product across all modes of interaction and operating with a 
 
 * Identify and describe interactive elements. Use basic HTML codes correctly.
 * Use WAI-ARIA for complex elements.
-* Use features of the technology platform. Provide accessible instructions and feedback. Support keyboard interaction.
-* Make controls large enough to operate easily. Let users control the operation of the interface. Design for contingencies.
+* Use features of the technology platform. 
+* Provide accessible instructions and feedback. 
+* Support keyboard interaction.
+* Make controls large enough to operate easily. 
+* Let users control the operation of the interface. 
+* Design for contingencies.
 * Allow users to request more time.
 
 #### Helpful Wayfinding: Guides users
