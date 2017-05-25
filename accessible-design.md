@@ -1,6 +1,6 @@
 ## Notes for people designing service and interfaces
 
-This is a work in progress - there is much more to add!
+This is a work in progress - there is more to add!
 
 ### Best practices by type of design
 #### Graphic design
