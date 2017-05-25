@@ -122,3 +122,4 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [Google: Material Design - Accessibility](https://material.io/guidelines/usability/accessibility.html)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
+* [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
