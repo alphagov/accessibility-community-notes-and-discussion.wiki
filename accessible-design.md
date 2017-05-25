@@ -23,6 +23,7 @@ This is a work in progress - there is more to add!
 * Manage keyboard focus
 * Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand.
+* We follow the principles of progressive enhancement - how does the non-js version look/work?
 
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
