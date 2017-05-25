@@ -83,12 +83,12 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 
 ### Accessible UX Principle and Guidelines
 
-#### People First: Designing for Differences
+#### People First: Designing for differences
 People are the first consideration, and sites are designed with the needs of everyone in the audience in mind.
 
-* Know your audience
+* Know your audience.
 
-#### People First: Designing for differences
+#### Clear Purpose: Well-defined goals
 People enjoy products that are designed for the audience and guided by a defined purpose and goals.
 
 * Start with purpose and goals. 
@@ -97,17 +97,73 @@ People enjoy products that are designed for the audience and guided by a defined
 * Make templates accessible. 
 * Choose an accessibility strategy.
 
-#### Clear Purpose: Well-defined goals
 #### Solid Structure: Built to standards
+People feel confident using the design because it is stable, robust, and secure.
+
+* Code content to be machine-readable.
+* Code to standards.
+* Use standard web technologies.
+* Organize code for clarity and flow.
+* Use stylesheets to separate content and presentation.
+* Use semantic markup for content.
+
 #### Easy Interaction: Everything works
+People can use the product across all modes of interaction and operating with a broad range of devices.
+
+* Identify and describe interactive elements. Use basic HTML codes correctly.
+* Use WAI-ARIA for complex elements.
+* Use features of the technology platform. Provide accessible instructions and feedback. Support keyboard interaction.
+* Make controls large enough to operate easily. Let users control the operation of the interface. Design for contingencies.
+* Allow users to request more time.
+
 #### Helpful Wayfinding: Guides users
+People can navigate a site, feature, or page following self-explanatory signposts.
+
+* Create consistent cues for orientation and navigation. 
+* Present things that are the same in the same way. 
+* Differentiate things that are different.
+* Provide orientation cues.
+* Provide clear landmarks within the page. 
+* Provide alternative ways to navigate.
+
 #### Clean Presentation: Visual design supports meaning
+People can perceive and understand elements in the design.
+
+* Design simply.
+* Minimize distracting clutter.
+* Design for customization of the display.
+* Support customization through the browser.
+* Design content for easy comprehension.
+* Use color contrast to separate foreground from background.
+* Use visual and semantic white space. 
+* Provide enough space between lines of text. 
+* Use clean typography.
+
 #### Plain Language: Creates a conversation
+People can read, understand, and use the information.
+
+* Write for your audience.
+* Follow plain language guidelines for writing content.
+* Support users through their tasks.
+* Structure the whole page for scanning and understanding.
+* Write sentences and paragraphs for easy scanning.
+* Write helpful links.
+* Use language your audience is familiar with, or provide definitions.
+* Provide plain language summaries of complex content. 
+* Don’t rely on readability formulas.
+* Usability test your content.
+
 #### Accessible Media: Supports all senses
-#### Universal Usability: Creates delight
-#### An Integrated Process
-#### The Future: Design for all
-#### WCAG 2.0 Cross Check
+People can understand and use information contained in media, such as images, audio, video, animation, and presentations.
+
+* Don’t use only color to communicate meaning.
+* Provide instructions without relying on visual cues. 
+* Describe the content or meaning of images.
+* Provide captions and descriptions for video.
+* Format captions to enhance meaning.
+* Provide alternatives to time-based media.
+* Use dynamic elements carefully.
+* Make presentations accessible.
 
 ## WCAG success criteria most relevant to design
 ### Level A
