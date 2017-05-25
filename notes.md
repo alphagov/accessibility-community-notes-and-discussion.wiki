@@ -14,6 +14,7 @@
 * [[Example of principles and standards|principles-and-standards]]
 * [[Resources|resources]]
 * [[Checklists and handbooks|checklists-and-handbooks]]
+* [[Monitoring|monitoring]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
