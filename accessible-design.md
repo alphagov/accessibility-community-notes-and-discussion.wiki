@@ -200,20 +200,20 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 
 
 ## Related Resources
+* [How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [BBC: Accessibility, News and Designers](https://bbc-news.github.io/accessibility-news-and-you/accessibility-news-and-designers)
+* [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
 * [WAI: Tips on Designing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/designing.html)
 * [WebAIM: Web Accessibility for Designers](http://webaim.org/resources/designers/)
 * [7 Things Every Designer Needs to Know about Accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b#.7slpobstz)
-* [How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
-* [WCAG 2.0 filtered by design role](http://code.viget.com/interactive-wcag/#responsibility=design&level=aaa)
-* [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
-* [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
-* [Practical Plans for Accessible Architectures](http://boxesandarrows.com/practical-plans-for-accessible-architectures/)
-* [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
-* [Google: Material Design - Accessibility](https://material.io/guidelines/usability/accessibility.html)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
+* [Google: Material Design - Accessibility](https://material.io/guidelines/usability/accessibility.html)
+* [Practical Plans for Accessible Architectures](http://boxesandarrows.com/practical-plans-for-accessible-architectures/)
+* [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
+* [WCAG 2.0 filtered by design role](http://code.viget.com/interactive-wcag/#responsibility=design&level=aaa)
+* [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
 
 ### Font size / Typography
 * [The 100% easy-2-read standard](https://ia.net/topics/100e2r/)
