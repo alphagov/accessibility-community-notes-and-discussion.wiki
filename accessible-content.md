@@ -1,4 +1,4 @@
-# Notes for people creating content to publish
+# Notes for people creating content
 
 This is a work in progress!
 
