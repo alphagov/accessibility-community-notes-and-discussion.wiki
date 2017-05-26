@@ -12,8 +12,7 @@ Things that can help make content more readable and understandable are:
 * Use pronouns (like "I", "you" and "we").
 * Aim for one idea per sentence.
 * Aim for 25 or fewer words per sentence.
-* Use simple contractions (like "can't" or "don't").
-* Avoid more more complex contractions such as ("should've").
+* Many people struggle to understand contractions so they should only be used with care - and not for essential instructions.
 * Avoid Latin abbreviations (like "ie" and "eg")
 * Use the full version of a name with the abbreviation or acronym in parenthesis after it, before using the abbreviation or acronym elsewhere in the content.
 * Try to be succinct - but clarity is more important than succinctness
