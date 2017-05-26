@@ -206,12 +206,11 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 * [WAI: Tips on Designing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/designing.html)
 * [WebAIM: Web Accessibility for Designers](http://webaim.org/resources/designers/)
 * [7 Things Every Designer Needs to Know about Accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b#.7slpobstz)
+* [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
 * [Google: Material Design - Accessibility](https://material.io/guidelines/usability/accessibility.html)
-* [Practical Plans for Accessible Architectures](http://boxesandarrows.com/practical-plans-for-accessible-architectures/)
-* [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [WCAG 2.0 filtered by design role](http://code.viget.com/interactive-wcag/#responsibility=design&level=aaa)
 * [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
 
