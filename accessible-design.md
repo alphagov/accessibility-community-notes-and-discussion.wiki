@@ -210,6 +210,7 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [Design Before Code: Thinking About Accessibility from the Ground Up – Part 1](https://www.deque.com/blog/design-code-thinking-accessibility-ground/)
 * [Design Before Code: Thinking About Accessibility from the Ground Up – Part 2](https://www.deque.com/blog/design-before-code-part-2/)
+* [5 Things UX and Visual Designers Can Do to Get Started with Accessibility](https://www.deque.com/blog/5-ux-visual-designers-started-accessibility/?utm_campaign=Deque%20Blog&utm_content=30386958&utm_medium=social&utm_source=twitter)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
