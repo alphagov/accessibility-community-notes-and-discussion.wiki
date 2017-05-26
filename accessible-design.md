@@ -214,3 +214,7 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
+
+### Font size / Typography
+* [The 100% easy-2-read standard](https://ia.net/topics/100e2r/)
+* [Your Body Text Is Too Small](https://blog.marvelapp.com/body-text-small/)
