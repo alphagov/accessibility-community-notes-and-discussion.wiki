@@ -1,4 +1,4 @@
-# Accessibility for Developers
+# Notes for people writing frontend code
 
 This is a work in progress!
 
