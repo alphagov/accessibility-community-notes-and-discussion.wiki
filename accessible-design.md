@@ -207,6 +207,8 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 * [WebAIM: Web Accessibility for Designers](http://webaim.org/resources/designers/)
 * [7 Things Every Designer Needs to Know about Accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b#.7slpobstz)
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
+* [Design Before Code: Thinking About Accessibility from the Ground Up – Part 1](https://www.deque.com/blog/design-code-thinking-accessibility-ground/)
+* [Design Before Code: Thinking About Accessibility from the Ground Up – Part 2](https://www.deque.com/blog/design-before-code-part-2/)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
