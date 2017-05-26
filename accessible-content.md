@@ -23,8 +23,8 @@ Things that can help make content more readable and understandable are:
 * Ensure forms are easy to understand and provide the information that people need to complete them
 * Ensure error messages help people correct mistakes and successfully submit information
 * Ensure headings indicate the content that follows. This will help people locate and understand content
-* Ensure each page has 1 (and only 1) H1 and that this describes what the page is about
-* Avoid having the same h1 on multiple pages - as this confuse users
+* Ensure each page has 1 (and only 1) H1 and that this describes what the page is about. Avoid having the same h1 on multiple pages - as this confuse users
+* Ensure that headings are used hierarchically - that helps screen reader users understand the structure of the content 
 
 ### Content for screen reader
 * Don't write content that you think will specifically benefit screen readers - just write good quality content. 
