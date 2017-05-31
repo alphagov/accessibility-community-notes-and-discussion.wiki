@@ -21,6 +21,7 @@ This is a work in progress - there is more to add!
 * Interactive components should look and feel the same wherever they're used.
 * The placement of components that appear on multiple pages should be consistent - this is especially important for screen magnification user who cannot only see part of the viewport
 * It should be easy to tell which interactive element currently has keyboard focus.
+* All functionality that is available when using a mouse is also available when using a keyboard - and is just as usable.
 * Consider how people who can't see will interact with dynamic content. If new content appears on the screen - this either needs to be made available to a user that can't see the screen by being notified of it (using WAI-ARIA) or by focus being moved to the new content.
 * Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand.
