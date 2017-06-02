@@ -3,16 +3,15 @@ As well as being familiar with general accessibility concepts - disability, assi
 A user researcher should:
 * appreciate why including people with a range of functional abilities can help you design a better service for everyone
 * know the range of impairments to include (vision, hearing, cognitive, physical) 
-* know how many people to include
-* know what what types of testing to do at different times and who to include
-  * for example, getting a blind screen reader user to interact with an inaccessible prototype will be a waste of time but there are other access needs you could include
+* know how many people with impairments to include
+* know that usability testing with people using some assistive technologies should only be carried out when there is a level of confidence in the technical accessibility of a website
 * know how to approach finding suitable people with impairments - for public facing and internal systems
   * how/where to find people
   * how to screen people (so you don't waste time testing with someone that will not provide you with insight)
   * knows what to do if you can't find people in your demographic (hierarchy - try this, then this, then that)
-* knows what to do if you can't find any participants
-* knows what extra costs may be involved
-* knows that extra support may be required (eg learning difficulties and D/deaf)
+* know what to do if you can't find any participants
+* know what extra costs may be involved
+* know that extra support may be required (eg learning difficulties and D/deaf)
 * knows where is most appropriate to run a session (lab or home)
 * knows different approaches to performing access needs user research
   * as part of regular user research, research around an impairment, research by third party, feedback during private beta)
@@ -45,15 +44,6 @@ At GDS we could/should:
   * internal projects with more than X users must Y
   * internal projects with less than X users must X
 * make it easier for users to provide feedback if they experience a barrier
-
-## Al notes from brainstorm
-
-### Why include people with a range of functional abilities
-* limited time and resources to do user research. You'll find more by including 'stress cases'. Helps you design better, more flexible and accommodating services
-* "involving people with disabilities in the design process will bring innovation, creativity and resourcefulness
-
-### Who should you include?
-Not just people with assistive technologies (not just blind screen reader users)
 
 ## User needs for related guidance
 
