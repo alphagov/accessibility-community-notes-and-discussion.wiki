@@ -30,7 +30,7 @@
 * If something can't be made fully accessible, provide a fully accessible alternative (e.g interactive maps and interactive data visualisations)
 
 ## Ensure alternative formats and ways to communicate are available
-* have a process in place that allows you to quickly provide alternative formats of published content - large print, audio, braille
+* have a process in place that allows you to quickly provide alternative formats of published content - large print, audio, braille, easy read, BSL
 * if a phone line is provided, is there an alternative way to communicate such as email/SMS and BSL video relay
 
 
