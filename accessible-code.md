@@ -290,6 +290,7 @@ When the order of content is important, the content order must be preserved no m
 ##### Useful resources
 * [FlexBox and the keyboard navigation disconnect](http://tink.uk/flexbox-the-keyboard-navigation-disconnect/)
 * [Using the tabindex attribute](https://www.paciellogroup.com/blog/2014/08/using-the-tabindex-attribute/)
+
 #### [1.3.3 Sensory characteristics](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-understanding.html)
 Instructions must not depend on sensory characteristics like shape, size, colour, or location. This ensures that instructions can be understood by users who are unable to see or recognise information communicated using sensory characteristics.
 ##### Requirements
@@ -301,6 +302,7 @@ Instructions must not depend on sensory characteristics like shape, size, colour
 * An instruction tells users to "follow the biggest link in the tag cloud".
 ##### Useful resources
 * TBC
+
 #### [1.4.2 Audio control](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-dis-audio.html)
 When audio or video plays automatically on a page, it should last for less than three seconds or there must be a way to pause/stop it. This ensures that people who listen to content with a screen reader can do so without it being drowned out by the audio/video.
 ##### Requirements
@@ -310,7 +312,8 @@ When audio or video plays automatically on a page, it should last for less than 
 * Audio or video plays automatically for more than three seconds, but cannot be paused or stopped by the user.
 ##### Useful resources
 * TBC
-#### [2.2.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
+
+#### [2.1.1 Keyboard](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-keyboard-operable.html)
 It must be possible for someone using a keyboard or touch device to complete all tasks in a service. This ensures that people with mobility impairments who do not use a mouse can successfully complete their goals.
 ##### Requirements
 * All interaction and functionality is usable with a keyboard;
@@ -324,7 +327,8 @@ It must be possible for someone using a keyboard or touch device to complete all
 * [Keyboard accessibility](http://webaim.org/techniques/keyboard/)
 * [Using the tabindex attribute](https://www.paciellogroup.com/blog/2014/08/using-the-tabindex-attribute/)
 * [Ridiculously easy trick for keyboard accessibility](http://www.karlgroves.com/2014/11/24/ridiculously-easy-trick-for-keyboard-accessibility/)
-#### [2.2.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
+
+#### [2.1.2 No keyboard trap](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation-trapping.html)
 When someone using a keyboard to navigate content moves to an element, they must be able to move away from it again. This ensures that people who use a keyboard do not get stuck on any part of the page.
 ##### Requirements
 * Keyboard focus can move to an element and away again.
@@ -333,6 +337,7 @@ When someone using a keyboard to navigate content moves to an element, they must
 * Content is presented in an infinite scroll, so a keyboard user is forced to tab through everything before they can exit the scroll area.
 ##### Useful resources
 * TBC
+
 #### [2.2.1 Timing adjustable](https://www.w3.org/TR/UNDERSTANDING-WCAG20/time-limits-required-behaviors.html)
 When a time limit like a session timeout is set, it must be possible for the user to turn it off, delay it, or extend the length of time. This ensures that people who need longer to complete tasks because of cognitive or mobility impairments, are able to do so comfortably.
 ##### Requirements
@@ -342,6 +347,7 @@ When a time limit like a session timeout is set, it must be possible for the use
 * A time limit warning is displayed, but a user's attention is not drawn to it in an appropriate way.
 ##### Useful resources
 * [Accessible timeout notifications](https://www.google.co.uk/search?client=firefox-b-ab&q=tink.uk+%2B+alerts&oq=tink.uk+%2B+alerts&gs_l=serp.3...11843.19075.0.19198.33.31.2.0.0.0.222.2583.24j5j1.30.0....0...1.1.64.serp..1.28.2205.0..0j0i131k1j0i67k1j0i10i67k1j0i10k1j0i13k1j0i13i10k1j0i30k1j0i8i30k1j0i8i10i30k1j0i22i30k1j0i22i10i30k1j0i13i30k1j0i13i5i30k1j0i8i13i30k1j0i8i13i10i30k1j33i160k1j33i21k1.qfLU1yJF7Ig)
+
 #### [2.2.2 Pause, stop, hide](https://www.w3.org/TR/UNDERSTANDING-WCAG20/time-limits-pause.html)
 When content moves (is animated, blinks or scrolls) automatically for more than five seconds, or when content automatically updates on the page, it must be possible for users to Pause, stop or hide it. This ensures that people with cognitive disabilities that affect focus and concentration, are not distracted by movement.
 ##### Requirements
@@ -352,14 +358,7 @@ When content moves (is animated, blinks or scrolls) automatically for more than 
 * Content moves for more than five seconds but there is no mechanism for a user to pause, stop or hide it.
 ##### Useful resources
 * TBC
-#### [2.3.1 Three flashes or below](https://www.w3.org/TR/UNDERSTANDING-WCAG20/seizure-does-not-violate.html)
-A page must not contain content that flashes more than three times a second. This ensures that people with conditions like photosensitive Epilepsy are protected from harmful seizures.
-##### Requirements
-* Content does not flash more than three times a second.
-##### Common issues
-* Content flashes at more than three times a second.
-##### Useful resources
-* TBC
+
 #### [2.4.1 Bypass blocks](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-skip.html)
 When there is repeated content (like a header) at the top of the page, there must be a way for keyboard users to move focus directly to the start of the main content area of the page. This ensures that people who do not use a mouse can quickly and easily reach the primary content of the page.
 ##### Requirements
@@ -371,6 +370,7 @@ When there is repeated content (like a header) at the top of the page, there mus
 * A skip link is provided, but it is only available to screen reader users.
 ##### Useful resources
 * TBC
+
 #### [2.4.2 Page title](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-title.html)
 Each page must have a unique title that indicates its topic or purpose. This ensures that people with cognitive disabilities can quickly orientate themselves within the service and identify the purpose of the page without interpreting its entire contents.
 ##### Requirements
@@ -383,6 +383,7 @@ Each page must have a unique title that indicates its topic or purpose. This ens
 * The page title does not change because the service is a Single Page Application (SPA).
 ##### Useful resources
 * [How to write better page titles](https://www.nomensa.com/blog/2013/how-to-write-better-page-titles)
+
 #### [2.4.3 Focus order](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-order.html)
 It must be possible to navigate through content in a way that makes sense. This ensures that content can be navigated in a logical way by screen reader users, keyboard users, and people who choose to use their own CSS style sheets.
 ##### Requirements
@@ -393,6 +394,7 @@ It must be possible to navigate through content in a way that makes sense. This 
 * When a user interaction causes content to be displayed, it does so before the trigger control in the DOM order.
 ##### Useful resources
 * TBC
+
 #### [2.4.4 Link purpose (in context)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-refs.html)
 The purpose of every link must be clear from its link text, or its link text plus associated content if assistive technologies recognise the association. This ensures that screen reader users can understand the purpose of links without reading nearby content, and that speech recognition users can target links accurately using voice commands.
 ##### Requirements
@@ -408,6 +410,7 @@ The purpose of every link must be clear from its link text, or its link text plu
 ##### Useful resources
 * [Notes on accessible CSS image sprites](https://www.paciellogroup.com/blog/2012/08/notes-on-accessible-css-image-sprites/)
 * [What is an accessible name?](https://www.paciellogroup.com/blog/2017/04/what-is-an-accessible-name/)
+
 #### [3.3.1 Error identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-identified.html)
 When an error occurs the user is informed what caused the error, and the error is described in text. This ensures that the error is available to people who cannot see, distinguish colours, or understand icons and other visual cues.
 ##### Requirements
@@ -422,6 +425,7 @@ When an error occurs the user is informed what caused the error, and the error i
 * An error summary is provided, but keyboard focus is not taken to it.
 ##### Useful resources
 * TBC
+
 #### [3.3.2 Labels or instructions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-cues.html)
 When data must be entered in a specific format or in a particular way, clear instructions must be associated with the form field. This ensures that everyone understands any requirements for entering data, and does so in a way that ensures that people unable to see the information are made aware of it by their screen readers.
 ##### Requirements
@@ -433,6 +437,7 @@ When data must be entered in a specific format or in a particular way, clear ins
 ##### Useful resources
 * [Using aria-describedby to provide form hints](https://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/)
 * [Basic form hints](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/forms/Basic_form_hints)
+
 #### [4.1.1 Parsing](https://www.w3.org/TR/UNDERSTANDING-WCAG20/ensure-compat-parses.html)
 The code of the page must not cause browser or assistive technology conflicts. This ensures that content and functionality is presented in a way that works reliably across all supported browsers and assistive technologies.
 ##### Requirements
@@ -474,6 +479,7 @@ Live broadcast video must have captions that are synchronised with the audio con
 ##### Useful resources
 * [What are captions?](https://www.nomensa.com/blog/2010/what-are-captions)
 * [Sounding out the web: accessibility for Deaf and hard of hearing people (Part 2](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
+
 #### [1.2.5 Audio description (pre-recorded)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc-only.html)
 Video content like instructional videos must have audio description. This ensures that information communicated visually in the video is available to people who cannot see it.
 ##### Requirements
@@ -485,18 +491,12 @@ Video content like instructional videos must have audio description. This ensure
 * The audio description is not synchronised to complement the audio content of the video.
 ##### Useful resources
 * [What is audio description?](https://www.nomensa.com/blog/2010/what-is-audio-description)
-#### [1.4.3 Contrast minimum](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
-Text must have a contrast ratio of at least 4.5:1 against its background colour. This makes content easier for everyone to read, but especially partially sighted people.
-##### Requirements
-* Text (whether plain text or in an image) has a contrast ratio of at least 4.5:1 against its background colour.
-##### Common issues
-* Text does not have a contrast ratio of at least 4.5:1 against its background colour.
-##### Useful resources
-* TBC
+
 #### [1.4.4 Resize text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-scale.html)
 It must be possible for people to increase the size of text by up to 200%. This ensures that partially sighted people can comfortably read content.
 ##### Requirements
 * We need to decide whether we want to use text resize or zoom as the preferred mechanism.
+
 #### [1.4.5 Images of text](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-text-presentation.html)
 Text must not be presented as part of an image because it cannot be resized, and it deteriorates in quality when magnified. This means that everyone is able to read and access information presented in text.
 ##### Requirements
@@ -506,20 +506,7 @@ Text must not be presented as part of an image because it cannot be resized, and
 * Images contain text.
 ##### Useful resources
 * TBC.
-#### [2.4.5 Multiple ways](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-mult-loc.html)
-Unless the service is a series of steps, there must be different ways for people to locate and navigate content. Different people will have different preferences, for example someone with a cognitive disability may prefer to browse a sitemap to locate content, whereas someone using magnification may prefer to use search instead of scroll through a lengthy navigation block.
-##### Requirements
-* Hmm. Difficult to phrase this in a way that's relevant for GDS.
-#### [2.4.6 Headings and labels](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-descriptive.html)
-Headings must indicate the topic or purpose of the content in that section of the page, and labels must indicate the purpose of the field they relate to. This ensures people with reading difficulties can understand the purpose of content, and that screen reader users can easily navigate to relevant sections of content on the page.
-##### Requirements
-* Headings describe the purpose or topic of the content that follows;
-* Labels indicate the purpose of the fields they relate to.
-##### Common issues
-* A heading does not indicate the purpose or topic of the content that follows;
-* A label does not indicate the purpose of the field it relates to.
-##### Useful resources
-* TBC
+
 #### [2.4.7 Focus visible](https://www.w3.org/TR/UNDERSTANDING-WCAG20/navigation-mechanisms-focus-visible.html)
 It must be easy to tell which element has keyboard focus. This helps sighted keyboard users orient themselves within the page, and confidently interact with it.
 ##### Requirements
@@ -550,6 +537,7 @@ When content is displayed in a language that is different from the primary langu
 * Content uses a different language, and the wrong language is identified in the HTML.
 ##### Useful resources
 * [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
+
 #### [3.2.3 Consistent navigation](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-locations.html)
 When ways to navigate content are repeated on multiple pages, they must be presented in a consistent manner. This makes it easier for people to learn how to navigate the service, and it enables people to develop strategies (like using screen reader shortcuts) for more efficient navigation.
 ##### Requirements
@@ -559,6 +547,7 @@ When ways to navigate content are repeated on multiple pages, they must be prese
 * A breadcrumb navigation is used on multiple pages, but is presented in a different format on each page.
 ##### Useful resources
 * TBC.
+
 #### [3.2.4 Consistent identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html)
 When features with the same functionality are used in multiple places, they must be identified in a consistent way. This helps screen reader users correctly identify the type and purpose of the functionality.
 ##### Requirements
@@ -570,6 +559,7 @@ When features with the same functionality are used in multiple places, they must
 * A search facility is provided on every page, but the text field and button have different labels on each page.
 ##### Useful resources
 * TBC.
+
 #### [3.3.3 Error suggestion](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-suggestions.html)
 When an error is detected, suggestions for correcting the issue must be provided unless the suggestion comprimises security. This helps everyone resolve issues more easily, but especially people with cognitive disabilities who find processing information difficult.
 ##### Requirements
@@ -579,6 +569,7 @@ When an error is detected, suggestions for correcting the issue must be provided
 A login error is detected and a suggestion is provided, but it comprimises security by revelaing that a particular username exists.
 ##### Useful resources
 * TBC.
+
 #### [3.3.4 Error prevention (legal, financial, data](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-reversible.html)
 When completion of a form causes a legal commitment, triggers a financial transaction, or gives consent for personal data to be updated or changed, the user must be able to review, correct, and confirm that the information they have entered is correct, or they must be able to reverse the decision. This provides safeguards to help people with all disabilities, but especially those who are vulnerable to making mistakes.
 ##### Requirements
