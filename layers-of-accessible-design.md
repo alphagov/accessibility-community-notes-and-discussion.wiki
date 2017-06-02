@@ -7,7 +7,7 @@
 * keep designs clutter and distraction free
 * provide captions
 * prove scannable links
-* large hit areas for touch
+* provide large hit areas
 
 ## Design for easy adaptation to different users
 * ensure your site still works when default styles are overridden
