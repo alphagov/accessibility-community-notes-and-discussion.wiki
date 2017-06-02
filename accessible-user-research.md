@@ -5,6 +5,10 @@ A user research should:
 * know how to approach finding suitable people with impairments - for public facing and internal systems
 * know what to do if you can't find people in your demographic
 
+A GDS we need to:
+* make it easier for user researchers to find participants
+
+
 
 
 
