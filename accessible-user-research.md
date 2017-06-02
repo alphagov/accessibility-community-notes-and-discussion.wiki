@@ -1,17 +1,34 @@
+As well as being familiar with general accessibility concepts (disability, assistive tech, POUR, common barriers)
 
 A user research should:
-* appreciate how including people with a range of functional abilities can help you design a better service for everyone
-* know the range of impairments participants to include
+* appreciate why including people with a range of functional abilities can help you design a better service for everyone
+* know the range of impairments to include
+* know what what types of testing to do at different times and who to include
+  * for example, getting a screen reader user to interact with an inaccessible prototype will be a waste of time
+* know how many people to include
 * know how to approach finding suitable people with impairments - for public facing and internal systems
-* know what to do if you can't find people in your demographic
+  * how/where to find people
+  * how to screen people (so you don't waste time testing with someone that will not provide you with insight)
+  *  including what to do if can't find people in your demographic
+* know where is most appropriate to run a session (lab or home)
+* know how to interact with people with disabilities
+  * Visual impairments
+  * Hearing impairments
+  * Mobility impairments
+  * Cognitive impairments
+* know what to do when an access issue in identified
+
+Support that User Researchers may need:
+* help with recruitment
+  * support/coaching
+  * easy access to curated networks
+* support in the lab to build confidence
 
 A GDS we need to:
 * make it easier for user researchers to find participants
-
-
-
-
-
+  * GOV.UK panel
+  * Civil Service Disability Network
+  * Even Break
 
 ## Why include people with a range of functional abilities
 * limited time and resources to do user research. You'll find more by including 'stress cases'. Helps you design better, more flexible and accommodating services
@@ -19,28 +36,3 @@ A GDS we need to:
 
 ## Who should you include?
 Not just people with assistive technologies (not just blind screen reader users)
-
-
-
-## How do you recruit people with impairments
-
-### Public facing services
-
-### Internal systems
-
-## Different ways to include people with disabilities in user research
-
-
-
-## How to interact with people with disabilties
-
-
-* How including people with diverse capabilities improves services
-* Who to include in user research
-* How to recruit people
-* Different types of user research
-* How to interact with people with disabilities
-  * Visual impairments
-  * Hearing impairments
-  * Mobility impairments
-  * Cognitive impairments
