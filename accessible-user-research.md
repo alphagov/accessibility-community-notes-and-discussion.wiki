@@ -39,9 +39,11 @@ As well as being familiar with general accessibility concepts - disability, assi
   * Civil Service Disability Network
   * Even Break
   * form a relationship with disability organisations - RNIB etc
-* provide more cross government collaboration around training and knowledge sharing (esp. collaboration with HO)
-* share findings across projects - eg deaf/phone example
+* encourage more user research to share experiences at User Research events (Polly, Rob)
+* invite user researchers from other departments to share experiences (Home office, HMRC, DPW)
+* share findings across projects (x-gov)- eg deaf/phone example
 * provide case studies to help people understand what good looks like and how to approach access needs research
+* initiate more cross government collaboration around training and knowledge sharing (esp. collaboration with HO)
 * figure out if there are pragmatic rules around user research
   * public facing projects with more than X user must include people from demographic
   * public facing projects with less than X must try to
