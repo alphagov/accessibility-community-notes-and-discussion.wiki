@@ -2,7 +2,7 @@ As well as being familiar with general accessibility concepts - disability, assi
 
 A user researcher should:
 * appreciate why including people with a range of functional abilities can help you design a better service for everyone
-* know the range of impairments to include
+* know the range of impairments to include (vision, hearing, cognitive, physical) 
 * know how many people to include
 * know what what types of testing to do at different times and who to include
   * for example, getting a blind screen reader user to interact with an inaccessible prototype will be a waste of time but there are other access needs you could include
