@@ -30,12 +30,12 @@ Support that User Researchers may need:
   * easy access to curated networks
 * support in the lab to build confidence
 
-A GDS we could/should:
+At GDS we could/should:
 * make it easier for user researchers to find participants
+  * curated list of recruitment agencies
   * GOV.UK panel
   * Civil Service Disability Network
   * Even Break
-  * curated list of recruitment agencies
 * provide more cross government collaboration around training and knowledge sharing (esp. collaboration with HO)
 * share findings across projects - eg deaf/phone example
 * provide case studies to help people understand what good looks like and how to approach access needs research
