@@ -28,6 +28,7 @@ Support that User Researchers may need:
   * support/coaching
   * easy access to curated networks
 * support in the lab to build confidence
+* support on what to do when access issues are found
 
 At GDS we could/should:
 * make it easier for user researchers to find participants
@@ -35,6 +36,7 @@ At GDS we could/should:
   * GOV.UK panel
   * Civil Service Disability Network
   * Even Break
+  * form a relationship with disability organisations - RNIB etc
 * provide more cross government collaboration around training and knowledge sharing (esp. collaboration with HO)
 * share findings across projects - eg deaf/phone example
 * provide case studies to help people understand what good looks like and how to approach access needs research
@@ -44,6 +46,11 @@ At GDS we could/should:
   * internal projects with more than X users must Y
   * internal projects with less than X users must X
 * make it easier for users to provide feedback if they experience a barrier
+
+Questions:
+* How do we ensure that the same participants and disability organisations aren't getting approached too much
+* Can we utilise the digital market place better to help recruit participants
+* Should there be a dedicated resource at GDS to help manage the recruitment of people with disabilities (following the Home Office model)?
 
 ## User needs for related guidance
 
