@@ -18,7 +18,7 @@
 * [[Providing alternative formats|]]
 
 ## Designing accessible services and interfaces
-* [[Layers of accessible design|]]
+* [[Layers of accessible design|layers-of-accessible-design]]
 * [[Designing for legibility and understandability|]]
 * [[Using colour|]]
 * [[Designing accessible charts|]]
