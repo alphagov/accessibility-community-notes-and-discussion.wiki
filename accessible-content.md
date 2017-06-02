@@ -73,6 +73,7 @@ All content that is audio-only like a podcast, or video-only like a silent movie
 * The audio description for video-only content does not include descriptions of all important visual information;
 ##### Useful resources
 * [What are transcripts?](https://www.nomensa.com/blog/2010/what-are-transcripts/)
+
 #### [1.2.2 Captions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-captions.html)
 Video content like instructional videos, promotions and interviews, must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
 ##### Requirements
@@ -85,6 +86,7 @@ Video content like instructional videos, promotions and interviews, must have ca
 ##### Useful resources
 * [What are captions?](https://www.nomensa.com/blog/2010/what-are-captions)
 * [Sounding out the web: accessibility for Deaf and hard of hearing people (Part 2](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
+
 #### [1.2.3 Audio description or media alternative](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-audio-desc.html)
 Video content like instructional videos must have audio description, unless it already has a text alternative. This ensures that information communicated visually in the video is available to people who cannot see it.
 ##### Requirements
