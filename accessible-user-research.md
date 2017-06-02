@@ -48,11 +48,11 @@ A GDS we could/should:
 
 ## Al notes from brainstorm
 
-## Why include people with a range of functional abilities
+### Why include people with a range of functional abilities
 * limited time and resources to do user research. You'll find more by including 'stress cases'. Helps you design better, more flexible and accommodating services
 * "involving people with disabilities in the design process will bring innovation, creativity and resourcefulness
 
-## Who should you include?
+### Who should you include?
 Not just people with assistive technologies (not just blind screen reader users)
 
 ## User needs for related guidance
