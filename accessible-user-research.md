@@ -12,7 +12,7 @@ A user researcher should:
 * know what to do if you can't find any participants
 * know what extra costs may be involved
 * know that extra support may be required (eg learning difficulties and D/deaf)
-* knows where is most appropriate to run a session (lab or home)
+* knows where is most appropriate to run a session (depends on participant - could be in lab or their home)
 * knows different approaches to performing access needs user research
   * as part of regular user research, research around an impairment, research by third party, feedback during private beta)
 * knows that usability testing is not the only type of user research to include people with disabilities in
