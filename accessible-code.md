@@ -529,6 +529,18 @@ It must be easy to tell which element has keyboard focus. This helps sighted key
 * An indicator has been provided for mouse hover, but not duplicated for keyboard focus.
 ##### Useful resources
 * TBC.
+
+#### [3.1.1 Language of page](http://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-doc-lang-id.html)
+The written language of the page must be identified in the code of the web page. This makes sure that screen readers automatically use the correct speech libraries for accent and pronunciation.
+##### Requirements
+* The language is identified using the `lang` attribute of the ```<html``` element.
+##### Common issues
+* No `lang` attribute is present on the ```<html>``` element.
+* The `lang` attribute is present on the ```<html>``` element, but it incorrectly identifies the language of the page.
+##### Useful resources
+* [Working with Language on the Web - W3C i18n tutorial](https://www.w3.org/International/tutorials/language-decl/)
+[Language on the Web](https://www.w3.org/International/getting-started/language)
+
 #### [3.1.2 Language of parts](https://www.w3.org/TR/UNDERSTANDING-WCAG20/meaning-other-lang-id.html)
 When content is displayed in a language that is different from the primary language of the page, it must be indicated in a way that assistive technologies understand. This ensures that screen readers switch to the appropriate accent and pronunciation for that language.
 ##### Requirements
