@@ -16,7 +16,7 @@
   * change font
 
 ## Design with a view to connect seamlessly to assistive technology
-* write helpful text descriptions for images
+
 * markup content with semantic HTML
 * allow easy navigation with good headings and landmark roles
 * provide skips links
@@ -24,6 +24,7 @@
 * ensure there are no keyboard traps
 * provide visible keyboard focus
 * manage keyboard focus when required
+* write helpful text descriptions for images
 
 ## Providing alternative approaches when required
 * If something can't be made fully accessible, provide a fully accessible alternative (e.g interactive maps and interactive data visualisations)
