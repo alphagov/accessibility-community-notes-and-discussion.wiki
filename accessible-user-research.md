@@ -1,8 +1,8 @@
 As well as being familiar with general accessibility concepts - disability, assistive tech, POUR, common barriers and the 'accessibility process' (follow best practice / WCAG, automated tools, manual inspection, audit and usability testing)
 
 A user researcher should:
-* appreciate why including people with a range of functional abilities can help you design a better service for everyone
-* know the range of impairments to include (vision, hearing, cognitive, physical) 
+* appreciate why including people with a range of functional abilities in user research can help you make a better service for everyone
+* know the range of impairments to consider/include (vision, hearing, cognitive, physical) 
 * know how many people with impairments to include
 * know that usability testing with people using some assistive technologies should only be carried out when there is a level of confidence in the technical accessibility of a website
 * know how to approach finding suitable people with impairments - for public facing and internal systems
