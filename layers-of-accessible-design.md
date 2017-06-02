@@ -10,22 +10,27 @@
 * large hit areas for touch
 
 ## Design for easy adaptation to different users
-* all users to override styles
+* ensure your site still works when default styles are overridden
   * change colours
   * increase font size
   * change font
 
 ## Design with a view to connect seamlessly to assistive technology
 * write helpful text descriptions for images
-* write semantic HTML
+* markup content with semantic HTML
+* allow easy navigation with good headings and landmark roles
+* provide skips links
 * ensure all features work with a keyboard
 * ensure there are no keyboard traps
+* provide visible keyboard focus
+* manage keyboard focus when required
 
 ## Providing alternative approaches when required
-* If something can't be made fully accessible, provide a fully accessible alternative (e.g interactive maps complex data visualisations)
+* If something can't be made fully accessible, provide a fully accessible alternative (e.g interactive maps and interactive data visualisations)
 
 ## Ensure alternative formats and ways to communicate are available
 * have a process in place that allows you to quickly provide alternative formats of published content - large print, audio, braille
+* if a phone line is provided, is there an alternative way to communicate such as email/SMS and BSL video relay
 
 
 
