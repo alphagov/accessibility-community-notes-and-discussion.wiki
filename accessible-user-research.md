@@ -21,7 +21,7 @@ A user researcher should:
   * Hearing impairments
   * Mobility impairments
   * Cognitive impairments
-* know what to do when an access issue in identified (may just provides insight rather than a radical change)
+* know what to do when an access issue in identified (may just provides insight rather than require a radical change)
 
 Support that User Researchers may need:
 * help with recruitment
