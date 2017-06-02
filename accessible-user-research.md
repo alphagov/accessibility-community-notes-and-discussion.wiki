@@ -1,6 +1,8 @@
+## Braindump on capability building of user researchers
+
 As well as being familiar with general accessibility concepts - disability, assistive tech, POUR, common barriers and the 'accessibility process' (follow best practice / WCAG, automated tools, manual inspection, audit and usability testing)
 
-A user researcher should:
+### A user researcher should:
 * appreciate why including people with a range of functional abilities in user research can help you make a better service for everyone
 * know the range of impairments to consider/include (vision, hearing, cognitive, physical) 
 * know how many people with impairments to include
@@ -23,14 +25,14 @@ A user researcher should:
   * Cognitive impairments
 * know what to do when an access issue in identified (may just provides insight rather than require a radical change)
 
-Support that User Researchers may need:
+### Support that User Researchers may need:
 * help with recruitment
   * support/coaching
   * easy access to curated networks
 * support in the lab to build confidence
 * support on what to do when access issues are found
 
-At GDS we could/should:
+### At GDS we could/should:
 * make it easier for user researchers to find participants
   * curated list of recruitment agencies
   * GOV.UK panel
@@ -47,7 +49,7 @@ At GDS we could/should:
   * internal projects with less than X users must X
 * make it easier for users to provide feedback if they experience a barrier
 
-Questions:
+### Questions:
 * How do we ensure that the same participants and disability organisations aren't getting approached too much
 * Can we utilise the digital market place better to help recruit participants
 * Should there be a dedicated resource at GDS to help manage the recruitment of people with disabilities (following the Home Office model)?
