@@ -30,7 +30,7 @@ Support that User Researchers may need:
   * easy access to curated networks
 * support in the lab to build confidence
 
-A GDS we could/should/must:
+A GDS we could/should:
 * make it easier for user researchers to find participants
   * GOV.UK panel
   * Civil Service Disability Network
@@ -57,3 +57,82 @@ Not just people with assistive technologies (not just blind screen reader users)
 
 ## User needs for related guidance
 
+### 420 (m) Defining user research participants
+ 
+As a user researcher, I want my user research participants to include people with particular impairments or disabilities, 
+so that I can get full and accurate insights into the usability of my service.
+ 
+#### Acceptance criteria: 
+- guidance includes who to look for
+- guidance explains how to find them
+- guidance explains when to use different approaches for internal v external service (Al)
+ 
+### 415 [s] Identify UR participants with impairments/disabilities
+ 
+As a user researcher, I want to identify which potential participants have particular impairments or disabilities, so that I can get full and accurate insights into the usability of my service.
+ 
+#### Acceptance criteria 
+- guidance explains what a disability screener is [NB am unclear if URs use other types of screeners and this is one type - LM.]
+- guidance explains how to use disability screeners [NB would people would actually be writing them? Or just getting an agency to put them together as current service manual implies?]
+- link to disability screeners 
+ 
+### 416 [s] Internal participants for user research
+ 
+As a user researcher, I want to find participants from across government who have particular impairments or disabilities, so that I can get full and accurate insights into the usability of my service. [Spence's question: is this specific to recruiting participants with disabilities, or is there a more general need?]
+ 
+#### Acceptance criteria 
+- we understand what currently exists (gap analysis?)
+- guidance explains when it’s appropriate to recruit internally
+- guidance explains how to recruit internally (cross-government disability networks) [do we mean here the cross-gov network is the only way? do we need/are there more? - LM)
+ 
+### 417 [s] Different ways of finding UR participants
+ 
+As a user researcher, I want to know the different ways of finding research participants with an impairment or disability, so that I can get full and accurate insights into the usability of my service. 
+ 
+#### Acceptance criteria 
+- guidance explains how to identify a recruitment agency that can help to find participants
+- guidance explains other ways to recruit, eg. charities
+ 
+### 419 [s] Clarity on costs and incentives for UR participants
+ 
+As a user researcher, I want clarity on the costs involved in enabling participants with impairments and disabilities to take part in research,
+so that I can get full and accurate insights into the usability of my service.
+ 
+#### Acceptance criteria: 
+- guidance explains whether you should use incentives
+- guidance explains the range of support that could incur costs
+- guidance explains incentives for helpers
+ 
+### 418 [m] Can't find participants
+ 
+As a product manager or designer, I want to know what substitute methods exist when doing user research with participants with a disability on a prototype is not an option, so that I can get full and accurate insights into the usability of my service at an early stage.
+ 
+#### Acceptance criteria
+- guidance on heuristic evaluation 
+- guidance on cognitive walkthrough with personas
+- define the cross-reference between these methodologies and the user research section 
+ 
+### 393 (m) Conducting user research
+ 
+As a user researcher I need to know how I should conduct user research with people with disabilities so that the sessions are successful
+ 
+#### Acceptance criteria
+- Guidance on communicating with participants and making the research run smoothly on the day
+- Guidance should cover all etiquette and communication for all major disabilities
+- [?? delete? - LM] - ensuring research deliverables is accessible and shareable
+ 
+### 392 (l) Planning user research
+ 
+As a user researcher I want to ensure that I plan my research activities throughout the product lifecycle so that I can embed user research for people with disabilities at the appropriate stage
+ 
+#### Acceptance criteria
+ 
+Guidance on:
+ 
+ - building in research with people with disabilities from the start (for early prototypes what kinds of disabilities you can test with, using personas in the absence of participants)
+ - using alternative methodologies (linking to existing user research content)
+ - asking participants about their access needs for the sessions
+ - creating accessible research materials (use plain English)
+ - setting up assistive technologies for the research sessions
+ - proportion of participants in your research who should have access needs
+ - guidance on choosing an appropriate location
