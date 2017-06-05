@@ -26,8 +26,8 @@
 * manage keyboard focus when required
 * write helpful text descriptions for images
 
-## Providing alternative approaches when required
-* If something can't be made fully accessible, provide a fully accessible alternative (e.g interactive maps and interactive data visualisations)
+## Design alternative approaches when required
+* If something can't be made fully accessible, provide an accessible alternative if possible (e.g interactive maps and interactive data visualisations)
 
 ## Ensure alternative formats and ways to communicate are available
 * have a process in place that allows you to quickly provide alternative formats of published content - large print, audio, braille, easy read, BSL
