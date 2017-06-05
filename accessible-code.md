@@ -165,6 +165,18 @@ Take care of changing order of content using css - could result in issues for ke
 * How to verify if you have an AT support issues (isolate problem in a test case, test it with a combination of AT and browsers, ask the community to discuss/validate).
 * How to report issues - browsers and ATs
 
+### Features
+* Forms
+* Tables
+
+### Leonie's suggestions
+* Accessibility mechanics (DOM, acc tree, platform acc APIs etc.).
+* Native HTML (semantics, keyboard focus/interaction etc.).
+* CSS (before/after, Flexbox, keyboard disconnect etc.).
+* Keyboard intercept chain (virtual buffers, keyboard chain in Win/Mac etc.).
+* Polyfilling accessibility (divs/spans, ARIA, JavaScript etc.).
+* Common design patterns on Gov.uk (example design patterns walkthrough/problem solving/code fixing etc.).
+
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
 * Images have alternative text (so if you can't see the image you can still read the text).
