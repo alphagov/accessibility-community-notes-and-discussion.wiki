@@ -1,4 +1,4 @@
-## Notes
+## General resources
 
 ### Books
 * [A web for everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/)
@@ -39,3 +39,6 @@
 * [Access IQ: Professional Resources](http://www.accessiq.org/professional-resources)
 * [Professional Certificate in Web Accessibility](http://www.unisa.edu.au/education-arts-and-social-sciences/communication-international-studies-and-languages/pcwa/)
 * [IAAP Webinar Series](http://www.accessibilityassociation.org/content.asp?contentid=161)
+
+## Specific Resources
+* [Microsoft: Introduction to Disability and Accessibility (audio described version)](https://www.youtube.com/watch?v=Kl4CT4DaypM)
