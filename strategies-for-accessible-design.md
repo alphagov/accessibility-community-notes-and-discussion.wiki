@@ -31,8 +31,8 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
 ## complementary design providing alternative approaches for contradictory accessibility requirements of users
 * For interactive maps also provide the ability to search for a location using a search box and getting text based results rather than relying purely on a visual interface
 * For interactive data visualisations also provide access to the raw data
-* for services that utilise a phone / call centre ensure that there an alternative way to communicate such as email/SMS and BSL video relay
-* for services that send out printed material ensure users can request an alternative format (large print, audio, braille, BSL) and that staff understand these will be sent out free of charge, and that a process is in place to that this happens quickly
+* for services that utilise a phone / call centre ensure that there are alternative ways to communicate such as email/SMS and BSL video relay
+* for services that send out printed material ensure users can request an alternative format (large print, audio, braille, BSL) and that staff understand these will be sent out free of charge, and that a process is in place so that this happens quickly
 
 ## Design with a view to connect seamlessly to assistive technology
 * markup content with semantic HTML
