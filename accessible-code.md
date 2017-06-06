@@ -18,6 +18,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * It's easy to accidentally introduce barriers in your HTML, CSS, JS and WAI-ARIA
 * Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
 * An understanding of the Accessibility API and accessible names etc
+* What to consider when creating dynamic interfaces - expandable content, alerts, dynamic content
 * Common barriers/issues/gotchas
 * There are lots of free tools to help you test - including free assistive tech
 * How to test and what to look out for
