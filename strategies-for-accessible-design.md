@@ -26,6 +26,7 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
   * change colours
   * increase font size
   * change font
+* consider providing a mechanism for users to listen to web content (e.g [ReadSpeaker](http://www.readspeaker.com/))
 
 ## Design with a view to connect seamlessly to assistive technology
 
