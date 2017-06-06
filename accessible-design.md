@@ -30,7 +30,7 @@ This is a work in progress - there is more to add!
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
 
-### Strategies for Accessible Design
+### [Strategies for Accessible Design](https://github.com/alphagov/accessibility-guidance/wiki/strategies-for-accessible-design)
 There are four main strategies for Accessible Design:
 
 * design for most users without modifications,
