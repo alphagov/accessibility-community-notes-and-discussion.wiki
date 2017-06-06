@@ -1,3 +1,15 @@
+
+Accessible Design is focused on principles of extending standard design to people with some type of performance limitation to maximise the number of potential users who can readily use a product or service.
+
+There are four main strategies for Accessible Design:
+
+* design for most users without modifications
+* design for easy adaptation to different users
+* complementary design providing alternative approaches for contradictory accessibility requirements of users
+* design with a view to connect seamlessly to assistive technology
+
+http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement
+
 ## Design for most users without modifications
 * design with good colour contrast
 * write content that is easy to read
@@ -26,11 +38,8 @@
 * manage keyboard focus when required
 * write helpful text descriptions for images
 
-## Design alternative approaches when required
-* If something can't be made fully accessible, provide an accessible alternative if possible (e.g interactive maps and interactive data visualisations)
-
-## Ensure alternative formats and ways to communicate are available
-* have a process in place that allows you to quickly provide alternative formats of published content - large print, audio, braille, easy read, BSL
-* if a phone line is provided, is there an alternative way to communicate such as email/SMS and BSL video relay
-
-
+## complementary design providing alternative approaches for contradictory accessibility requirements of users
+* For interactive maps also provide the ability to search for a location using a search box and getting text based results rather than relying purely on a visual interface
+* For interactive data visualisations also provide access to the raw data
+* for services that utilise a phone / call centre ensure that there an alternative way to communicate such as email/SMS and BSL video relay
+* for services that send out printed material ensure users can request an alternative format (large print, audio, braille, BSL) and that staff understand these will be sent out free of charge, and that a process is in place to that this happens quickly
