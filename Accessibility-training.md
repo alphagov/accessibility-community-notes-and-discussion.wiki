@@ -18,13 +18,13 @@
 * [[Providing alternative formats|]]
 
 ## Designing accessible services and interfaces
-* [[Layers of accessible design|layers-of-accessible-design]]
+* [[Inclusive design|]]
+* [[Strategies for accessible design|strategies-for-accessible-design]]
 * [[Designing for legibility and understandability|]]
 * [[Using colour|]]
 * [[Designing accessible charts|]]
 * [[Designing accessible maps|]]
 * [[Accessibile interactions|]]
-* [[Inclusive service design|]]
 
 ## Writing accessible frontend code
 * [[Utilising progressive enhancement for accessibility|]]
