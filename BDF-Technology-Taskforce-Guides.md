@@ -7,7 +7,7 @@
 ## How technology can liberate
 ### Case studies
 * [Sky builds accessible design into its products and services](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Sky_Case%20Study_Final.pdf)
-* [Improving the customer experience: ODEON prioritise access and inclusion for disabled customers](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Odeon%20Case%20Study_Improving%20the%20customer%20experience.pdf)
+* [ODEON prioritise access and inclusion for disabled customers](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Odeon%20Case%20Study_Improving%20the%20customer%20experience.pdf)
 * [Barclays become first bank to launch SignVideo service in branches](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Case%20Study%20-%20Barclays%20launch%20SignVideo%20in%20branches.pdf)
 
 ### Best practice guides
