@@ -7,8 +7,10 @@
 * [Assistive Technology Catalogues](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Assistive%20Technology%20Catalogue%20v1.1.docx)
 * [Customer consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20customer%20consultation%20methods%20v1%200.docx)
 * [Staff consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20staff%20consultation%20methods%20V1.docx)
+* [Tips and Tricks for Accessibility Practitioners ](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Tips%20and%20Tricks%20v7.0.docx)
 
 ## Forms
+* [Reasonable Adjustment request form](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/BDF%20reasonable-adjustment-form.doc)
 
 ## Case Studies
 * [Lloyds Banking Group Workplace Adjustments case study](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Lloyds%20Workplace%20Adjustment%20Case%20Study%20(final)%20March%202015.docx)
