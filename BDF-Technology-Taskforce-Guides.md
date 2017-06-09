@@ -35,8 +35,8 @@
 
 ### Case studies
 * [Lloyds Banking Group Workplace Adjustments case study](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Lloyds%20Workplace%20Adjustment%20Case%20Study%20(final)%20March%202015.docx)
-* [MatchWare case study](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/MatchWare%20Lloyds%20Banking%20Group%20case%20study%20BBE%20FINAL.docx)
-* [Shell global Workplace Accessibility capability case study](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Case%20study%20Shell%20F2.docx)
+* [MatchWare case study: How an employee with Autism Spectrum Disorder benefits at work using MindView mind-mapping software](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/MatchWare%20Lloyds%20Banking%20Group%20case%20study%20BBE%20FINAL.docx)
+* [Shell introduces global Workplace Accessibility capability](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Case%20study%20Shell%20F2.docx)
 
 ## Disability know-how
 
