@@ -17,7 +17,12 @@
 ## Consultation
 
 ### Best practice guides
-* [insert: ](insert)
+* [Customer consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20customer%20consultation%20methods%20v1%200.docx)
+* [Staff consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20staff%20consultation%20methods%20V1.docx)
+
+### Personas
+* [Barclays Diverse Personas Issue 1](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Accessibility%20Personas%20Issue%201%20_Online_opt.pdf)
+* [Barclays Diverse Personas Issue 2](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Diverse%20Personas%20Issue2_Online_opt.pdf)
 
 
 ## Personalisation of technology
@@ -26,43 +31,43 @@
 
 ## Reasonable adjustment
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
 
 ## Disability know-how
 
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
 
 ## Accessibility Maturity Model
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
 
 ## ICT development lifecycle
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
 
 ## Procurement and supply partners
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
 
 ## Continuous improvement
 ### Case studies
-* [insert: ](insert)
+* [insert](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [insert](insert)
