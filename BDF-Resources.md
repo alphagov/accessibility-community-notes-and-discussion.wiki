@@ -17,7 +17,7 @@
 *[Quick web accessibility checklist](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Quick%20Web%20Accessibility%20Checklist%20v2%200c.doc)
 * [IT Accessibility and IT Security](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20IT%20Accessibility%20and%20IT%20Security%20v0.3.docx)
 * [Creating accessible PDFs](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Creating%20Accessible%20PDF%20files%20v1.0%20(1).docx)
-*[A brief guide to making documents accessible](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20A%20brief%20guide%20to%20making%20documents%20accessible%20v1.0....%20(1).docx)
+* [A brief guide to making documents accessible](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20A%20brief%20guide%20to%20making%20documents%20accessible%20v1.0....%20(1).docx)
 * [A guide to making documents in Microsoft Office accessible](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Making%20Microsoft%20Office%20documents%20accessible%20v1.0....%20(1).docx)
 * [Tips and Tricks for Accessibility Practitioners](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Tips%20and%20Tricks%20v7.0.docx)
 * [How to use the Accessibility Maturity Model](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20How%20to%20use%20the%20AMM%20v1.2.docx)
@@ -27,7 +27,6 @@
 * [Technology Taskforce Procurement Protocol](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Procurement%20protocol%20final%20Oct%202012%20(1).docx)
 * [Accessible e-learning](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Accessible%20e-learning%20v1.0%20(1).docx)
 * [Request for Proposal (RFP)](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20Practice%20Guide%20%E2%80%93%20Request%20for%20Proposal%20(RFP).docx)
-
 
 ## Forms
 * [Reasonable Adjustment request form](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/BDF%20reasonable-adjustment-form.doc)
