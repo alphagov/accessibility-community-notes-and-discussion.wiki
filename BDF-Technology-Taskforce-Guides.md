@@ -17,7 +17,7 @@
 ## Consultation
 
 ### Best practice guides
-* [Tips and Tricks for Accessibility Practitioners ](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Tips%20and%20Tricks%20v7.0.docx)
+* [insert: ](insert)
 
 
 ## Personalisation of technology
@@ -25,7 +25,7 @@
 * [insert: ](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [Tips and Tricks for Accessibility Practitioners ](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Tips%20and%20Tricks%20v7.0.docx)
 
 ## Reasonable adjustment
 ### Case studies
