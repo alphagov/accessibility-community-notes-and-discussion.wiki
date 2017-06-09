@@ -14,7 +14,7 @@
 * [Creating an IT policy on accessibility](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Guidance%20for%20Creating%20an%20IT%20Policy%20on%20Accessibility%201.0.docx)
 * [Technology Taskforce quick wins catalogue](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Technology%20Taskforce%20Quick%20Wins%20Catalogue%202013.doc)
 * [Top 10 accessibility tips in Word](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Top%2010%20Tips%20Word.doc)
-*[Quick web accessibility checklist](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Quick%20Web%20Accessibility%20Checklist%20v2%200c.doc)
+* [Quick web accessibility checklist](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Quick%20Web%20Accessibility%20Checklist%20v2%200c.doc)
 * [IT Accessibility and IT Security](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20IT%20Accessibility%20and%20IT%20Security%20v0.3.docx)
 * [Creating accessible PDFs](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Creating%20Accessible%20PDF%20files%20v1.0%20(1).docx)
 * [A brief guide to making documents accessible](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20A%20brief%20guide%20to%20making%20documents%20accessible%20v1.0....%20(1).docx)
