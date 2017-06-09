@@ -14,6 +14,7 @@
 * [Accessibility training for IT professionals](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Accessibility%20training%20for%20IT%20professionals%20-%20building%20empathy%20through%20problem%20solving%20v1.0%20(1).docx)
 * [Assistive Technology Catalogues](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Assistive%20Technology%20Catalogue%20v1.1.docx)
 
+## Consultation
 ### Case studies
 * [insert: ](insert)
 
