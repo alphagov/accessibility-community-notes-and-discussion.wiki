@@ -15,11 +15,9 @@
 * [Assistive Technology Catalogues](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Assistive%20Technology%20Catalogue%20v1.1.docx)
 
 ## Consultation
-### Case studies
-* [insert: ](insert)
 
 ### Best practice guides
-* [insert: ](insert)
+* [Tips and Tricks for Accessibility Practitioners ](http://app.pelorous.com/media_manager/public/86/Resources/Best%20practice%20guide%20-%20Tips%20and%20Tricks%20v7.0.docx)
 
 
 ## Personalisation of technology
