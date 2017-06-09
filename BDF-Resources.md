@@ -37,6 +37,8 @@
 * [MatchWare case study: How an employee with Autism Spectrum Disorder benefits at work using MindView mind-mapping software](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/MatchWare%20Lloyds%20Banking%20Group%20case%20study%20BBE%20FINAL.docx)
 * [Shell introduces global Workplace Accessibility capability](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Case%20study%20Shell%20F2.docx)
 * [Case study on embedding accessibility into Barclays' mobile banking app](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Case%20study%20-%20Embeding%20Accessibility%20into%20Barclays%20mobile%20banking%20app%20v%201.0.docx)
+* [Barclays introduce beacon technology for disabled customers](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Barclays_Beacons_Case_Study_V3_GF.pdf)
+* [CGI implements live captioning service for nationwide company teleconference](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/CGI%20Case%20Study%20Final.pdf)
 
 ## Personas
 * [Barclays Diverse Personas Issue 1](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Accessibility%20Personas%20Issue%201%20_Online_opt.pdf)
