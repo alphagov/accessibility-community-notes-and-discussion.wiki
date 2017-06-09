@@ -8,7 +8,7 @@
 * [Customer consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20customer%20consultation%20methods%20v1%200.docx)
 * [Staff consultation methods](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Best%20practice%20guide%20-%20staff%20consultation%20methods%20V1.docx)
 
-# Forms
+## Forms
 
 ## Case Studies
 * [Lloyds Banking Group Workplace Adjustments case study](https://members.businessdisabilityforum.org.uk/media_manager/public/86/Resources/Lloyds%20Workplace%20Adjustment%20Case%20Study%20(final)%20March%202015.docx)
