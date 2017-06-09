@@ -53,6 +53,14 @@ benefit from hearing aids
 * Disabled adults are twice as likely to have no formal qualifications as non-disabled adults, 26 per cent and 12 per cent respectively - ONS measuring national wellbeing – education and skills 2012
 * 47 per cent of disabled people currently work compared to 77 per cent of non disabled people - Labour Force Survey 2010 Q4
 
+### Misc
+
+"In 2017, almost 1 in 10 adults had never used the internet"
+"Of the 0.9 million adults who had last used the internet over 3 months ago, 0.5 million were disabled."
+https://www.ons.gov.uk/businessindustryandtrade/itandinternetindustry/datasets/internetusers
+
+
+
 ## Resources
 * [GOV.UK: Disability facts and figures](https://www.gov.uk/government/publications/disability-facts-and-figures/disability-facts-and-figures)
 * [Papworth Trust: Disability in the United Kingdom 2013 Facts](http://www.papworthtrust.org.uk/sites/default/files/Facts%20and%20Figures%202013%20web.pdf) < this has LOTS (266) of stats!
