@@ -35,7 +35,7 @@ As well as being familiar with general accessibility concepts - disability, assi
 ### At GDS we could/should:
 * make it easier for user researchers to find participants
   * curated list of recruitment agencies
-  * GOV.UK panel
+  * [GOV.UK panel](https://userresearch.blog.gov.uk/2017/03/27/launching-a-user-research-panel-for-gov-uk/)
   * Civil Service Disability Network
   * [Even Break](http://www.evenbreak.co.uk/) - database of 15,000 disabled people in the UK looking for work
   * [Open Inclusion Panel](http://openinclusion.com/join-our-community/) - Panel of 360 disabled people across the UK
