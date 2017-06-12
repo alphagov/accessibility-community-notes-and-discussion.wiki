@@ -37,7 +37,8 @@ As well as being familiar with general accessibility concepts - disability, assi
   * curated list of recruitment agencies
   * GOV.UK panel
   * Civil Service Disability Network
-  * Even Break
+  * [Even Break](http://www.evenbreak.co.uk/) - database of 15,000 disabled people in the UK looking for work
+  * [Open Inclusion Panel](http://openinclusion.com/join-our-community/) - Panel of 360 disabled people across the UK
   * form a relationship with disability organisations - RNIB etc
 * encourage more user research to share experiences at User Research events (Polly, Rob)
 * invite user researchers from other departments to share experiences (Home office, HMRC, DPW)
