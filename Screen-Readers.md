@@ -19,6 +19,7 @@ Provide users with a way to navigate and understand the content on a page
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
 
 ### NVDA
+* [Screen Reader Basics: NVDA -- A11ycasts #09](https://www.youtube.com/watch?v=Jao3s_CwdRU)
 * [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
 * [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows)
 * [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
