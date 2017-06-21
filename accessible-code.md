@@ -611,7 +611,16 @@ When completion of a form causes a legal commitment, triggers a financial transa
 * [IBM Va11yS: Verified Accessibility Samples](https://ibma.github.io/Va11yS/)
 * [ARIA Examples](http://heydonworks.com/practical_aria_examples/)
 * [Accessible jQuery plugins](https://a11y.nicolas-hoffmann.net/)
-* [W3C: Using ARIA](https://w3c.github.io/using-aria/)
-* [W3C: ARIA in HTML](https://w3c.github.io/html-aria/)
 * [The ARIA Role Matrices](http://whatsock.com/training/matrices/)
 * [NDA: Developer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Developer-s-introduction-and-index/)
+* [WHATSOCK: The Accessibility Tree Guide](http://whatsock.com/training/)
+* [WHATSOCK: AccDC Bootstrap](http://whatsock.com/bootstrap/)
+
+### W3C
+* [Using ARIA](https://w3c.github.io/using-aria/)
+* [ARIA in HTML](https://w3c.github.io/html-aria/)
+* [Accessible Name and Description: Computation and API Mappings 1.1](https://www.w3.org/TR/accname-aam-1.1/)
+* [Accessible Rich Internet Applications (WAI-ARIA) 1.1](https://www.w3.org/TR/wai-aria-1.1/)
+* [WAI-ARIA Authoring Practices 1.1](https://www.w3.org/TR/wai-aria-practices-1.1/)
+* [Core Accessibility API Mappings 1.1](http://w3c.github.io/aria/core-aam/core-aam.html)
+* [HTML Accessibility API Mappings 1.0](https://w3c.github.io/html-aam/)
