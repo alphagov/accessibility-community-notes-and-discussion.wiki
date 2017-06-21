@@ -26,6 +26,7 @@ Provide users with a way to navigate and understand the content on a page
 * [bocoup: Using NVDA Screen Reader on Windows](https://bocoup.com/blog/using-nvda-screen-reader-on-windows)
 
 ### VoiceOver
+* [Screen Reader Basics: VoiceOver -- A11ycasts #07](https://www.youtube.com/watch?v=5R-6WvAihms)
 * [Apple: VoiceOver commands and gestures](https://www.apple.com/voiceover/info/guide/_1131.html)
 * [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)](https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility)
 * [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
