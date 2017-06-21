@@ -19,6 +19,11 @@ An accessible product or service is one which can be used by all its intended us
 
 http://universaldesign.ie/technology-ict/universal-design-for-ict/introduction-to-accessibility/introduction-to-accessibility.html
 
+### International Association of Accessibility Professionals (IAAP)
+
+Accessibility is about providing access to information for everyone, regardless of age or ability, so that each individual can realize their full potential.
+
+http://www.accessibilityassociation.org/content.asp?contentid=1
 
 ### Lars Ballieu Christensen 
 
