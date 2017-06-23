@@ -80,6 +80,7 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Captcha|captcha]]
 * [[Office documents|office-documents]]
 * [[PDF|pdf]]
+* [[Easy Read|easy-read]]
 * [[Tables|tables]]
 * [[Colour|colour]]
 * [[Video|Video]]
