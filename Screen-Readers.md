@@ -14,6 +14,7 @@ Provide users with a way to navigate and understand the content on a page
 * [WebAIM: Testing with Screen Readers](http://webaim.org/articles/screenreader_testing/)
 * [Understanding screen reader interaction modes](http://tink.uk/understanding-screen-reader-interaction-modes/)
 * [Screen reader reliability](https://www.powermapper.com/tests/screen-readers/)
+* [Powermapper - WAI-ARIA: Screen reader compatibility](https://www.powermapper.com/tests/screen-readers/aria/)
 
 ### JAWS
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
