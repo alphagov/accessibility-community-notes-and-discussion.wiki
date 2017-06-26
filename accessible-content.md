@@ -216,6 +216,11 @@ When content is displayed in a language that is different from the primary langu
 * [Vocabulary Development (PDF) ](https://www.superduperinc.com/handouts/pdf/149_vocabularydevelopment.pdf)
 * [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
 
+### Blog Posts
+* [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
+* [Using contractions could be making your writing inaccessible](https://medium.com/@joanne.schofield/using-contractions-could-be-making-your-writing-inaccessible-4034bb3cd76a)
+* [How to create content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)
+
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
 * [Hemingway App](http://www.hemingwayapp.com/)
