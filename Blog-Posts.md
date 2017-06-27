@@ -1,17 +1,5 @@
 ## Accessibility Blog
 
-### Accessibility team projects
-#### Assistive Technology Survey
-* [Take the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/05/16/take-the-gov-uk-2016-assistive-technology-survey/)
-* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
-
-#### Accessibility Testing Tool Audit
-* [What we found when we tested tools on the world’s least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
-
-#### Discovery
-* [Tell us the challenges you face in delivering accessible services](https://accessibility.blog.gov.uk/2016/06/22/tell-us-the-challenges-you-face-in-delivering-accessible-services/)
-* [How to make accessibility easier for service teams](https://accessibility.blog.gov.uk/2016/12/02/how-to-make-accessibility-easier-for-service-teams/)
-
 ### Understanding accessibility
 * [What we mean when we talk about accessibility](https://accessibility.blog.gov.uk/2016/05/16/what-we-mean-when-we-talk-about-accessibility-2/)
 * [Consider the range of people that will use your product or service](https://accessibility.blog.gov.uk/2016/05/16/consider-the-range-of-people-that-will-use-your-product-or-service/)
@@ -46,6 +34,18 @@
 ### User Research
 * [Experiencing digital accessibility first-hand](https://accessibility.blog.gov.uk/2016/05/18/experiencing-digital-accessibility-first-hand/)
 * [Research with blind users on mobile devices](https://accessibility.blog.gov.uk/2016/06/09/research-with-blind-users-on-mobile-devices/)
+
+### Accessibility team projects
+#### Assistive Technology Survey
+* [Take the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/05/16/take-the-gov-uk-2016-assistive-technology-survey/)
+* [Results of the 2016 GOV.UK assistive technology survey](https://accessibility.blog.gov.uk/2016/11/01/results-of-the-2016-gov-uk-assistive-technology-survey/)
+
+#### Accessibility Testing Tool Audit
+* [What we found when we tested tools on the world’s least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
+
+#### Discovery
+* [Tell us the challenges you face in delivering accessible services](https://accessibility.blog.gov.uk/2016/06/22/tell-us-the-challenges-you-face-in-delivering-accessible-services/)
+* [How to make accessibility easier for service teams](https://accessibility.blog.gov.uk/2016/12/02/how-to-make-accessibility-easier-for-service-teams/)
 
 ## GDS Blog
 * [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
