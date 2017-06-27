@@ -6,6 +6,9 @@
 * [Using HTML publications on GOV.UK - part 1](https://insidegovuk.blog.gov.uk/2015/02/03/using-html-publications-on-gov-uk-part-1/)
 * [Improving how we use HTML publications - part 2](https://insidegovuk.blog.gov.uk/2015/02/03/improving-how-we-use-html-publications-part-2/)
 * [EN 301 549: 10. Non-web documents](http://mandate376.standards.eu/standard/technical-requirements/#10)
+* [Adobe Continues to Improve on Making PDFs Accessible](https://blogs.adobe.com/documentcloud/adobe-continues-to-improve-on-making-pdfs-accessible/)
+* []()
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
+* [EIII: Check the Accessibility of a PDF Document](http://checkers.eiii.eu/en/pdfcheck/)
