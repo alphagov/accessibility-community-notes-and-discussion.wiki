@@ -12,7 +12,7 @@
 ## GDS Blog
 * [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
 
-### GDS Engagement
+## GDS Engagement
 * [How to make blog posts accessible](https://gdsengagement.blog.gov.uk/2016/11/28/how-to-make-blog-posts-accessible/)
 
 ## Medium
