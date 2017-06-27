@@ -25,13 +25,13 @@
 * [Accessibility Summit](http://environmentsforhumans.com/2016/accessibility-summit)
 
 ### Online tutorial/training (free)
-* [Teach Access Tutorial](https://teachaccess.github.io/tutorial/)
 * [Future Learn: Digital Accessibility - Enabling Participation in the Information Society](https://www.futurelearn.com/courses/digital-accessibility/)
-* [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
+* [Teach Access Tutorial](https://teachaccess.github.io/tutorial/)
 * [Google: Web fundamentals - Accessibility](https://developers.google.com/web/fundamentals/accessibility/)
 * [Professional Web Accessibility Auditing Made Easy](https://learn.canvas.net/courses/1169)
 
 #### Videos and screen casts
+* [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
 * [egghead.io: Start Building Accessible Web Applications Today](https://egghead.io/courses/start-building-accessible-web-applications-today)
 * [A11ycasts with Rob Dodson](https://www.youtube.com/playlist?list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g)
 
