@@ -15,9 +15,12 @@ Provide users with a way to navigate and understand the content on a page
 * [Understanding screen reader interaction modes](http://tink.uk/understanding-screen-reader-interaction-modes/)
 * [Screen reader reliability](https://www.powermapper.com/tests/screen-readers/)
 * [Powermapper - WAI-ARIA: Screen reader compatibility](https://www.powermapper.com/tests/screen-readers/aria/)
+* [BBC: Screen reader testing guidelines v2.0](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/screenreader.shtml)
+* [BBC News: Accessibility and Supported Assistive Technology](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-supported-assistive-technology)
 
 ### JAWS
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
+* [BBC News: Accessibility and Testing with Jaws](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-jaws)
 
 ### NVDA
 * [Screen Reader Basics: NVDA -- A11ycasts #09](https://www.youtube.com/watch?v=Jao3s_CwdRU)
@@ -25,6 +28,7 @@ Provide users with a way to navigate and understand the content on a page
 * [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows)
 * [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
 * [bocoup: Using NVDA Screen Reader on Windows](https://bocoup.com/blog/using-nvda-screen-reader-on-windows)
+* [BBC News: Accessibility and Testing with NVDA](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-nvda)
 
 ### VoiceOver
 * [Screen Reader Basics: VoiceOver -- A11ycasts #07](https://www.youtube.com/watch?v=5R-6WvAihms)
@@ -35,3 +39,8 @@ Provide users with a way to navigate and understand the content on a page
 * [bocoup: Getting Started with VoiceOver & Accessibility](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 * [iOS & VoiceOver Mobile Accessibility Cheat Sheet](http://pauljadam.com/demos/iosvocheatsheet.html)
 * [Using VoiceOver in QA accessibility testing on iOS](http://interaccess.ie/qa-accessibility-testing-on-ios/)
+* [BBC News: Accessibility and Testing with VoiceOver iOS (iPhone/iPad)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-ios)
+* [BBC News: Accessibility and Testing with VoiceOver OS (Mac)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-os)
+
+### TalkBack
+* [BBC News: Accessibility and Testing with TalkBack](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-talkback)
