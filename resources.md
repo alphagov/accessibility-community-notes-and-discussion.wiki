@@ -42,3 +42,6 @@
 
 ## Specific Resources
 * [Microsoft: Introduction to Disability and Accessibility (audio described version)](https://www.youtube.com/watch?v=Kl4CT4DaypM)
+
+## Other collections of resources
+* [Mike Gifford - Accessibility Courses](https://github.com/mgifford/a11y-courses)
