@@ -29,6 +29,7 @@
 * [Future Learn: Digital Accessibility - Enabling Participation in the Information Society](https://www.futurelearn.com/courses/digital-accessibility/)
 * [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
 * [Google: Web fundamentals - Accessibility](https://developers.google.com/web/fundamentals/accessibility/)
+* [Professional Web Accessibility Auditing Made Easy](https://learn.canvas.net/courses/1169)
 
 #### Videos and screen casts
 * [egghead.io: Start Building Accessible Web Applications Today](https://egghead.io/courses/start-building-accessible-web-applications-today)
