@@ -58,6 +58,3 @@
 
 ## Other recommended blog posts
 * [Accessibility according to actual people with disabilities](https://axesslab.com/accessibility-according-to-pwd/)
-* [The veil of ignorance](http://mrmrs.io/writing/2016/03/23/the-veil-of-ignorance/)
-
- 
