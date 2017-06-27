@@ -7,7 +7,8 @@
 * [Improving how we use HTML publications - part 2](https://insidegovuk.blog.gov.uk/2015/02/03/improving-how-we-use-html-publications-part-2/)
 * [EN 301 549: 10. Non-web documents](http://mandate376.standards.eu/standard/technical-requirements/#10)
 * [Adobe Continues to Improve on Making PDFs Accessible](https://blogs.adobe.com/documentcloud/adobe-continues-to-improve-on-making-pdfs-accessible/)
-* []()
+* [WebAIM: PDF Accessibility](http://webaim.org/techniques/acrobat/)
+* [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/Create-accessible-PDFs-064625E0-56EA-4E16-AD71-3AA33BB4B7ED)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
