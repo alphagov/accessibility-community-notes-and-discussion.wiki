@@ -9,6 +9,9 @@
 ### Design
 * [Dos and don'ts on designing for accessibility](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 
+### User Research
+* [Experiencing digital accessibility first-hand](https://accessibility.blog.gov.uk/2016/05/18/experiencing-digital-accessibility-first-hand/)
+
 ## GDS Blog
 * [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
 
