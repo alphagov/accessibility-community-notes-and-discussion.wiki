@@ -1,10 +1,9 @@
 Screen readers are software programs that allow blind or visually impaired users to read the text that is displayed on the computer screen with a speech synthesizer or braille display. A screen reader is the interface between the computer's operating system, its applications, and the user.
 
-A screen reader convert text to audio
-
-Announces what HTML elements have been used to markup the content
-
-Provide users with a way to navigate and understand the content on a page
+A screen reader:
+* converts text to audio
+* announces what HTML elements have been used to markup the content
+* provide users with a way to navigate and understand the content on a page
 
 ## Resources
 * [Introduction to Screen Readers (VIDEO)](https://www.youtube.com/watch?v=hq5FNvyWGF4&list=PLuh-XJvxFVuLHKARuPWKxdyGwgb15r1G3)
