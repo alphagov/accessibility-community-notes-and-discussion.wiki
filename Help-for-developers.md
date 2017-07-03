@@ -1,4 +1,5 @@
-As a developer i want to know:
+As a developer, the following would be useful to know
+
 ## What part do I play in making a website accessible?
 * insert
 * insert
