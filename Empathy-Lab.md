@@ -7,6 +7,13 @@ Inspired by Facebook we are building an empathy lab at GDS
 
 https://www.facebook.com/accessibility/photos/a.544973158879747.1073741825.443376095706121/966310600079332/?type=1&theater
 
+"The Facebook Empathy Lab - it's not for research and testing per se. It's meant to give all Facebook employees an idea of what it's like to use the social network through Voiceover or short keys or closed captioning or high-contrast interfaces.
+
+It's essentially a row of laptops and phones. With one device, you can only drive Facebook with your voice. With another, you can only use keyboard shortcuts—not mice. And a long row of phones show what it's like to use Facebook in places where screens are small and network bandwidth is smaller.
+
+The hope is that the company's engineers will keep both physical disabilities and technical restrictions in mind when building something new"
+
+[Source: Meet the team that makes it possible for the blind to use Facebook](https://www.wired.com/2015/02/meet-team-makes-possible-blind-use-facebook/)
 
  
 
