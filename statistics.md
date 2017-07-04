@@ -16,6 +16,9 @@
 * 4.2 million people aged 65+ have never used the internet.
 * 2.8 million people aged 75+ who have never used the internet
 
+The study surveyed 4,004 disabled people aged over 15, in particular those with learning disabilities, multiple impairments, mobility issues, vision problems, and impaired hearing. It found that just 65% have internet access - significantly lower than the 88% figure for non-disabled internet users.
+https://www.broadbandchoices.co.uk/news/broadband/disabled-people-less-likely-to-have-internet-access-00748
+
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
 * In the UK, there are almost 2 million people living with sight loss. Of these, around 360,000 are registered as blind or partially sighted. - [NHS](http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx)
