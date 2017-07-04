@@ -18,6 +18,8 @@
 
 The study surveyed 4,004 disabled people aged over 15, in particular those with learning disabilities, multiple impairments, mobility issues, vision problems, and impaired hearing. It found that just 65% have internet access - significantly lower than the 88% figure for non-disabled internet users.
 https://www.broadbandchoices.co.uk/news/broadband/disabled-people-less-likely-to-have-internet-access-00748
+> [Disabled consumers’ ownership of communications services ](https://www.ofcom.org.uk/__data/assets/pdf_file/0031/67954/disabled_consumers_report.pdf)
+
 
 ### Vision
 * There are 1.86 million people in the UK with sight loss - RNIB Sight Loss UK 2012 report
