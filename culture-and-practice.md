@@ -9,4 +9,5 @@
 * [Championing Accessibility at the Guardian](https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian?CMP=share_btn_tw)
 * [FT: The case for accessibility](http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/)
 * [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
+* [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 
