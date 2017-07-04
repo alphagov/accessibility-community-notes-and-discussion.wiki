@@ -19,6 +19,13 @@ An accessible product or service is one which can be used by all its intended us
 
 http://universaldesign.ie/technology-ict/universal-design-for-ict/introduction-to-accessibility/introduction-to-accessibility.html
 
+### Just Ask: Integrating Accessibility Throughout Design
+
+Accessibility basically means that people with disabilities can use a product. More specifically, accessibility is making user interfaces perceivable, operable, and understandable for people with a wide range of abilities. It encompasses all disabilities, or functional limitations, including visual, auditory, physical, speech, cognitive, and neurological disabilities. This includes temporary conditions, such as when you break your arm, or lose your glasses.
+
+http://uiaccess.com/accessucd/background.html
+
+
 ### International Association of Accessibility Professionals (IAAP)
 
 Accessibility is about providing access to information for everyone, regardless of age or ability, so that each individual can realize their full potential.
