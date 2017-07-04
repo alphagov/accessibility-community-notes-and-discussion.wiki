@@ -601,6 +601,7 @@ When completion of a form causes a legal commitment, triggers a financial transa
 * [WebAIR: Web Accessibility Information Resource](https://www.cs.york.ac.uk/hci/webair/index.htm)
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
 * [Writing HTML with accessibility in mind](https://medium.com/@matuzo/writing-html-with-accessibility-in-mind-a62026493412#.klmu8kg4r)
+* [Writing JavaScript with accessibility in mind](https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9)
 * [HTML Best Practices](http://html.cita.illinois.edu/)
 * [html5accessibility.com/tests/](http://www.html5accessibility.com/tests/)
 * [html5accessibility.com/tests/roles-land](http://www.html5accessibility.com/tests/roles-land.html)
