@@ -19,6 +19,7 @@
 * [[BDF Resources]]
 * [[Blog Posts]]
 * [[Help for developers]]
+* [[Empathy Lab]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
