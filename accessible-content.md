@@ -194,6 +194,7 @@ When content is displayed in a language that is different from the primary langu
 * [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
 
 ## Other useful resources
+* [MailChimp: Writing for Accessibility](http://styleguide.mailchimp.com/writing-for-accessibility/)
 * [W3C: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [How to write accessible content](https://knowhownonprofit.org/how-to/how-to-write-accessible-web-content)
 * [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
