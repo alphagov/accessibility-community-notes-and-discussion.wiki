@@ -5,7 +5,7 @@ Inspired by Facebook we are building an empathy lab at GDS
 ![The empathy lab has posters with stats of AT usage](http://i1-news.softpedia-static.com/images/news2/Facebook-s-Empathy-Lab-Makes-Things-Easier-for-Disabled-Users-477420-2.jpg)
 [Source: ​Facebook’s Empathy Lab Makes Things Easier for Disabled Users](http://news.softpedia.com/news/Facebook-s-Empathy-Lab-Makes-Things-Easier-for-Disabled-Users-477420.shtml)
 
-![https://s.aolcdn.com/hss/storage/midas/9b5b7675fdba1ef4e4c7584259b63490/204074894/fbaccess04.jpg](insert)
+![https://s.aolcdn.com/hss/storage/midas/9b5b7675fdba1ef4e4c7584259b63490/204074894/fbaccess04.jpg](Each device on the empathy lab has facebook preloaded)
 [Source: Behind Facebook's efforts to make its site accessible to all](https://www.engadget.com/2016/07/13/behind-facebooks-efforts-to-make-its-site-accessible-to-all/)
 
 "We are excited to introduce a new Empathy Lab in our main engineering building showcasing Social Good initiatives at Facebook. The lab helps employees and visitors experience how people with varied abilities, living in different parts of the world, facing unique life experiences might interact with Facebook."
