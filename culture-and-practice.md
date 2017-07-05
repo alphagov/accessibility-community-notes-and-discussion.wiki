@@ -19,6 +19,7 @@
 * [Dropbox: Creating a culture of accessibility](https://blogs.dropbox.com/tech/2017/04/creating-a-culture-of-accessibility/)
 * [Slack: Designing Slack for everyone](https://slackhq.com/designing-slack-for-everyone-456002920bf2)
 * [Expedia: Expedia’s commitment to make travel accessible](https://viewfinder.expedia.com/features/expedias-commitment-make-travel-accessible/)
+* [Google: Accessibility Initiatives and Research](https://www.google.co.uk/accessibility/initiatives-research.html)
 
 
 
