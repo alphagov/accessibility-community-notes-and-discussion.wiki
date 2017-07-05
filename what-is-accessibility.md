@@ -98,6 +98,12 @@ Accessible websites prioritise clear content, structure and ease of navigation o
 
 https://www.salford.gov.uk/help/accessibility-statement/
 
+## Ontario Institute of Governance
+Accessibility is about an attitude of inclusion, and about understanding that people with disabilities may have different needs The ability of people with disabilities (whether permanent or temporary) to access, utilize and benefit from, without barrier, delay or challenge, the systems, services, products and facilities they require when they require them.
+
+http://iog.ca/wp-content/uploads/2017/02/January-11-Backgrounder.pdf page 32
+
+
 ### Al Duggin thoughts
 
 Accessibility is about ensuring that people with disabilities/impairments have equal access to information, services, systems and environments and that there are no barriers that prevent people from using them:
