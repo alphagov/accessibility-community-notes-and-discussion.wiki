@@ -24,6 +24,9 @@
 * [Apple: When it comes to accessibility, Apple continues to lead in awareness and innovation](https://techcrunch.com/2016/05/19/when-it-comes-to-accessibility-apple-continues-to-lead-in-awareness-and-innovation/)
 * [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 
+### Canada
+* [Shopify: Creating an Accessible Culture](https://ux.shopify.com/creating-an-accessible-culture-199aaec12232)
+
 ### Australia
 * [Digital Transformation Agency: From technical conformance to user-centred design in the Australian Government](https://www.youtube.com/watch?v=A2emdjBHkyY)
 
