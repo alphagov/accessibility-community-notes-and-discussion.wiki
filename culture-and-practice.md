@@ -11,4 +11,5 @@
 * [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 * [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
 * [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99)
+* [GDS: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
 
