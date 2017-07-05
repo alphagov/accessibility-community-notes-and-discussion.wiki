@@ -1,0 +1,1 @@
+* [Diversity and Inclusion at Monzo](https://monzo.com/blog/2017/03/09/diversity-and-inclusion/)
