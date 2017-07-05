@@ -43,4 +43,4 @@
 
 ## Organisation to contact to find out more
 * [Disabilitygo.com](http://www.disabledgo.com/accessibility-policy)
-* [Bracknell Forest Council](https://www.bracknell-forest.gov.uk/help/accessibility) - came top for accessibility in [better connected](https://betterconnected.socitm.net/councils/bracknell-forest) and [provide training](https://bracknellforest.fsd.org.uk/kb5/bracknell/directory/advice.page?id=W1aD6ouoLzw)
+* [Bracknell Forest Council](https://www.bracknell-forest.gov.uk/help/accessibility) - came [top for accessibility](https://betterconnected.socitm.net/blog/2017/june/better-connected-awards-2016-17-full-results) in [better connected](https://betterconnected.socitm.net/councils/bracknell-forest) and [provide training](https://bracknellforest.fsd.org.uk/kb5/bracknell/directory/advice.page?id=W1aD6ouoLzw)
