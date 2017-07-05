@@ -41,3 +41,5 @@
 * [FINN.no: Building a Culture Supporting Accessibility from Within Your Organization](https://www.slideshare.net/twidero/building-a-culture-supporting-accessibility-from-within-your-organization)
 
 
+## Organisation to contact to find out more
+* [Disabilitygo.com](http://www.disabledgo.com/accessibility-policy)
