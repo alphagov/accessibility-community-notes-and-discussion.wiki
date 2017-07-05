@@ -10,5 +10,5 @@
 * [FT: The case for accessibility](http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/)
 * [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 * [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
-* [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99]
+* [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99)
 
