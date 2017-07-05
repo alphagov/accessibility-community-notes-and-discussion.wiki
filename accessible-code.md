@@ -602,6 +602,7 @@ When completion of a form causes a legal commitment, triggers a financial transa
 * [WAI: Tips on Developing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/developing.html)
 * [Writing HTML with accessibility in mind](https://medium.com/@matuzo/writing-html-with-accessibility-in-mind-a62026493412#.klmu8kg4r)
 * [Writing JavaScript with accessibility in mind](https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9)
+* [How to Describe Complex Designs for Users with Disabilities](https://medium.com/salesforce-ux/how-to-describe-complex-designs-for-users-with-disabilities-ba05f5224130)
 * [HTML Best Practices](http://html.cita.illinois.edu/)
 * [html5accessibility.com/tests/](http://www.html5accessibility.com/tests/)
 * [html5accessibility.com/tests/roles-land](http://www.html5accessibility.com/tests/roles-land.html)
