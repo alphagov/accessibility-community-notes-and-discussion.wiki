@@ -3,11 +3,11 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 ## Ideas for our lab
 
 ### Posters
-#### [Home Office Accessibility Posters](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
-![The 6 Home Office accessibility posters](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/08/Karwai-blog-1-1.png)
-
 #### Impairment types
 ![6 categories of impairment](https://pbs.twimg.com/media/DCzUnxOUQAA-Hwe.jpg)
+
+#### [Home Office Accessibility Posters](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
+![The 6 Home Office accessibility posters](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/08/Karwai-blog-1-1.png)
 
 #### Permanent, temporary and situational impairments from Microsoft Inclusive Toolkit 
 ![Permanent, temporary and situational impairments](https://pbs.twimg.com/media/C4moLZQUcAEetr1.jpg)
