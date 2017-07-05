@@ -28,4 +28,5 @@ The following are yet to be decided on and are being discussed by an expert grou
 ### Related resources
 * [Rules of procedure of the group of experts on the web accessibility directive](http://ec.europa.eu/transparency/regexpert/index.cfm?do=groupDetail.groupDetailDoc&id=29507&no=1)
 * [Minutes of the 1st meeting of the web accessibility directive expert group](http://ec.europa.eu/transparency/regexpert/index.cfm?do=groupDetail.groupDetailDoc&id=29492&no=2)
+* [EU accessibility legislation: Keeping the public sector accessible](http://www.headstar.com/eablive/?p=1353)
 
