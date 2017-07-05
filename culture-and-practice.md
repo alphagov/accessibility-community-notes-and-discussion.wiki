@@ -24,7 +24,7 @@
 * [Google: Accessibility Initiatives and Research](https://www.google.co.uk/accessibility/initiatives-research.html) and [How designing for the disabled is giving google an edge](https://www.fastcodesign.com/3060090/how-designing-for-the-disabled-is-giving-google-an-edge)
 * [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99) and [Microsofts inspiring bet on a radical new type of design thinking](https://www.fastcodesign.com/3054927/microsofts-inspiring-bet-on-a-radical-new-type-of-design-thinking)
 * [Apple: When it comes to accessibility, Apple continues to lead in awareness and innovation](https://techcrunch.com/2016/05/19/when-it-comes-to-accessibility-apple-continues-to-lead-in-awareness-and-innovation/)
-* [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
+* [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/) and [Scaling accessibility improvements with tools and process at Facebook](https://www.youtube.com/watch?v=vmA4TS3IbVQ)
 * [Comcast: Putting Customers with Disabilities in Control](http://diversity.comcast.com/x1-puts-customers-with-disabilities-in-control)
 
 ### Canada
