@@ -25,7 +25,7 @@
 * [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 
 ### Canada
-* [Shopify: Creating an Accessible Culture](https://ux.shopify.com/creating-an-accessible-culture-199aaec12232)
+* [Shopify: Creating an Accessible Culture](https://ux.shopify.com/creating-an-accessible-culture-199aaec12232) and [Make commerce better for everyone](https://ux.shopify.com/make-commerce-better-for-everyone-b96f0621ddf3)
 
 ### Australia
 * [Digital Transformation Agency: From technical conformance to user-centred design in the Australian Government](https://www.youtube.com/watch?v=A2emdjBHkyY)
