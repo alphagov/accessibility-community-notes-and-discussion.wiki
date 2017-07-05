@@ -3,13 +3,19 @@
 * [WebAIM E-mail List: A11y Responsibility Matrix](http://webaim.org/discussion/mail_message?id=33267)
 
 ## Case studies
+### UK
+* [FT: The case for accessibility](http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/)
+* [Guardian: Championing Accessibility at the Guardian](https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian?CMP=share_btn_tw)
+* [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
+* [GDS: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
+
+### US
+* [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99)
+* [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
 * [SeamlessCMS: Web accessibility is everyone’s job](https://medium.com/@rem_ram/building-accessibility-know-how-in-your-organisation-4b4f75a256cf)
 * [Dropbox: Creating a culture of accessibility](https://blogs.dropbox.com/tech/2017/04/creating-a-culture-of-accessibility/)
 * [Slack: Designing Slack for everyone](https://slackhq.com/designing-slack-for-everyone-456002920bf2)
-* [Guardian: Championing Accessibility at the Guardian](https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian?CMP=share_btn_tw)
-* [FT: The case for accessibility](http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/)
-* [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
-* [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
-* [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99)
-* [GDS: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
+
+
+
 
