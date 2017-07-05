@@ -13,6 +13,7 @@
 * [HMRC: Knowbility 2017 Heroes of Accessibility - Institutional Achievement](https://www.knowbility.org/community/openair/heroes-accessibility-2017/2017-honorees-heroes-accessibility/)
 * [ONS Digital: Designing for inclusion](https://digitalblog.ons.gov.uk/2016/03/08/designing-for-inclusion/)
 * [Natural Resources Wales: Number one for website accessibility](https://naturalresources.wales/about-us/news-and-events/blog/number-one-for-website-accessibility/?lang=en)
+* [Barclays: Inclusive design](https://www.barclayscorporate.com/insight-and-research/managing-your-business/making-your-business-accessible/inclusive-design.html)
 
 ### US
 * [SeamlessCMS: Web accessibility is everyone’s job](https://medium.com/@rem_ram/building-accessibility-know-how-in-your-organisation-4b4f75a256cf)
@@ -23,6 +24,7 @@
 * [Microsoft: Empowering a more accessible and inclusive world](https://blogs.microsoft.com/on-the-issues/2017/05/18/empowering-more-accessible-inclusive-world/#JlgmYDYEZLWwHLop.99)
 * [Apple: When it comes to accessibility, Apple continues to lead in awareness and innovation](https://techcrunch.com/2016/05/19/when-it-comes-to-accessibility-apple-continues-to-lead-in-awareness-and-innovation/)
 * [Facebook: Introducing the Accessibility Toolkit](https://code.facebook.com/posts/844124808988739/introducing-the-accessibility-toolkit/)
+* [Comcast: Putting Customers with Disabilities in Control](http://diversity.comcast.com/x1-puts-customers-with-disabilities-in-control)
 
 ### Canada
 * [Shopify: Creating an Accessible Culture](https://ux.shopify.com/creating-an-accessible-culture-199aaec12232) and [Make commerce better for everyone](https://ux.shopify.com/make-commerce-better-for-everyone-b96f0621ddf3)
