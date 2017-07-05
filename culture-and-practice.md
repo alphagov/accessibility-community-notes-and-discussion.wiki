@@ -12,7 +12,7 @@
 * [UK Government: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
 * [National Archives: This is for everyone: accessibility and digital](http://blog.nationalarchives.gov.uk/blog/everyone-accessibility-digital/)
 * [HMRC: Knowbility 2017 Heroes of Accessibility - Institutional Achievement](https://www.knowbility.org/community/openair/heroes-accessibility-2017/2017-honorees-heroes-accessibility/)
-* [ONS Digital: Designing for inclusion](https://digitalblog.ons.gov.uk/2016/03/08/designing-for-inclusion/)
+* [ONS Digital: Designing for inclusion](https://digitalblog.ons.gov.uk/2016/03/08/designing-for-inclusion/) and [Accessibility category on blog](https://digitalblog.ons.gov.uk/category/accessibility/)
 * [Home Office: Accessibility category on blog](https://hodigital.blog.gov.uk/category/accessibility/)
 * [Natural Resources Wales: Number one for website accessibility](https://naturalresources.wales/about-us/news-and-events/blog/number-one-for-website-accessibility/?lang=en)
 * [Barclays: Inclusive design](https://www.barclayscorporate.com/insight-and-research/managing-your-business/making-your-business-accessible/inclusive-design.html)
