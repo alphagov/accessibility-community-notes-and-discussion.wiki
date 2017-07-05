@@ -18,6 +18,7 @@
 * [Barclays: Inclusive design](https://www.barclayscorporate.com/insight-and-research/managing-your-business/making-your-business-accessible/inclusive-design.html)
 * [Monzo: Designing a product with mental health issues in mind](https://monzo.com/blog/2017/01/27/designing-product-mental-health-mind/) and [Automated Testing and Accessibility on iOS ](https://monzo.com/blog/2016/04/26/automated-testing/)
 * [Co-op: Improving accessibility in Co-op wills](https://digitalblog.coop.co.uk/2017/01/16/improving-accessibility-in-co-op-wills/)
+* [Saga: Paul Annett - My next design challenge](https://paulannett.com/2017/03/21/saga/)
 
 ### US
 * [SeamlessCMS: Web accessibility is everyone’s job](https://medium.com/@rem_ram/building-accessibility-know-how-in-your-organisation-4b4f75a256cf)
