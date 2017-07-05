@@ -216,6 +216,7 @@ When content is displayed in a language that is different from the primary langu
 * [How many illiterate adults are there in England?](http://www.literacytrust.org.uk/adult_literacy/illiterate_adults_in_england)
 * [Vocabulary Development (PDF) ](https://www.superduperinc.com/handouts/pdf/149_vocabularydevelopment.pdf)
 * [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
+* [Writing Government Information for People with Disabilities](http://equalentry.com/writing-government-information-for-people-with-disabilities/?platform=hootsuite)
 
 ### Blog Posts
 * [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
