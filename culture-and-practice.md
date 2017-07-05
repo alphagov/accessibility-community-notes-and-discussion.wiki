@@ -7,8 +7,10 @@
 * [FT: The case for accessibility](http://engineroom.ft.com/2016/10/21/the-case-for-accessibility/)
 * [Guardian: Championing Accessibility at the Guardian](https://www.theguardian.com/info/developer-blog/2017/jun/26/championing-accessibility-at-the-guardian?CMP=share_btn_tw)
 * [BBC: Accessibility, News and You](https://bbc-news.github.io/accessibility-news-and-you/)
-* [GDS: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
-
+* [UK Government: What we talked about at the cross-government accessibility meetup](https://accessibility.blog.gov.uk/2016/12/20/what-we-talked-about-at-the-cross-government-accessibility-meetup/)
+* [National Archives: This is for everyone: accessibility and digital](http://blog.nationalarchives.gov.uk/blog/everyone-accessibility-digital/)
+* [HMRC: Knowbility 2017 Heroes of Accessibility - Institutional Achievement](https://www.knowbility.org/community/openair/heroes-accessibility-2017/2017-honorees-heroes-accessibility/)
+* [Natural Resources Wales: Number one for website accessibility](https://naturalresources.wales/about-us/news-and-events/blog/number-one-for-website-accessibility/?lang=en)
 
 
 ### US
