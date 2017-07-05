@@ -1,4 +1,19 @@
-Inspired by Facebook we are building an empathy lab at GDS
+Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAILS)
+
+## Ideas for our lab
+
+Display the [Home Office Accessibility Posters](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
+![The 6 Home Office accessibility posters](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/08/Karwai-blog-1-1.png)
+
+Display image of impairment types
+![6 categories of impairment](https://pbs.twimg.com/media/DCzUnxOUQAA-Hwe.jpg)
+
+Display the permanent, temporary and situational impairments from Microsoft Inclusive Toolkit 
+![Permanent, temporary and situational impairments](https://pbs.twimg.com/media/C4moLZQUcAEetr1.jpg)
+
+Display image of pour (Has Karwai done her POUR Poster yet?)
+![POUR](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/05/perceive_understand_operate_robust_620x394.jpg)
+
 
 ## The Facebook Empathy lab
 
