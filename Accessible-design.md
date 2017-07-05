@@ -313,7 +313,7 @@ When data must be entered in a specific format or in a particular way, clear ins
 * Instructions are provided for fields that require data to be entered in a specific format;
 * Instructions are properly associated with the relevant form field.
 ##### Common issues
-* Data is expected in a specific format, but no iinstructions have been provided;
+* Data is expected in a specific format, but no instructions have been provided;
 * Instructions have been provided, but they are not associated with the relevant field.
 ##### Useful resources
 * [Using aria-describedby to provide form hints](https://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/)
