@@ -27,4 +27,7 @@
 ### Australia
 * [Digital Transformation Agency: From technical conformance to user-centred design in the Australian Government](https://www.youtube.com/watch?v=A2emdjBHkyY)
 
+### Norway
+* [FINN.no: Building a Culture Supporting Accessibility from Within Your Organization](https://www.slideshare.net/twidero/building-a-culture-supporting-accessibility-from-within-your-organization)
+
 
