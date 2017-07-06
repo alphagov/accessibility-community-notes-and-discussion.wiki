@@ -2,6 +2,10 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 
 ## Ideas for our lab
 
+### Videos
+* [WAI W3C: Web Accessibility Perspectives](https://www.w3.org/WAI/perspectives/) 10 Videos
+* [Digital Accessibility Centre staff demonstrating assistive tech](https://www.youtube.com/user/DACcessibility/videos)
+
 ### Posters
 #### Impairment types
 ![6 categories of impairment](https://pbs.twimg.com/media/DCzUnxOUQAA-Hwe.jpg)
@@ -16,10 +20,6 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 ![POUR](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/05/perceive_understand_operate_robust_620x394.jpg)
 
 Has Karwai done her POUR Poster yet?
-
-### Videos
-* [WAI W3C: Web Accessibility Perspectives](https://www.w3.org/WAI/perspectives/) 10 Videos
-* [Digital Accessibility Centre staff demonstrating assistive tech](https://www.youtube.com/user/DACcessibility/videos)
 
 ## The Facebook Empathy lab
 
