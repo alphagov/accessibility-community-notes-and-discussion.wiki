@@ -28,7 +28,7 @@ http://mandate376.standards.eu/planning-procurement/key-principles-accessible-pr
   * change font
 * consider providing a mechanism for users to listen to web content (e.g [ReadSpeaker](http://www.readspeaker.com/))
 
-## complementary design providing alternative approaches for contradictory accessibility requirements of users
+## Complementary design providing alternative approaches for contradictory accessibility requirements of users
 * For interactive maps also provide the ability to search for a location using a search box and getting text based results rather than relying purely on a visual interface
 * For interactive data visualisations also provide access to the raw data
 * for services that utilise a phone / call centre ensure that there are alternative ways to communicate such as email/SMS and BSL video relay
