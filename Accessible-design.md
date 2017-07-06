@@ -20,7 +20,7 @@ This is a work in progress - a structured brain dump!
 * Content does not flash more than 3 times in a second.
 * Ensure that interactive elements are easy to identify
 * Create designs for different viewport sizes
-* Include image and media alternatives in your design (eg transcripts for video)
+* Include image and media alternatives in your design
 
 #### Interaction design
 * Users can skip straight to the main page content using a keyboard
@@ -44,7 +44,7 @@ This is a work in progress - a structured brain dump!
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
 
-### [Strategies for Accessible Design](https://github.com/alphagov/accessibility-guidance/wiki/strategies-for-accessible-design)
+## [Strategies for Accessible Design](https://github.com/alphagov/accessibility-guidance/wiki/strategies-for-accessible-design)
 There are four main strategies for Accessible Design:
 
 ####  Design for most users without modifications
@@ -253,7 +253,7 @@ People can understand and use information contained in media, such as images, au
 
 http://rosenfeldmedia.com/books/a-web-for-everyone/
 
-## Tools and techniques to aid accessible design
+### Tools and techniques to aid accessible design
 
 * Personas with a range of disabilities and modes of interactions
 * Cognitive walk through with personas
