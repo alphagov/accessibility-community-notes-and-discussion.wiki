@@ -20,7 +20,7 @@ This is a work in progress - a structured brain dump!
 * Content does not flash more than 3 times in a second.
 * Ensure that interactive elements are easy to identify
 * Create designs for different viewport sizes
-* Include image and media alternatives in your design
+* Include image and media alternatives in your design (eg transcripts for video)
 
 #### Interaction design
 * Users can skip straight to the main page content using a keyboard
