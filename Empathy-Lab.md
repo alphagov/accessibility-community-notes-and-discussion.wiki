@@ -17,6 +17,10 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 
 Has Karwai done her POUR Poster yet?
 
+### Videos
+* [WAI W3C: Web Accessibility Perspectives](https://www.w3.org/WAI/perspectives/) 10 Videos
+* [Digital Accessibility Centre staff demonstrating assistive tech](https://www.youtube.com/user/DACcessibility/videos)
+
 ## The Facebook Empathy lab
 
 ![The empathy lab has posters with stats of AT usage](http://i1-news.softpedia-static.com/images/news2/Facebook-s-Empathy-Lab-Makes-Things-Easier-for-Disabled-Users-477420-2.jpg)
