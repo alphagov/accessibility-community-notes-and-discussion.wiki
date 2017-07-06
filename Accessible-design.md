@@ -11,24 +11,24 @@ This is a work in progress - a structured brain dump!
 * Default text size should not be too small
 * Watch the use of CAPS and italic text
 * Don't present text as an image (except in logos, graphs, screenshots, and diagrams)
+* Include image and media alternatives in your design
+* Logical chunks of content should be grouped together visually.
 * Headings should visually reflect their level (h1, h2 etc.).
 * Links should be easily detectable when visually scanning the page.
 * Link text provides its own context
+* Ensure that interactive elements are easy to identify
+* Ensure clickable items have adequate target areas
 * Current keyboard focus is easily visible
 * Colour or shape should not be used as the only means of conveying information. Colour conveying meaning is reinforced using other methods.
-* Logical chunks of content should be grouped together visually.
 * Content does not flash more than 3 times in a second.
-* Ensure that interactive elements are easy to identify
 * Create designs for different viewport sizes
-* Include image and media alternatives in your design
 
 #### Interaction design
 * Users can skip straight to the main page content using a keyboard
 * Text should be able to dynamically resize without requiring the user to scroll horizontally. Page content is not obscured if the page is magnified to 200%.
 * It should be possible to zoom content without loss of display or function.
 * Interactive components should look and feel the same wherever they're used.
-* The placement of components that appear on multiple pages should be consistent - this is especially important for screen magnification user who cannot only see part of the viewport
-* Ensure clickable items have adequate target areas 
+* The placement of components that appear on multiple pages should be consistent - this is especially important for screen magnification user who cannot only see part of the viewport 
 * All functionality that is available when using a mouse is also available when using a keyboard - and is just as usable. (eg Don’t make people hover to find things)
 * When a component gets focus it doesn’t automatically change context
 * Where there is a time limit on an activity, users can disable or extend the time limit
@@ -43,6 +43,8 @@ This is a work in progress - a structured brain dump!
 
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
+* Disabled people are not forced to provide the same information many times to different services (e.g Personal Indepenance Payments and Access to Work)
+* Disabled people with a permanent condition are not forced to provide the same information multiple time to the same service (e.g regular PIP review)
 
 ## [Strategies for Accessible Design](https://github.com/alphagov/accessibility-guidance/wiki/strategies-for-accessible-design)
 There are four main strategies for Accessible Design:
@@ -83,60 +85,24 @@ There are four main strategies for Accessible Design:
 
 http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement
 
-### BBC Accessible Design Guidelines
+### An Accessible Design Maturity Continuum
 
-#### Getting started
-* Put people first
-* Use familiarity
-* Give control
-* Offer choice
-* Add value
+#### 1. No Conscious Design
+Accessibility isn’t recognized in the design process. Any accessibility happens by chance.
 
-#### Key considerations
-* Think about headings, labels and link text
-* Think about focus
-* Think about colour
+#### 2. Style
+Efforts are limited to addition of a few cosmetic accessibility features, with little positive impact on users.
 
-[BBC: How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
+#### 3. Function and Form
+Focus is on following accessibility guidelines in order to achieve technical compliance. Improvements are made, but users are not directly part of the accessible design process.
 
-### TPG: Inclusive Design Principles
-#### Provide comparable experience
-* Content for alternatives
-* Ergonomic features
-* Notifications
+#### 4. Problem Solving
+A more strategic process of researching and designing solutions to support accessible task completion, but still within a pre-defined design concept.
 
-#### Consider situation
-* Colour contrast
-* Context sensitive help
-* Captions on the go
+#### 5. Framing
+Accessibility and diversity are integrated into the design process, driving creative thought and sparking innovation.
 
-#### Be consistent
-* Consistent design patterns
-* Consistent editorial
-* Consistent page architecture
-
-#### Give control
-* Scrolling control
-* Make it stop
-* Allow zoom
-
-#### Offer choice
-* Multiple ways to complete an action
-* Layout
-* Accessible alternatives
-
-#### Prioritise content
-* Keep task focused
-* Prioritising tasks
-* Prioritising content
-* Prioritising editorial
-
-#### Add value
-* Integration with connected devices or second screen
-* Integration with platform APIs
-* Make task completion easier
-
-[Inclusive Design Principles](http://inclusivedesignprinciples.org/)
+https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
 
 ### Principles of Universal design
 
@@ -168,7 +134,7 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 #### People First: Designing for differences
 People are the first consideration, and sites are designed with the needs of everyone in the audience in mind.
 
-* Know your audience. (Familiarise yourself with accessibility personas and with full range of human capability)
+* Know your audience. (Familiarise yourself with accessibility personas and the full range of human capability)
 
 #### Clear Purpose: Well-defined goals
 People enjoy products that are designed for the audience and guided by a defined purpose and goals.
@@ -253,6 +219,60 @@ People can understand and use information contained in media, such as images, au
 
 http://rosenfeldmedia.com/books/a-web-for-everyone/
 
+### Inclusive Design Principles (TPG)
+#### Provide comparable experience
+* Content for alternatives
+* Ergonomic features
+* Notifications
+
+#### Consider situation
+* Colour contrast
+* Context sensitive help
+* Captions on the go
+
+#### Be consistent
+* Consistent design patterns
+* Consistent editorial
+* Consistent page architecture
+
+#### Give control
+* Scrolling control
+* Make it stop
+* Allow zoom
+
+#### Offer choice
+* Multiple ways to complete an action
+* Layout
+* Accessible alternatives
+
+#### Prioritise content
+* Keep task focused
+* Prioritising tasks
+* Prioritising content
+* Prioritising editorial
+
+#### Add value
+* Integration with connected devices or second screen
+* Integration with platform APIs
+* Make task completion easier
+
+[Inclusive Design Principles](http://inclusivedesignprinciples.org/)
+
+### BBC Accessible Design Guidelines
+#### Getting started
+* Put people first
+* Use familiarity
+* Give control
+* Offer choice
+* Add value
+
+#### Key considerations
+* Think about headings, labels and link text
+* Think about focus
+* Think about colour
+
+[BBC: How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
+
 ### Tools and techniques to aid accessible design
 
 * Personas with a range of disabilities and modes of interactions
@@ -261,24 +281,24 @@ http://rosenfeldmedia.com/books/a-web-for-everyone/
 * Automated accessibility testing tools / Manual inspection / WCAG Audit
 * Usability testing with people with disabilities
 
-### An Accessible Design Maturity Continuum
+### GOV.UK design challenges
+* Data visualisation
+* Maps
+* Admin interfaces and dashboards
+* Non-web channels 
 
-#### 1. No Conscious Design
-Accessibility isn’t recognized in the design process. Any accessibility happens by chance.
+### GOV.UK design  issues
+* Allowing users to change the appearance of GOV.UK - browsers settings vs widget (most people don't know how to change appearance in browsers)
+* Providing text alternatives for video 
+	* Video player has not interface control for closed captions
+	* No design patterns for transcripts (disclosure vs inpage vs link content)
+* Inaccesible PDFs and requesting alternavtives formats
+* Provision of BSL and Easy Read content
 
-#### 2. Style
-Efforts are limited to addition of a few cosmetic accessibility features, with little positive impact on users.
+### Ideas for [Accessibility Training](https://github.com/alphagov/accessibility-guidance/wiki/accessibility-training)
 
-#### 3. Function and Form
-Focus is on following accessibility guidelines in order to achieve technical compliance. Improvements are made, but users are not directly part of the accessible design process.
-
-#### 4. Problem Solving
-A more strategic process of researching and designing solutions to support accessible task completion, but still within a pre-defined design concept.
-
-#### 5. Framing
-Accessibility and diversity are integrated into the design process, driving creative thought and sparking innovation.
-
-https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
+* General accessibility topics (relevant to all disciplines)
+* Design topics
 
 ## WCAG success criteria most relevant to design
 ### Level A
