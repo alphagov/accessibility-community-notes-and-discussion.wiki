@@ -1,6 +1,6 @@
 ## Notes for people designing service and interfaces
 
-This is a work in progress - there is more to add!
+This is a work in progress - a structured brain dump!
 
 ### Best practices by type of design
 #### Graphic design
@@ -9,23 +9,37 @@ This is a work in progress - there is more to add!
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
 * Spaces between paragraphs should be at least 1.5x larger than line height
 * Default text size should not be too small
-* Do not use text in images
+* Watch the use of CAPS and italic text
+* Don't present text as an image (except in logos, graphs, screenshots, and diagrams)
 * Headings should visually reflect their level (h1, h2 etc.).
 * Links should be easily detectable when visually scanning the page.
-* Colour or shape should not be used as the only means of conveying information.
+* Link text provides its own context
+* Current keyboard focus is easily visible
+* Colour or shape should not be used as the only means of conveying information. Colour conveying meaning is reinforced using other methods.
 * Logical chunks of content should be grouped together visually.
+* Content does not flash more than 3 times in a second.
+* Ensure that interactive elements are easy to identify
+* Create designs for different viewport sizes
+* Include image and media alternatives in your design
 
 #### Interaction design
-* Text should be able to dynamically resize without requiring the user to scroll horizontally
+* Users can skip straight to the main page content using a keyboard
+* Text should be able to dynamically resize without requiring the user to scroll horizontally. Page content is not obscured if the page is magnified to 200%.
 * It should be possible to zoom content without loss of display or function.
 * Interactive components should look and feel the same wherever they're used.
 * The placement of components that appear on multiple pages should be consistent - this is especially important for screen magnification user who cannot only see part of the viewport
-* It should be easy to tell which interactive element currently has keyboard focus.
-* All functionality that is available when using a mouse is also available when using a keyboard - and is just as usable.
+* Ensure clickable items have adequate target areas 
+* All functionality that is available when using a mouse is also available when using a keyboard - and is just as usable. (eg Don’t make people hover to find things)
+* When a component gets focus it doesn’t automatically change context
+* Where there is a time limit on an activity, users can disable or extend the time limit
+* Moving or auto-updating content on a page can be paused, stopped or hidden
 * Consider how people who can't see will interact with dynamic content. If new content appears on the screen - this either needs to be made available to a user that can't see the screen by being notified of it (using WAI-ARIA) or by focus being moved to the new content.
+* Ensure that form elements include clearly associated labels and easily identifiable feedback
 * Forms should be submitted by activating a button.
-* Audio/video should be controlled on demand.
+* Audio/video should be controlled on demand. If background audio starts automatically, users need to be able to pause, stop, or mute it.
 * We follow the principles of progressive enhancement - how does the non-js version look/work?
+* There are multiple ways for users to navigate around the site
+* If an experience cannot be made accessible, create another route for users to get that information
 
 #### Service Design
 * Users are able to communicate (receive and send) using their preferred channel (web form, web chat, video, phone, face to face, print (standard and large print) and language (easy read, BSL)
@@ -33,31 +47,96 @@ This is a work in progress - there is more to add!
 ### [Strategies for Accessible Design](https://github.com/alphagov/accessibility-guidance/wiki/strategies-for-accessible-design)
 There are four main strategies for Accessible Design:
 
-* design for most users without modifications,
-* design for easy adaptation to different users,
-* complementary design providing alternative approaches for contradictory accessibility requirements of users,
-* design with a view to connect seamlessly to assistive technology.
+####  Design for most users without modifications
+* design with good colour contrast
+* write content that is easy to read
+* use typography that is easy to see
+* structure your content clearly
+* make things work consistently
+* keep designs clutter and distraction free
+* provide captions
+* prove scannable links
+* provide large hit areas
+
+####  Design for easy adaptation to different users
+* ensure your site still works when default styles are overridden
+  * change colours
+  * increase font size
+  * change font
+* consider providing a mechanism for users to listen to web content (e.g [ReadSpeaker](http://www.readspeaker.com/))
+ 
+####  Complementary design providing alternative approaches for contradictory accessibility requirements of users,
+* For interactive maps also provide the ability to search for a location using a search box and getting text based results rather than relying purely on a visual interface
+* For interactive data visualisations also provide access to the raw data
+* for services that utilise a phone / call centre ensure that there are alternative ways to communicate such as email/SMS and BSL video relay
+* for services that send out printed material ensure users can request an alternative format (large print, audio, braille, BSL) and that staff understand these will be sent out free of charge, and that a process is in place so that this happens quickly
+
+#### Design with a view to connect seamlessly to assistive technology.
+* markup content with semantic HTML
+* allow easy navigation with good headings and landmark roles
+* provide skips links
+* ensure all features work with a keyboard
+* ensure there are no keyboard traps
+* provide visible keyboard focus
+* manage keyboard focus when required
+* write helpful text descriptions for images
 
 http://mandate376.standards.eu/planning-procurement/key-principles-accessible-procurement
 
-### An Accessible Design Maturity Continuum
+### BBC Accessible Design Guidelines
 
-#### 1. No Conscious Design
-Accessibility isn’t recognized in the design process. Any accessibility happens by chance.
+#### Getting started
+* Put people first
+* Use familiarity
+* Give control
+* Offer choice
+* Add value
 
-#### 2. Style
-Efforts are limited to addition of a few cosmetic accessibility features, with little positive impact on users.
+#### Key considerations
+* Think about headings, labels and link text
+* Think about focus
+* Think about colour
 
-#### 3. Function and Form
-Focus is on following accessibility guidelines in order to achieve technical compliance. Improvements are made, but users are not directly part of the accessible design process.
+[BBC: How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 
-#### 4. Problem Solving
-A more strategic process of researching and designing solutions to support accessible task completion, but still within a pre-defined design concept.
+### TPG: Inclusive Design Principles
+#### Provide comparable experience
+* Content for alternatives
+* Ergonomic features
+* Notifications
 
-#### 5. Framing
-Accessibility and diversity are integrated into the design process, driving creative thought and sparking innovation.
+#### Consider situation
+* Colour contrast
+* Context sensitive help
+* Captions on the go
 
-https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
+#### Be consistent
+* Consistent design patterns
+* Consistent editorial
+* Consistent page architecture
+
+#### Give control
+* Scrolling control
+* Make it stop
+* Allow zoom
+
+#### Offer choice
+* Multiple ways to complete an action
+* Layout
+* Accessible alternatives
+
+#### Prioritise content
+* Keep task focused
+* Prioritising tasks
+* Prioritising content
+* Prioritising editorial
+
+#### Add value
+* Integration with connected devices or second screen
+* Integration with platform APIs
+* Make task completion easier
+
+[Inclusive Design Principles](http://inclusivedesignprinciples.org/)
 
 ### Principles of Universal design
 
@@ -89,7 +168,7 @@ http://universaldesign.ie/What-is-Universal-Design/The-7-Principles/
 #### People First: Designing for differences
 People are the first consideration, and sites are designed with the needs of everyone in the audience in mind.
 
-* Know your audience. (familiarise yourself with accessibility personas and with full range of human capability)
+* Know your audience. (Familiarise yourself with accessibility personas and with full range of human capability)
 
 #### Clear Purpose: Well-defined goals
 People enjoy products that are designed for the audience and guided by a defined purpose and goals.
@@ -173,6 +252,33 @@ People can understand and use information contained in media, such as images, au
 * Make presentations accessible.
 
 http://rosenfeldmedia.com/books/a-web-for-everyone/
+
+## Tools and techniques to aid accessible design
+
+* Personas with a range of disabilities and modes of interactions
+* Cognitive walk through with personas
+* Expert review (hueristic evaluation) by an accessibility specialist
+* Automated accessibility testing tools / Manual inspection / WCAG Audit
+* Usability testing with people with disabilities
+
+### An Accessible Design Maturity Continuum
+
+#### 1. No Conscious Design
+Accessibility isn’t recognized in the design process. Any accessibility happens by chance.
+
+#### 2. Style
+Efforts are limited to addition of a few cosmetic accessibility features, with little positive impact on users.
+
+#### 3. Function and Form
+Focus is on following accessibility guidelines in order to achieve technical compliance. Improvements are made, but users are not directly part of the accessible design process.
+
+#### 4. Problem Solving
+A more strategic process of researching and designing solutions to support accessible task completion, but still within a pre-defined design concept.
+
+#### 5. Framing
+Accessibility and diversity are integrated into the design process, driving creative thought and sparking innovation.
+
+https://www.paciellogroup.com/blog/2014/06/accessibility-maturity-continuum/
 
 ## WCAG success criteria most relevant to design
 ### Level A
@@ -313,7 +419,7 @@ When data must be entered in a specific format or in a particular way, clear ins
 * Instructions are provided for fields that require data to be entered in a specific format;
 * Instructions are properly associated with the relevant form field.
 ##### Common issues
-* Data is expected in a specific format, but no instructions have been provided;
+* Data is expected in a specific format, but no iinstructions have been provided;
 * Instructions have been provided, but they are not associated with the relevant field.
 ##### Useful resources
 * [Using aria-describedby to provide form hints](https://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/)
@@ -404,6 +510,12 @@ A login error is detected and a suggestion is provided, but it comprimises secur
 
 
 ## Related Resources
+
+### Books
+* [A Web for Everyone: Designing Accessible User Experiences](http://rosenfeldmedia.com/books/a-web-for-everyone/)
+* [Colour Accessibility Workflows](https://abookapart.com/products/color-accessibility-workflows)
+
+### Web Content
 * [How to design for accessibility](http://www.bbc.co.uk/gel/guidelines/how-to-design-for-accessibility)
 * [BBC: Accessibility, News and Designers](https://bbc-news.github.io/accessibility-news-and-you/accessibility-news-and-designers)
 * [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
@@ -413,7 +525,7 @@ A login error is detected and a suggestion is provided, but it comprimises secur
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
 * [Design Before Code: Thinking About Accessibility from the Ground Up – Part 1](https://www.deque.com/blog/design-code-thinking-accessibility-ground/)
 * [Design Before Code: Thinking About Accessibility from the Ground Up – Part 2](https://www.deque.com/blog/design-before-code-part-2/)
-* [5 Things UX and Visual Designers Can Do to Get Started with Accessibility](https://www.deque.com/blog/5-ux-visual-designers-started-accessibility/?utm_campaign=Deque%20Blog&utm_content=30386958&utm_medium=social&utm_source=twitter)
+* [5 Things UX and Visual Designers Can Do to Get Started with Accessibility](https://www.deque.com/blog/5-ux-visual-designers-started-accessibility/)
 * [Voxmedia Accessibility Guidelines: Designers](http://accessibility.voxmedia.com/#designers)
 * [NDA: Designer's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Designer-s-introduction-and-index/)
 * [Access Iq: Design](http://www.accessiq.org/create/design)
@@ -421,6 +533,6 @@ A login error is detected and a suggestion is provided, but it comprimises secur
 * [WCAG 2.0 filtered by design role](http://code.viget.com/interactive-wcag/#responsibility=design&level=aaa)
 * [WCAG 2.0 filtered by UX role](http://code.viget.com/interactive-wcag/#responsibility=ux&level=aaa)
 
-### Font size / Typography
+#### Font size / Typography
 * [The 100% easy-2-read standard](https://ia.net/topics/100e2r/)
 * [Your Body Text Is Too Small](https://blog.marvelapp.com/body-text-small/)
