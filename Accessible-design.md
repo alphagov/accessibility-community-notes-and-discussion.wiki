@@ -3,7 +3,7 @@
 This is a work in progress - a structured brain dump!
 
 ### Best practices by type of design
-#### Graphic design
+#### Visual design
 * Design page text with sufficient contrast - colour contrast between foreground and background is sufficiently strong (text and form borders). 
 * Text is never aligned justified
 * Line spacing between lines of text should be at least a space-and-a-half depending on text size
@@ -19,6 +19,8 @@ This is a work in progress - a structured brain dump!
 * Ensure that interactive elements are easy to identify
 * Ensure clickable items have adequate target areas
 * Current keyboard focus is easily visible
+* Ensure that form elements include clearly associated labels and easily identifiable feedback
+* Forms should be submitted by activating a button.
 * Colour or shape should not be used as the only means of conveying information. Colour conveying meaning is reinforced using other methods.
 * Content does not flash more than 3 times in a second.
 * Create designs for different viewport sizes
@@ -34,8 +36,6 @@ This is a work in progress - a structured brain dump!
 * Where there is a time limit on an activity, users can disable or extend the time limit
 * Moving or auto-updating content on a page can be paused, stopped or hidden
 * Consider how people who can't see will interact with dynamic content. If new content appears on the screen - this either needs to be made available to a user that can't see the screen by being notified of it (using WAI-ARIA) or by focus being moved to the new content.
-* Ensure that form elements include clearly associated labels and easily identifiable feedback
-* Forms should be submitted by activating a button.
 * Audio/video should be controlled on demand. If background audio starts automatically, users need to be able to pause, stop, or mute it.
 * We follow the principles of progressive enhancement - how does the non-js version look/work?
 * There are multiple ways for users to navigate around the site
