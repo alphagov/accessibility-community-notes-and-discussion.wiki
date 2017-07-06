@@ -4,7 +4,7 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 
 ### Videos
 * [WAI W3C: Web Accessibility Perspectives](https://www.w3.org/WAI/perspectives/) 10 Videos
-* [Digital Accessibility Centre staff demonstrating assistive tech](https://www.youtube.com/user/DACcessibility/videos)
+* [Digital Accessibility Centre staff demonstrating assistive tech](https://www.youtube.com/user/DACcessibility/videos) - eg [Ziad ZoomText Demo](https://www.youtube.com/watch?v=ml_c2_5xpu4&t=1s)
 
 ### Posters
 #### Impairment types
