@@ -16,6 +16,7 @@ This is a work in progress - a structured brain dump!
 * Headings should visually reflect their level (h1, h2 etc.).
 * Links should be easily detectable when visually scanning the page.
 * Link text provides its own context
+* Avoid duplication of links
 * Ensure that interactive elements are easy to identify
 * Ensure clickable items have adequate target areas
 * Current keyboard focus is easily visible
