@@ -34,22 +34,42 @@ Accessibility knowledge and experience is commonly low in developers.
 * Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
 * Help come up with solutions and fixes to issues identified by an audit or usability testing
 
-## Overview of accessibility requirements for a developer
-* Images have alternative text (so if you can't see the image you can still read the text).
+## Overview of what a developer needs to ensure
+### Semantic HTML
+* The most appropriate HTML elements are used for content and interactive elements
+### Headings and structure
+* HTML sectioning elements are used to structure landmark chunks of the page.
 * Headings are correctly used (they're not just ordinary text made to look big and bold).
 * Headings correctly convey section structure.
-* Tables are used only for laying out tabular information and have proper headings and summaries.
-* Groups of related items are marked up as lists (ordered or unordered as appropriate). 
+### Forms
 * Forms use correct markup so labels, hints and errors are associated with correct fields.
-* Most appropriate HTML elements are used for content and interactive elements
-* HTML sectioning elements are used to structure landmark chunks of the page.
+### Tables
+* Tables are used only for laying out tabular information and are marked up correctly.
+### Images
+* Images have appropriate alternative text.
+### Lists
+* Groups of related items are marked up as lists (ordered or unordered as appropriate).
+### Links and button
+* Links and buttons are marked up correctly
+### Styles
 * Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
+* Colour contrast requirements are met
+* A visible focus style is present
+* Text re-sizes and colours can be changed according to user preference.
 * Information that is communicated visually is also provided in code (so can be announced by screen readers)
+### Keyboard access
 * Everything works with a keyboard, with no keyboard traps
+### Touch
 * Everything works with touch.
-* Text re-sizes according to user preference. 
+### WAI-ARIA
 * WAI-ARIA is only added when it is needed
 * If WAI-ARIA is used it is used correctly
+### Content
+* Content is in the correct order in the DOM
+* The appropriate technique is used for visually hiding content so it is available to screen readers if required.
+* Dynamic content is available to screen readers through the appropriate use of aria-live or focus management
+### Moving content
+* Any content that is moving can stop
 
 ## Advice on how to build with accessibility in mind
 1. Add content in a logical order
