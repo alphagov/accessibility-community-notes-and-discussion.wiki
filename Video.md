@@ -27,3 +27,4 @@ YouTube is now pretty accessible (we need to check) - could we stop using nomens
 * [Why You Have No Excuse to Not Caption Your Videos](https://www.lireo.com/why-you-have-no-excuse-to-not-caption-videos/)
 * [[3playmedia Audio Description Services|http://www.3playmedia.com/services-features/services/audio-description/]]
 * [Audio description - best practice](http://www.ami.ca/what-described-video)
+* [Accessible media player resources and demos](http://www.iheni.com/accessible-media-player-resources/)
