@@ -29,7 +29,7 @@ Accessibility knowledge and experience is commonly low in developers.
 * How to get tools and set them up
 
 ## The responsibility of a developer
-* Identify accessibility issues in content and design and ask the person responsible for them to provide accessible versions before implementing in code
+* Identify accessibility issues in content and design and asking/collaborating with the person responsible for them to provide accessible versions before implementing in code
 * Build with accessibility in mind when implementing an interface - this includes complying with WCAG, following usability best practice and ensuring compatible with different modes of interaction and assistive technologies
 * Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
 * Help come up with solutions and fixes to issues identified by an audit or usability testing
