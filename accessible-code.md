@@ -69,23 +69,32 @@ Accessibility knowledge and experience is commonly low in developers.
 
 ## Common design barriers
 Barriers which are the responsibility of the designer rather than the developer
-* Elements to close together
+* Elements too close together
 * Forms without submit buttons
 * Interactions without adequate physical controls - eg maps
 * Poor colour contrast
 * Poor typography - small font size, long line length, extreme line height
 * Links that are not distinctive
 * Poor usage of headings
+* Inappropriate link text - eg read more
 * Text in image rather than HTML
-* Inappropriate link text - eg click here
 
 ## Common HTML barriers
+### Page template
 * Language not set for page
 * Page title not unique
+### Structure
 * Headings not implemented correctly - bad markup and/or not hierarchical
+* main element wrapped around navigation elements
+* missing roles from landmarks (required to support IE). Ignore W3C conformance checker warning
+* Appropriate titles not provided for multiple nav element
+* Landmarks not used
+### Keyboard
 * Links/buttons using incorrect markup
 * incorrect use of tabindex
+### Tables
 * Table headings and data not associated
+### Forms
 * Forms labels not associated with inputs - for and id
 * Placeholder used instead of label
 * Sets of radio buttons or checkboxes not using fieldset and legend
@@ -93,44 +102,51 @@ Barriers which are the responsibility of the designer rather than the developer
 * Required fields not indicated in markup - (which is better accessibility supported?)
 * Form hints not associated with inputs
 * Form errors not associated with fields
+### Images
 * Missing alt attribute
 * Alternative text duplicates text already on page
+* links and buttons missing accessible name - only communicated visually
+### Links
 * links wrapped around too many elements / content - eg link text and summary
-* title attribute used (only okay to use to give accessible name to a firm field)
 * duplicate links - eg image and text
-* Aural clutter caused by tool much structural HTML (eg links inside heading inside list and forms inside lists)
-* Landmarks not used
-* Appropriate titles not provided for multiple nav element
-* missing roles from landmarks (required to support IE). Ignore W3C conformance checker warning
 * skip link not working as no tabindex=-1 provided (need to check)
-* main element wrapped around navigation elements
+### Markup
+* Aural clutter caused by tool much structural HTML (eg links inside heading inside list and forms inside lists)
+* title attribute used (only okay to use to give accessible name to a firm field)
 
 ## Common CSS barriers
-* Foreground and background colour not set
+### Colour contrast
 * Forms inputs not having a border
 * Colour contrast not sufficient
+### Keyboard
 * Visible focus removed
+### Hidden content
 * Using display none to hide content that needs to be available to screen readers (e.g form label)
-* links and buttons missing accessible name - only communicated visually
+### Resizeable content
 * Setting height using pixels on containers which won't resize
 * Generating core content using CSS
+### User preferences support
+* Foreground and background colour not set
 * Using !important in CSS to set font size, foreground and background colour
 
 Take care of changing order of content using css - could result in issues for keyboard users and order of visual focus
 
-@todo: Investigate - does display:table result in screen readers treating that content as tables
-
 ## Common JS barriers
+## Updating content
 * Screen updates not announced - progress, loading
+* Content updating automatically with no way to stop
+## Keyboard
 * Focus not moved to new content - eg modal dialog and ajax content
 * Focus not constrained to dialogs
-* Form submits without button being selected
-* Video/audio auto playing
-* Content updating automatically
-* No way to stop moving content - eg carousel
-* Revealed content appears after button
 * link looks like button but button behaviour (space bar) not implemented
 * javascript keyboard short cuts don't work with windows screen readers - therefore musn't be the only way to do it (eg load more tweets)
+## Forms
+* Form submits without button being selected
+### Audio/Video
+* Video/audio auto playing
+
+## Not really relevant to GDS
+* Revealed content appears after button
 
 ## Common WAI-ARIA barriers
 * invalid aria attribute or value used (can be found with https://validator.w3.org/nu/)
@@ -151,32 +167,6 @@ Take care of changing order of content using css - could result in issues for ke
 * Captcha used 
 * Time limit set for submitting a form with no way to override or extend
 
-## Ideas for developer modules/workshops
-* Using progressive enhancement to get lots of accessibility for free
-* Understanding accessibility mechanics - accessibility tree, Accessible name, role and state, keyboard interaction
-* Keyboard interaction
-* Focus management
-* Intro to WAI-ARIA
-* WAI-ARIA misuse
-* Picking an automated accessibility testing tools
-* How to test for accessibility
-* How to use a screen reader
-* How to use a speech recognition software (Dragon)
-* How to use screen magnification software (ZoomText)
-* How to verify if you have an AT support issues (isolate problem in a test case, test it with a combination of AT and browsers, ask the community to discuss/validate).
-* How to report issues - browsers and ATs
-
-### Features
-* Forms
-* Tables
-
-### Leonie's suggestions
-* Accessibility mechanics (DOM, acc tree, platform acc APIs etc.).
-* Native HTML (semantics, keyboard focus/interaction etc.).
-* CSS (before/after, Flexbox, keyboard disconnect etc.).
-* Keyboard intercept chain (virtual buffers, keyboard chain in Win/Mac etc.).
-* Polyfilling accessibility (divs/spans, ARIA, JavaScript etc.).
-* Common design patterns on Gov.uk (example design patterns walkthrough/problem solving/code fixing etc.).
 
 ## Best practice notes
 * Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
