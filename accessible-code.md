@@ -34,12 +34,11 @@ Accessibility knowledge and experience is commonly low in developers.
 * Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
 * Help come up with solutions and fixes to issues identified by an audit or usability testing
 
-## Best practice notes
-* Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
+## Overview of accessibility requirements for a developer
 * Images have alternative text (so if you can't see the image you can still read the text).
 * Headings are correctly used (they're not just ordinary text made to look big and bold).
 * Headings correctly convey section structure.
-* Tables are used for laying out tabular information and have proper headings and summaries.
+* Tables are used only for laying out tabular information and have proper headings and summaries.
 * Groups of related items are marked up as lists (ordered or unordered as appropriate). 
 * Forms use correct markup so labels, hints and errors are associated with correct fields.
 * Most appropriate HTML elements are used for content and interactive elements
@@ -51,22 +50,16 @@ Accessibility knowledge and experience is commonly low in developers.
 * Text re-sizes according to user preference. 
 * WAI-ARIA is only added when it is needed
 * If WAI-ARIA is used it is used correctly
-* Run an automated tool such as aXe to identify common accessibility issues early and easily
-* Perform manual checks to identify issues that a tool can't pick up
-* Do some basic testing in JAWS and IE, NVDA and firefox and VoiceOver and Safari.
-* Do some testing in Dragon
-* Do some testing in ZoomText
 
-
-
-## How to build with accessibility in mind
+## Advice on how to build with accessibility in mind
 1. Add content in a logical order
 2. Pick most appropriate markup (HTML, aria landmark roles and and aria attributes not dependent on JS)
 3. Add CSS - ensure no barriers introduced
 4. Add JS - ensure no barriers introduced
-5. Add WAI-ARIA required with JS interaction (add with JS)
+5. Add WAI-ARIA required with JS interaction (add with JS) - ensure used correctly
 6. Check for accessibility issues
 
+# Common Barriers
 ## Common content barriers
 ### Caused by developer
 * Content added to source file in a non-logical order
@@ -175,26 +168,6 @@ Take care of changing order of content using css - could result in issues for ke
 ## Common Backend barriers
 * Captcha used 
 * Time limit set for submitting a form with no way to override or extend
-
-
-
-
-## How to check for accessibility issues
-1. Run an automated tool - aXe, Tenon - as part of build if possible. Feed back any issues to manufacturer.
-2. Run HTML validator
-3. Test with keyboard
-4. Check colour contrast
-5. Change colour - override CSS (firefox)
-6. Change colour - windows 10 + edge
-7. Check with no colour
-8. Test for zoom
-9. Test for text resize in the browser - http://www.bbc.co.uk/guidelines/futuremedia/accessibility/html/resize-zoom.shtml https://alastairc.ac/2013/08/browser-zoom-great-for-accessibility/
-10. Turn of CSS / run in Lynx
-11. Inspect accessible name, role and state - chrome
-12. Check WCAG compliance using a manual checklist (18F / NZGOV)
-13. Check in screen readers
-14. Check with voice recognition
-15. Check with screen magnification
 
 ## WCAG success criteria related to code and developers
 ### Level A
