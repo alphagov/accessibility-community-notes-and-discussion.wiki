@@ -21,6 +21,7 @@
 * [[Help for developers]]
 * [[Empathy Lab]]
 * [[Diverse workforce]]
+* [[Modes of interaction]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
