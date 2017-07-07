@@ -13,7 +13,7 @@ Accessibility knowledge and experience is commonly low in developers.
 
 ## What a developer building a web interface should know
 * A developer's responsibility with regard to accessibility
-* To different modes of interaction (input/output - assistive tech)
+* To different [[modes of interaction]] (input/output - assistive tech)
 * The Web Content Accessibility Guidelines
 * It's easy to accidentally introduce barriers in your HTML, CSS, JS and WAI-ARIA
 * Following some basic principles will make you life easier - progressive enhancement, semantic HTML, the [rules of WAI-ARIA](https://www.w3.org/TR/using-aria/)
@@ -34,20 +34,30 @@ Accessibility knowledge and experience is commonly low in developers.
 * Check the accessibility of an implementation, using a number of techniques (automated accessibility tool and manual checks) and fix any issues identified
 * Help come up with solutions and fixes to issues identified by an audit or usability testing
 
-## Modes of interaction
-### input mechanisms
-* Use a keyboard
-* Use touch
-* Use speech recognition - dragon, windows speech recognition, dictation
-  * also Speech assistance -  Siri, Google Talk, Cortana 
-  * and Voice interfaces - Alexa and Google Home
-* Alternate input devices - sip and puff, eye gaze tracking, switch device (on screen keyboard)
-### Output mechanisms
-* Increase font size
-* Change colours
-* Use screen magnification
-* Use Text to audio - screen reader, literacy software
-* Use Text to touch - electronic braille
+## Best practice notes
+* Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
+* Images have alternative text (so if you can't see the image you can still read the text).
+* Headings are correctly used (they're not just ordinary text made to look big and bold).
+* Headings correctly convey section structure.
+* Tables are used for laying out tabular information and have proper headings and summaries.
+* Groups of related items are marked up as lists (ordered or unordered as appropriate). 
+* Forms use correct markup so labels, hints and errors are associated with correct fields.
+* Most appropriate HTML elements are used for content and interactive elements
+* HTML sectioning elements are used to structure landmark chunks of the page.
+* Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
+* Information that is communicated visually is also provided in code (so can be announced by screen readers)
+* Everything works with a keyboard, with no keyboard traps
+* Everything works with touch.
+* Text re-sizes according to user preference. 
+* WAI-ARIA is only added when it is needed
+* If WAI-ARIA is used it is used correctly
+* Run an automated tool such as aXe to identify common accessibility issues early and easily
+* Perform manual checks to identify issues that a tool can't pick up
+* Do some basic testing in JAWS and IE, NVDA and firefox and VoiceOver and Safari.
+* Do some testing in Dragon
+* Do some testing in ZoomText
+
+
 
 ## How to build with accessibility in mind
 1. Add content in a logical order
@@ -132,20 +142,19 @@ Barriers which are the responsibility of the designer rather than the developer
 Take care of changing order of content using css - could result in issues for keyboard users and order of visual focus
 
 ## Common JS barriers
-## Updating content
+### Updating content
 * Screen updates not announced - progress, loading
 * Content updating automatically with no way to stop
-## Keyboard
+### Keyboard
 * Focus not moved to new content - eg modal dialog and ajax content
 * Focus not constrained to dialogs
 * link looks like button but button behaviour (space bar) not implemented
 * javascript keyboard short cuts don't work with windows screen readers - therefore musn't be the only way to do it (eg load more tweets)
-## Forms
+### Forms
 * Form submits without button being selected
 ### Audio/Video
 * Video/audio auto playing
-
-## Not really relevant to GDS
+### Not really relevant to GDS
 * Revealed content appears after button
 
 ## Common WAI-ARIA barriers
@@ -168,28 +177,7 @@ Take care of changing order of content using css - could result in issues for ke
 * Time limit set for submitting a form with no way to override or extend
 
 
-## Best practice notes
-* Start with content in the correct order, then add the most appropriate HTML elements, then style with CSS and then enhance with JavaScript, add WAI-ARIA if needed (Progressive enhancement)
-* Images have alternative text (so if you can't see the image you can still read the text).
-* Headings are correctly used (they're not just ordinary text made to look big and bold).
-* Headings correctly convey section structure.
-* Tables are used for laying out tabular information and have proper headings and summaries.
-* Groups of related items are marked up as lists (ordered or unordered as appropriate). 
-* Forms use correct markup so labels, hints and errors are associated with correct fields.
-* Most appropriate HTML elements are used for content and interactive elements
-* HTML sectioning elements are used to structure landmark chunks of the page.
-* Visual presentation is defined in 'stylesheets' and is not embedded in the pages.
-* Information that is communicated visually is also provided in code (so can be announced by screen readers)
-* Everything works with a keyboard, with no keyboard traps
-* Everything works with touch.
-* Text re-sizes according to user preference. 
-* WAI-ARIA is only added when it is needed
-* If WAI-ARIA is used it is used correctly
-* Run an automated tool such as aXe to identify common accessibility issues early and easily
-* Perform manual checks to identify issues that a tool can't pick up
-* Do some basic testing in JAWS and IE, NVDA and firefox and VoiceOver and Safari.
-* Do some testing in Dragon
-* Do some testing in ZoomText
+
 
 ## How to check for accessibility issues
 1. Run an automated tool - aXe, Tenon - as part of build if possible. Feed back any issues to manufacturer.
