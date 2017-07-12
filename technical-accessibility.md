@@ -20,6 +20,9 @@ to people without disabilities.
 * [WCAG 2.1 Quick Guide](http://davidmacd.com/blog/wcag-2.1-quick-guide.html)
 * [Denis Boudreau's a11yTips](http://dboudreau.tumblr.com/archive)
 * [WCAG 2.0 - Perceivable(VIDEO)](https://www.youtube.com/watch?v=hXJ5vDVprp0)
+* [Accessibility cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/)
+* [WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
+
 
 ## JSON
 * [The WCAG Standard in a JSON format](https://github.com/karlgroves/wcag-as-json/blob/master/wcag.json)
