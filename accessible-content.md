@@ -215,6 +215,8 @@ When content is displayed in a language that is different from the primary langu
 * [W3C: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [How to write accessible content](https://knowhownonprofit.org/how-to/how-to-write-accessible-web-content)
 * [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
+* [Blackboard: Write Accessible Content](https://help.blackboard.com/Accessibility/Write_Accessible_Content)
+* [Blackboard: Design Accessible Content](https://help.blackboard.com/Accessibility/Design_Accessible_Content)
 * [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/)
 * [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
 * [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
@@ -225,17 +227,27 @@ When content is displayed in a language that is different from the primary langu
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
 * [Interactive WCAG 2.0 - filtered by responsibility: content](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
 
-### Reading Age and Literacy
+### Literacy
+* [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
 *  [Specifying a reading age for web content](http://contentdesign.london/reading/specifying-a-reading-age-for-web-content/)
 * [How many illiterate adults are there in England?](http://www.literacytrust.org.uk/adult_literacy/illiterate_adults_in_england)
 * [Vocabulary Development (PDF) ](https://www.superduperinc.com/handouts/pdf/149_vocabularydevelopment.pdf)
 
-### Blog Posts
-* [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
+### Contractions
 * [Using contractions could be making your writing inaccessible](https://medium.com/@joanne.schofield/using-contractions-could-be-making-your-writing-inaccessible-4034bb3cd76a)
+
+### Screen readers
 * [How to create content that works well with screen readers](https://accessibility.blog.gov.uk/2017/02/08/advice-for-creating-content-that-works-well-with-screen-readers/)
+* [Writing to be read… by a screen reader](https://blogs.libraries.indiana.edu/redux/2017/02/23/writing-to-be-read-by-a-screen-reader/)
+* [Designing for Screen Reader Compatibility](http://webaim.org/techniques/screenreader/)
+
+## Courses
+* [Funka: Publishing Accessible Content](http://www.funka.com/en/we-offer/training/redaktionella-utbildningar/publishing-accessible-content/)
+
+## Research
+* [Funka: Information that reaches all users](http://www.funka.com/en/our-assignments/research-and-innovation/archive---research-projects/information-that-reaches-all-users/)
+* [Funka: New project about understandable information](http://www.funka.com/en/our-assignments/research-and-innovation/archive---research-projects/new-project-about-understandable-information/)
 
 ## Tools
 * [Simple Writer](http://xkcd.com/simplewriter/)
 * [Hemingway App](http://www.hemingwayapp.com/)
-
