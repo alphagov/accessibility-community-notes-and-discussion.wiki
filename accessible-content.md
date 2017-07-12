@@ -194,36 +194,41 @@ When content is displayed in a language that is different from the primary langu
 * [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
 
 ## Other useful resources
+
 ### Context
-* [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/) - article
+* [Design to Read: Guidelines for People Who Do Not Read Easily](http://uxpamagazine.org/people_who_do_not_read_easily/)
+* [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
 * [The Impact of Literacy on Usable and Accessible Electronic Voting](https://www.researchgate.net/publication/279447226_The_Impact_of_Literacy_on_Usable_and_Accessible_Electronic_Voting)
+* [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/) 
+
 ### Plain Language
-* [plain language.gov](http://www.plainlanguage.gov/)
-* [Plain language checklist](http://centerforplainlanguage.org/5-steps-to-plain-language/)
-* [Plain English Campaign: Free guides](http://www.plainenglish.co.uk/free-guides.html)
+* [Five Steps to Plain Language](http://centerforplainlanguage.org/5-steps-to-plain-language/)
 * [How to write in plain English](http://www.plainenglish.co.uk/files/howto.pdf)
-### Tips
+* [Plain English Campaign: Free guides](http://www.plainenglish.co.uk/free-guides.html)
+* [plain language.gov](http://www.plainlanguage.gov/)
+
+### Readble content
+* [Writing in a readable style](http://4syllables.com.au/resources/readable-tips/)
+
+### Guidance
 * [MailChimp: Writing for Accessibility](http://styleguide.mailchimp.com/writing-for-accessibility/)
 * [W3C: Tips on Writing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/writing.html)
 * [How to write accessible content](https://knowhownonprofit.org/how-to/how-to-write-accessible-web-content)
 * [Writing Accessible Content](https://foxland.fi/writing-accessible-content/)
+* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/)
+* [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
+* [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
+* [Video: Writing Government Information for People with Disabilities](http://equalentry.com/writing-government-information-for-people-with-disabilities/?platform=hootsuite)
 
 ### WCAG
-* [WCAG 2.0 filtered by content role](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
-
-### TO SORT
-* [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
 * [Accessibility checklist for web writers](http://4syllables.com.au/resources/accessibility-checklist/)
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
-* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/)
-* [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
-* [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
-* [Writing in a readable style](http://4syllables.com.au/resources/readable-tips/)
-* [Specifying a reading age for web content](http://contentdesign.london/reading/specifying-a-reading-age-for-web-content/)
+* [Interactive WCAG 2.0 - filtered by responsibility: content](http://code.viget.com/interactive-wcag/#responsibility=content&level=aaa)
+
+### Reading Age and Literacy
+*  [Specifying a reading age for web content](http://contentdesign.london/reading/specifying-a-reading-age-for-web-content/)
 * [How many illiterate adults are there in England?](http://www.literacytrust.org.uk/adult_literacy/illiterate_adults_in_england)
 * [Vocabulary Development (PDF) ](https://www.superduperinc.com/handouts/pdf/149_vocabularydevelopment.pdf)
-* [NDA: Content provider's introduction and index](http://universaldesign.ie/Technology-ICT/Web-accessibility-techniques/Content-provider-s-introduction-and-index/)
-* [Writing Government Information for People with Disabilities](http://equalentry.com/writing-government-information-for-people-with-disabilities/?platform=hootsuite)
 
 ### Blog Posts
 * [Writing content for everyone](https://gds.blog.gov.uk/2016/02/23/writing-content-for-everyone/)
