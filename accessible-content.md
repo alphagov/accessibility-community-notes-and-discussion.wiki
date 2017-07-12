@@ -215,7 +215,7 @@ When content is displayed in a language that is different from the primary langu
 * [Writing election information that everyone can read](http://civicdesign.org/writing-election-information-that-everyone-can-read/)
 * [Accessibility checklist for web writers](http://4syllables.com.au/resources/accessibility-checklist/)
 * [Accessibility evaluation for web writers](http://4syllables.com.au/articles/writers-accessibility-evaluation/)
-* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-
+* [NZGOVT: Web accessibility for content editors](http://govtnz.github.io/web-standards/guidance/quick-reference/)
 * [Responsibility for accessible content](https://alastairc.ac/2007/07/responsibility-for-accessible-content/)
 * [10 Simple Things Writers Can Do To Improve Web Accessibility](http://www.seamlesscms.com/Insights/Content-Accessibility)
 * [Writing in a readable style](http://4syllables.com.au/resources/readable-tips/)
