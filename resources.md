@@ -29,6 +29,7 @@
 * [Teach Access Tutorial](https://teachaccess.github.io/tutorial/)
 * [Google: Web fundamentals - Accessibility](https://developers.google.com/web/fundamentals/accessibility/)
 * [Professional Web Accessibility Auditing Made Easy](https://learn.canvas.net/courses/1169)
+* [Microsoft/Edx - Introduction to Web Accessibility](https://www.edx.org/course/introduction-web-accessibility-microsoft-dev240x#)
 
 #### Videos and screen casts
 * [udacity: Web Accessibility by  Google](https://www.udacity.com/course/web-accessibility--ud891)
