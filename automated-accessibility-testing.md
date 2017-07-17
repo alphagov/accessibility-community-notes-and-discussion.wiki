@@ -4,6 +4,9 @@
 * [Should you use more than one accessibility testing tool?](http://www.karlgroves.com/2016/08/13/should-you-use-more-than-one-accessibility-testing-tool/)
 * [What we found when we tested tools on the world’s least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
+## WCAG Accessibility Conformance Testing (ACT) Task Force
+* [Accessibility Conformance Testing Rules Format](https://w3c.github.io/wcag-act/act-rules-format.html)
+
 ## Our Audit
 * [Accessibility tool audit](https://alphagov.github.io/accessibility-tool-audit/)
 * [alphagov/accessibility-tool-audit](https://github.com/alphagov/accessibility-tool-audit)
