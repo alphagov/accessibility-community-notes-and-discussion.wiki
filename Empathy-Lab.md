@@ -21,6 +21,12 @@ Inspired by Facebook we are building an empathy lab at GDS (SEE BELOW FOR DETAIL
 
 Has Karwai done her POUR Poster yet?
 
+#### Web Accessibility for Designers - WebAM
+![An infographic that highlights a few important principles of accessible design](http://webaim.org/resources/designers/media/designers.png)
+
+#### 10 Simple Things Writers Can Do To Improve Web Accessibility 
+![An infographic that highlights 10 tips for accessible content](http://www.seamlesscms.com/files/assets/seamlesscms/insights/accessibility/10_point_content_accessibility_checklist_poster_800px.jpg)
+
 ## The Facebook Empathy lab
 
 ![The empathy lab has posters with stats of AT usage](http://i1-news.softpedia-static.com/images/news2/Facebook-s-Empathy-Lab-Makes-Things-Easier-for-Disabled-Users-477420-2.jpg)
