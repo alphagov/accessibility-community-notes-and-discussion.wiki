@@ -1,0 +1,2 @@
+* [TPG: ARIA alert support](https://www.paciellogroup.com/blog/2017/04/aria-alert-support/)
+* [MDN: Using the alert role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_alert_role#Example_1_Adding_the_role_in_the_HTML_code)
