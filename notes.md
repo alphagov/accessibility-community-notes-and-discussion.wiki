@@ -82,6 +82,7 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Procurement resources|procurement]]
 
 ## Features
+* [[Alerts|alerts]]
 * [[Alternative formats|alternative-formats]]
 * [[Captcha|captcha]]
 * [[Office documents|office-documents]]
