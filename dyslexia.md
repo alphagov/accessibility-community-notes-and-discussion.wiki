@@ -31,6 +31,7 @@ Source: [Home Office Digital: Design for people with dyslexia (PDF)](https://git
 * [About Dyslexia](http://www.dyslexia.com/about-dyslexia/)
 * [6 Surprising Bad Practices That Hurt Dyslexic Users](http://uxmovement.com/content/6-surprising-bad-practices-that-hurt-dyslexic-users/)
 * [Accessibility tips for people with dyslexia](http://simplyaccessible.com/article/user-needs-dyslexia/)
+* [Social And Emotional Problems Related To Dyslexia- Term Life](http://www.mrhealthhub.info/2016/12/08/social-and-emotional-problems-related-to-dyslexia-term-life/)
 
 ## Organisations
 * [British Dyslexia Association](http://www.bdadyslexia.org.uk/)
