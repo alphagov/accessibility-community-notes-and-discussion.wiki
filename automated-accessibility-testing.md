@@ -14,8 +14,9 @@
 ## Tools
 
 ### Not yet evaluated
-* [ASLint](https://www.aslint.org/)
 * [Siteimprove Accessibility Checker](https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc)
+* [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
+* [ASLint](https://www.aslint.org/)
 * [Functional Accessibility Evaluator 2.0](https://fae.disability.illinois.edu/rulesets/)
 * [AInspector Sidebar](http://ainspector.github.io/)
 * [WorldSpace Attest DevTools](https://chrome.google.com/webstore/detail/worldspace-attest-devtool/lfmcehohgifnaodaogknapedjiaoebgo?hl=en-US&gl=US)
