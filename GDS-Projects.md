@@ -76,3 +76,12 @@ https://registers-docs.cloudapps.digital/
 
 ### Technical documentation for GOV.UK PaaS
 https://docs.cloud.service.gov.uk
+
+## Verify
+https://govuk-verify.cloudapps.digital/
+
+### Verify Docs (Read the docs)
+http://alphagov.github.io/rp-onboarding-tech-docs/index.html
+
+## Verify Local
+http://verify-local-patterns.herokuapp.com/ (requires username and password)
