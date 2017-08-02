@@ -1,6 +1,6 @@
 ## Blogs
-https://gds.blog.gov.uk/
-https://userresearch.blog.gov.uk/
+* https://gds.blog.gov.uk/
+* https://userresearch.blog.gov.uk/
 
 ## Campaigns
 * https://act.campaign.gov.uk/
