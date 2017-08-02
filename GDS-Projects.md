@@ -30,7 +30,7 @@ https://gsd-view-data.cloudapps.digital/ (requires username and password)
 https://jobs.jobvite.com/gds/
 
 ## Notify (App)
-* https://www.tax.service.gov.uk/ida/sa/login (transaction)
+https://www.tax.service.gov.uk/ida/sa/login (transaction)
 
 ## Pay (App)
 https://selfservice.payments.service.gov.uk/login (transaction)
