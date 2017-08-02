@@ -14,9 +14,6 @@ https://www.digitalmarketplace.service.gov.uk/
 ## Frontend
 https://govuk-frontend-review.herokuapp.com/
 
-## Gelato - Pay API Docs
-https://gds-payments.gelato.io/docs/versions/1.0.0
-
 ## GOV.UK
 https://www.gov.uk
 
@@ -33,8 +30,50 @@ https://gsd-view-data.cloudapps.digital/ (requires username and password)
 https://jobs.jobvite.com/gds/
 
 ## Notify (App)
-* https://www.signin.service.gov.uk/start
-* https://www.signin.service.gov.uk/dechrau
+* https://www.tax.service.gov.uk/ida/sa/login (transaction)
 
+## Pay (App)
+https://selfservice.payments.service.gov.uk/login (transaction)
 
+### Pay Docs (Gelato)
+https://gds-payments.gelato.io/docs/versions/1.0.0
+
+## Performance
+https://www.gov.uk/performance
+
+### Performance Docs (Read the Docs)
+http://performance-platform.readthedocs.io/en/latest/
+
+## Prototype kit
+https://govuk-prototype-kit.herokuapp.com/docs
+
+## Register
+### Local authority type register
+https://local-authority-type.register.gov.uk/
+
+## Registers
+https://registers.cloudapps.digital/
+
+## Service Manual
+https://www.gov.uk/service-manual
+
+## Service ToolKit
+https://www.gov.uk/service-toolkit
+
+### Notify
+https://www.notifications.service.gov.uk/
+
+### Pay
+https://www.payments.service.gov.uk/
+
+### Platform as a Service (PaaS)
+https://www.cloud.service.gov.uk/
+
+## Tech Docs
+
+### API documentation for registers
+https://registers-docs.cloudapps.digital/
+
+### Technical documentation for GOV.UK PaaS
+https://docs.cloud.service.gov.uk
 
