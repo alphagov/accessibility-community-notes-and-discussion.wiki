@@ -24,6 +24,8 @@
 * [[Modes of interaction]]
 * [[How to check for accessibility issues]]
 * [[Video on GOV.UK]]
+* [[GDS Projects]]
+* [[GDS Publishing Tools]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
