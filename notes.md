@@ -94,4 +94,5 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Tables|tables]]
 * [[Colour|colour]]
 * [[Video|Video]]
+* [[Images|Images]]
 
