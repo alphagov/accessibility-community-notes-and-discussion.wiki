@@ -1,0 +1,7 @@
+* [Creating modal windows and intersititials](http://haltersweb.github.io/Accessibility/dialog.html)
+* [Advanced ARIA Tip #2: Accessible modal dialogs](https://www.marcozehe.de/2015/02/05/advanced-aria-tip-2-accessible-modal-dialogs/)
+* [How To Make Modal Windows Better For Everyone](https://www.smashingmagazine.com/2014/09/making-modal-windows-better-for-everyone/)
+* [Using the dialog role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_dialog_role)
+* [How to Build WAI-ARIA Modal Alert Dialogs: A11y Support Series](https://www.deque.com/blog/aria-modal-alert-dialogs-a11y-support-series-part-2/)
+* [Creating An Accessible Modal Dialog](https://bitsofco.de/accessible-modal-dialog/)
+* [Accessibility in modal dialogs](https://clearleft.com/posts/416)
