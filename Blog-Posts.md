@@ -34,6 +34,7 @@
 ### User Research
 * [Experiencing digital accessibility first-hand](https://accessibility.blog.gov.uk/2016/05/18/experiencing-digital-accessibility-first-hand/)
 * [Research with blind users on mobile devices](https://accessibility.blog.gov.uk/2016/06/09/research-with-blind-users-on-mobile-devices/)
+* [User research with people who are deafblind: it makes Sense](https://dwpdigital.blog.gov.uk/2015/08/07/user-research-with-people-who-are-deafblind-it-makes-sense/)
 
 ### Accessibility team projects
 #### Assistive Technology Survey
