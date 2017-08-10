@@ -27,6 +27,7 @@
 * [[GDS Projects]]
 * [[GDS Publishing Tools]]
 * [[Acceptance criteria]]
+* [[X-gov Meetups]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
@@ -45,7 +46,6 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Accessibility audit (Standards Review)|accessibility-audit]]
 * [[Usability testing|usability-testing]]
 * [[User feedback|user-feedback]]
-* [[X-gov Meetups]]
 
 ## Best practice by impairment
 
