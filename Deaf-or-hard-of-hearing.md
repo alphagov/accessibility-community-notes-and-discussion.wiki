@@ -1,5 +1,11 @@
 ## Related resources
 
+Here's a BSL video on Facebook - looking at the comments you can really see that English is a second language:
+https://www.facebook.com/100011667779147/videos/454557151609873/
+
+
+* [Government response: Market review of British Sign Language and communications provision for people who are deaf or have hearing loss](https://www.gov.uk/government/consultations/communications-for-people-who-are-deaf-or-have-hearing-loss-market-review)
+
 ### Articles
 * [Deafness and the User Experience](http://alistapart.com/article/deafnessandtheuserexperience)
 * [“Hard of Hearing,” “Hearing Impaired” or “Deaf”—Which Is Correct?](http://hearinglosshelp.com/blog/hard-of-hearing-hearing-impaired-or-deaf-which-is/)
