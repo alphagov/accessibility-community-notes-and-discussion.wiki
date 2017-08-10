@@ -15,6 +15,8 @@ https://www.facebook.com/100011667779147/videos/454557151609873/
 * [Summary of responses : Market review of British Sign Language and communications provision for people who are deaf or have hearing loss](https://www.gov.uk/government/consultations/communications-for-people-who-are-deaf-or-have-hearing-loss-market-review) - 142 page report includes information on British Sign Language and communications provision  (demand, supply, technology, forward look) and Communication Support Workers.
 ### Articles
 * [Deafness and the User Experience](http://alistapart.com/article/deafnessandtheuserexperience)
+* [Sounding out the web: accessibility for deaf and hard of hearing people [Part 1]](https://www.paciellogroup.com/blog/2017/02/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-1/)
+* [Sounding out the web: accessibility for deaf and hard of hearing people [Part 2]](https://www.paciellogroup.com/blog/2017/03/sounding-out-the-web-accessibility-for-deaf-and-hard-of-hearing-people-part-2/)
 * [“Hard of Hearing,” “Hearing Impaired” or “Deaf”—Which Is Correct?](http://hearinglosshelp.com/blog/hard-of-hearing-hearing-impaired-or-deaf-which-is/)
 
 ### Studies
