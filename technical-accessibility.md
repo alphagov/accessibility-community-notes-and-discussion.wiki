@@ -23,6 +23,9 @@ to people without disabilities.
 * [Accessibility cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/)
 * [WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
 
+### WCAG 2.1
+* [WCAG 2.1: The final list of candidate Success Criteria is here ](http://davidmacd.com/blog/wcag-2.1-quick-guide.html)
+* [What’s New in WCAG 2.1](http://adrianroselli.com/2017/08/whats-new-in-wcag-2-1.html)
 
 ## JSON
 * [The WCAG Standard in a JSON format](https://github.com/karlgroves/wcag-as-json/blob/master/wcag.json)
