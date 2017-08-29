@@ -1,7 +1,7 @@
 ## GDS Resources
 * Making a service accessible
 * Understanding WCAG
-* Jennifer's docs
+* Jennifer's new developer guidance
 
 ## GDS Training
 * Understanding Accessibility Presentation
