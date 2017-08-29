@@ -20,4 +20,7 @@
 
 ## To do
 * Find good videos/resources for learning to use AT (eg a video of how to use VoiceOver)
+* Book developer workshops 
+* Feed in to [Tech learning pathway](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!forum/gds-tech-learning-path-discuss)
+* Feed in to [The GDS Way guidance](https://gds-way.cloudapps.digital/)
 
