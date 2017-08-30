@@ -13,6 +13,7 @@
 * [aXe core Tutorial and Q&A with Marcy Sutton](https://www.youtube.com/watch?v=hWMc5HFk34A)
 * [18F Accessibility Guide: Checklist](https://accessibility.18f.gov/checklist/)
 * [BBC News Accessibility: Accessibility and Testing with Assistive Technology](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-assistive-technology)
+* [WebAIR: Web Accessibility Information Resource](https://www.cs.york.ac.uk/hci/webair/)
 
 ## Support
 * Monday Accessibility Workshops
