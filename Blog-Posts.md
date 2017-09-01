@@ -54,6 +54,9 @@
 ## GDS Engagement
 * [How to make blog posts accessible](https://gdsengagement.blog.gov.uk/2016/11/28/how-to-make-blog-posts-accessible/)
 
+## GOV.UK Verify
+* [Accessibility research for GOV.UK Verify](https://identityassurance.blog.gov.uk/2016/06/02/accessibility-research-for-gov-uk-verify/)
+
 ## Medium
 * [Using contractions could be making your writing inaccessible](https://medium.com/@joanne.schofield/using-contractions-could-be-making-your-writing-inaccessible-4034bb3cd76a)
 
