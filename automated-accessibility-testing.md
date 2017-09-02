@@ -1,6 +1,7 @@
 ## Articles
 
 * [Accessibility Evaluation Tools](http://webaim.org/articles/tools/)
+* [Web Accessibility Testing: What Can be Tested and How](http://www.karlgroves.com/2012/09/15/accessibility-testing-what-can-be-tested-and-how/)
 * [Should you use more than one accessibility testing tool?](http://www.karlgroves.com/2016/08/13/should-you-use-more-than-one-accessibility-testing-tool/)
 * [What we found when we tested tools on the world’s least-accessible webpage](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/)
 
@@ -18,7 +19,6 @@
 * [alphagov/accessibility-tool-audit](https://github.com/alphagov/accessibility-tool-audit)
 
 ## Tools
-
 ### Not yet evaluated
 * [Siteimprove Accessibility Checker](https://chrome.google.com/webstore/detail/siteimprove-accessibility/efcfolpjihicnikpmhnmphjhhpiclljc)
 * [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
