@@ -1,7 +1,8 @@
 Things to consider:
-* appearance
-* text
+* appearance - distinguishable
+* text 
 * duplication
+* don't wrap a block of text
 * destination format and size
 * new window
 * what is required by WCAG and what is best practice
