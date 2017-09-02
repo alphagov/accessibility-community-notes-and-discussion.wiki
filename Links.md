@@ -5,11 +5,9 @@ Things to consider:
 * duplication
 * destination format and size
 * new window
-
 * keyboard focusable
 * hit size
 * don't wrap a block of text
-
 * what is required by WCAG and what is best practice
 
 Context:
