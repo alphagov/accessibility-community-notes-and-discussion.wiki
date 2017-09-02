@@ -26,6 +26,7 @@ YouTube is now pretty accessible (we need to check) - could we stop using nomens
 a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
 
 ## Resources
+* [What does WCAG compliance look like?](http://www.ai-media.tv/web-content-accessibility-guidelines-wcag/) - Captions and Audio Description
 * [Accessible media player resources and demos](http://www.iheni.com/accessible-media-player-resources/)
 
 ### Captions
