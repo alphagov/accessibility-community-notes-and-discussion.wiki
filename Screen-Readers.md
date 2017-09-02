@@ -20,6 +20,7 @@ A screen reader does 3 main things:
 * [BBC News: Accessibility and Supported Assistive Technology](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-supported-assistive-technology)
 
 ### JAWS
+* [VIDEO: JAWS (Job Access With Speech) Introduction](https://www.youtube.com/watch?v=cJV3_rGtSxA)
 * [WebAIM: Using JAWS to Evaluate Web Accessibility](http://webaim.org/articles/jaws/)
 * [BBC News: Accessibility and Testing with Jaws](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-jaws)
 
