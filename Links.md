@@ -17,3 +17,12 @@ Context:
 * People using speech recognition such as Dragon
 * People who are colour blind
 * People that have limited motor control
+
+## Resources
+* [WebAIR: Links](https://www.cs.york.ac.uk/hci/webair/index.htm#content_type_links)
+
+## To do
+* For each thing that is best practice identify if it is WCAG 2.0, 2.1, A, AA, AAA or just best practice
+
+
+
