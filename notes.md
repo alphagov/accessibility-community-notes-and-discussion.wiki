@@ -18,6 +18,7 @@
 * [[BDF Technology Taskforce Guides]]
 * [[BDF Resources]]
 * [[Blog Posts]]
+* [[Video presentations]]
 * [[Help for developers]]
 * [[Empathy Lab]]
 * [[Diverse workforce]]
