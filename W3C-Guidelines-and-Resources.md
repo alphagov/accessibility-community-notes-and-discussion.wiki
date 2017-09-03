@@ -1,0 +1,2 @@
+* [User Agent Accessibility Guidelines (UAAG) 2.0](https://www.w3.org/TR/UAAG20/)
+* [UAAG 2.0 Reference: Explanations, Examples, and Resources for User Agent Accessibility Guidelines 2.0](https://www.w3.org/TR/UAAG20-Reference/)
