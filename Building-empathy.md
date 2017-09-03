@@ -1,0 +1,2 @@
+* [Funkify](http://www.funkify.org/) - plugin for Chrome that helps you experience the web and interfaces through the eyes of extreme users with different abilities and disabilities.
+* [Empathy Prompts](https://empathyprompts.net) - Ideas to help consider Inclusive Design principles when making things for others to use. [github repo](https://github.com/ericwbailey/empathy-prompts), [about](https://github.com/ericwbailey/empathy-prompts#readme)
