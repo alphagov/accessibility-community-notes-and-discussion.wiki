@@ -21,6 +21,7 @@
 * [[Video resources]]
 * [[Help for developers]]
 * [[Empathy Lab]]
+* [[Building empathy]]
 * [[Diverse workforce]]
 * [[Modes of interaction]]
 * [[How to check for accessibility issues]]
