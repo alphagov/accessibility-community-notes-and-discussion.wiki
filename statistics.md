@@ -39,6 +39,15 @@ benefit from hearing aids
 ### Cognitive
 * About 985,000 people in England have a learning disability (2 per cent of the population) -  2010: Key facts about disability
 
+#### Learning disability
+Within the UK, one in 50 people have a learning disability and 66% of people with a learning disability want to work. But from statistics we see evidence of a disability employment gap, more so with learning disabilities.
+
+Only 17% of all adults with a learning disability in England are in paid work. (Emerson and Hatton 2008)
+ 
+Only 47% of people aged 16 to 64 with any type of disability in Great Britain are in paid work. (ONS 2016a)
+
+http://mailchi.mp/businessdisabilityforum/business-disability-forum-podcast-series-workplace-adjustments-a-whole-organisation-approach-2403441?e=5737f9415e
+
 ### Physical
 * There are 577,000 people in the UK receive benefits as a result of having problems with mobility.
 * There are around 1.2 million wheelchair users in the UK, roughly 2 per cent of UK population 
