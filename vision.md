@@ -7,6 +7,9 @@ These measurements will help your ophthalmologist determine whether you’re eli
 
 http://www.nhs.uk/conditions/Visual-impairment/Pages/Introduction.aspx
 
+1 in 5 people will live with sight loss in their lifetime. Having an eye test can be the first step to saving your sight
+- RNIB https://twitter.com/RNIB/status/905822721056976897
+
 ## Resources
 * [RNIB: The stats you really need to know about people with sight loss](http://www.rnib.org.uk/nb-online/eye-health-statistics)
 * [Low Vision - The Essential Guide for Ophthalmologists](https://www.rcophth.ac.uk/wp-content/uploads/2014/08/2012_EXE_225_Low_Vision_BookD5-v4.pdf)
