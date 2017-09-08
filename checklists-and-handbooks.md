@@ -1,4 +1,5 @@
 ## Checklists
+* [IT Accessibility Checklist](http://www.washington.edu/accessibility/checklist/)
 * [18F accessibility checklist](https://pages.18f.gov/accessibility/checklist/)
 * [Voxmedia Accessibility Guidelines](http://accessibility.voxmedia.com/)
 * [WebAIM's WCAG 2.0 Checklist](http://webaim.org/standards/wcag/checklist)
