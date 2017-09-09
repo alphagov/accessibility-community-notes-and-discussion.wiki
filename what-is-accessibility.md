@@ -38,6 +38,9 @@ http://www.accessibilityassociation.org/content.asp?contentid=1
 
 https://lists.w3.org/Archives/Public/w3c-wai-ig/2017AprJun/0083.html
 
+### Laura Kalbag
+The degree to which an environment is usable by as many people as possible
+
 ### Barclays
 
 "ICT Accessibility is about ensuring that our internet sites and systems are easy to see, hear,
@@ -196,3 +199,4 @@ For example, people that are dyslexic (10% of population) and people on the auti
 * [CAB: An Introduction to Digital Accessibility](https://vimeo.com/127940467)
 * [AbilityNet: Accessibility - What does it all mean?](https://www.youtube.com/watch?v=EfohnZcmt-c&feature=youtu.be)
 * [Everyone is different!](https://www.youtube.com/watch?v=WL1GMBbz9OM)
+* [Reframing Accessibility for the Web](https://alistapart.com/article/reframing-accessibility-for-the-web)
