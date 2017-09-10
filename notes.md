@@ -97,6 +97,7 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Alerts|alerts]]
 * [[Alternative formats|alternative-formats]]
 * [[Captcha|captcha]]
+* [[Date Picker]]
 * [[Office documents|office-documents]]
 * [[PDF|pdf]]
 * [[Easy Read|easy-read]]
