@@ -109,4 +109,6 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Links]]
 * [[Buttons]]
 * [[Hidden content]]
+* [[Charts]]
+* [[Maps]]
 
