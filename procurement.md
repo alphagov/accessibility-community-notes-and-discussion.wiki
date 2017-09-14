@@ -24,6 +24,7 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 * [Accessibility in IT Procurement Part 2](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/136/Accessibility-in-IT-Procurement-Part-2)
 * [Accessibility Contracting Best Practices](https://github.com/mgifford/a11y-contracting)
 * [Throwing Your Organization’s Money Away Or Why Must Your Organization Pay to Test Accessibility of IT Products and Services It Purchases??](https://jeffklinesstrategicitaccessibilityblog.wordpress.com/2017/09/05/throwing-your-organizations-money-away-or-why-must-your/amp/)
+* [Do you really care about accessibility? Stop box ticking!](https://boagworld.com/accessibility/really-care-accessibility-stop-box-ticking/)
 
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
