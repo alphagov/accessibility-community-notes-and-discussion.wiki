@@ -18,10 +18,12 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 * [[Australian Government: Accessibility for Web related ICT Procurements |https://www.dto.gov.au/files/Accessibility-for-Web-related-ICT-Procurement.pdf]]
 * [NC State University - Procurement](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/procurement/)
 * [Minnesota it services: Procurement for accessible IT products and services](https://mn.gov/mnit/programs/accessibility/it-procurement.jsp)
+
 ## Articles
 * [Accessibility in IT procurement Part 1: Issues, challenges and a new approach](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/127/Accessibility-in-IT-Procurement-Part-1)
 * [Accessibility in IT Procurement Part 2](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/136/Accessibility-in-IT-Procurement-Part-2)
 * [Accessibility Contracting Best Practices](https://github.com/mgifford/a11y-contracting)
+* [Throwing Your Organization’s Money Away Or Why Must Your Organization Pay to Test Accessibility of IT Products and Services It Purchases??](https://jeffklinesstrategicitaccessibilityblog.wordpress.com/2017/09/05/throwing-your-organizations-money-away-or-why-must-your/amp/)
 
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
