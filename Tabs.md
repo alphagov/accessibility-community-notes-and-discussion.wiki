@@ -1,0 +1,4 @@
+* [Dropbox Paper: Tabs](https://paper.dropbox.com/doc/Tabs-5YrleqkRBNb6bbkFCGuyO)
+* [WAI-ARIA Authoring Practices: Tabs](https://www.w3.org/TR/wai-aria-practices/#tabpanel) - [example](https://www.w3.org/TR/wai-aria-practices/examples/tabs/tabs-1/tabs.html)
+* [ARIA tabs, UI problems and standards](https://alastairc.ac/2016/05/aria-tabs-ui-problems-and-standards/)
+  
