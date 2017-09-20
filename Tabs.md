@@ -4,4 +4,4 @@
   
 
 ## Implementations
-* [van11y: Accessible tab panel using ARIA](https://van11y.net/accessible-tab-panel/)
+* [van11y: Accessible tab panel using ARIA](https://van11y.net/accessible-tab-panel/) - [demo](https://github.com/nico3333fr/van11y-accessible-tab-panel-aria), [github](https://github.com/nico3333fr/van11y-accessible-tab-panel-aria)
