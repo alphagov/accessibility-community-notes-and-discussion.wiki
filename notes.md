@@ -97,7 +97,6 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Alerts|alerts]]
 * [[Alternative formats|alternative-formats]]
 * [[Captcha|captcha]]
-* [[Date Picker]]
 * [[Office documents|office-documents]]
 * [[PDF|pdf]]
 * [[Easy Read|easy-read]]
@@ -105,10 +104,14 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Colour|colour]]
 * [[Video|Video]]
 * [[Images|Images]]
-* [[Modal Dialog|]]
 * [[Links]]
 * [[Buttons]]
 * [[Hidden content]]
 * [[Charts]]
 * [[Maps]]
+
+### Components
+* [[Modal Dialog|]]
+* [[Date Picker]]
+* [[Tabs]]
 
