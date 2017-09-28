@@ -1,5 +1,6 @@
 ## Reports
 * [[Government ICT Purchasing: What differences do accessibility criteria make for people with disabilities?|http://accan.org.au/index.php?option=com_content&view=article&id=495:government-ict-purchasing-what-differences-do-accessibility-criteria-make-for-people-with-disabilities&catid=98:access-for-all&Itemid=234]]
+* [BDF: Disability smart approaches to engaging suppliers and partners ](http://app.pelorous.com/media_manager/public/86/Disability%20smart%20approaches%20to%20engaging%20suppliers%20and%20partners.pdf)
 
 ## European Public Procurement Directive
 * [Considering accessibility as part of the public procurement process is an absolute must](https://www.cips.org/supply-management/opinion/2015/may/considering-accessibility-as-part-of-the-public-procurement-process-is-an-absolute-must/)
@@ -29,9 +30,6 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
-
-## Reports
-* [BDF: Disability smart approaches to engaging suppliers and partners ](http://app.pelorous.com/media_manager/public/86/Disability%20smart%20approaches%20to%20engaging%20suppliers%20and%20partners.pdf)
 
 ## Training
 * [[BDF Disability-smart procurement|http://businessdisabilityforum.org.uk/networking-and-events/our-latest-events/disability-smart-procurement/]]
