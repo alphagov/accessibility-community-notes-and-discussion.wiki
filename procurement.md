@@ -22,6 +22,9 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 * [Minnesota it services: Procurement for accessible IT products and services](https://mn.gov/mnit/programs/accessibility/it-procurement.jsp)
 * [University of Washington: Procuring Accessible IT](http://www.washington.edu/accessibility/procurement/)
 
+## Notes
+* [Alistair Duggin: Accessibility and Procurement](https://docs.google.com/document/d/1iSdAEFV_6NV63Mg0IFptFyqBX9nvhS9HAXv-VoeYHZU/edit?usp=sharing)
+
 ## Articles
 * [Accessibility in IT procurement Part 1: Issues, challenges and a new approach](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/127/Accessibility-in-IT-Procurement-Part-1)
 * [Accessibility in IT Procurement Part 2](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/136/Accessibility-in-IT-Procurement-Part-2)
