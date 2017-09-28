@@ -18,6 +18,7 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 * [[Australian Government: Accessibility for Web related ICT Procurements |https://www.dto.gov.au/files/Accessibility-for-Web-related-ICT-Procurement.pdf]]
 * [NC State University - Procurement](https://accessibility.oit.ncsu.edu/it-accessibility-at-nc-state/procurement/)
 * [Minnesota it services: Procurement for accessible IT products and services](https://mn.gov/mnit/programs/accessibility/it-procurement.jsp)
+* [University of Washington: Procuring Accessible IT](http://www.washington.edu/accessibility/procurement/)
 
 ## Articles
 * [Accessibility in IT procurement Part 1: Issues, challenges and a new approach](http://www.nascio.org/PDAA/ArtMID/640/ArticleID/127/Accessibility-in-IT-Procurement-Part-1)
