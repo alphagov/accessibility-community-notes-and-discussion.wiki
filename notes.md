@@ -94,6 +94,10 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 ## Procurement
 * [[Procurement resources|procurement]]
 
+## Inclusion
+* [[Assisted Digital]]
+* [[Transgender]]
+
 ## Features
 * [[Alerts|alerts]]
 * [[Alternative formats|alternative-formats]]
