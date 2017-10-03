@@ -1,0 +1,2 @@
+* [MOG: Transforming our justice system: assisted digital strategy, automatic online conviction and statutory
+standard penalty, and panel composition in tribunals - Government response](https://consult.justice.gov.uk/digital-communications/transforming-our-justice-system-assisted-digital/results/transforming-our-justice-system-government-response.pdf)
