@@ -70,7 +70,7 @@ Accessibility is everyone's responsibility. What do people in different roles ne
 * [[Dyslexia|dyslexia]]
 * [[Autistic spectrum|autistic-spectrum]]
 * [[Learning Disability]]
-* [[Asphasia]]
+* [[Aphasia]]
 
 ### Physical/Motor
 
