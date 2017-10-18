@@ -4,4 +4,4 @@
 
 ## Dragon
 
-Nuance, the company behind Dragon, is unfortunately not very transparent about their bugs. You can report something by registering on http://nuance.custhelp.com/, then register your product with its serial number (unfortunately that's necessary) and then "ask a question" from your home dashboard. The report will only be visible to you, unless Nuance decides to publish an answer in their knowledge base.
+Nuance, the company behind Dragon, is unfortunately not very transparent about their bugs. You can report something by registering on http://nuance.custhelp.com/, then register your product with its serial number (unfortunately that's necessary) and then "ask a question" from your home dashboard. The report will only be visible to you and Nuance generally never gives any response to bug reports.
