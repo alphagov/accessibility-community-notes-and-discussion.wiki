@@ -64,6 +64,8 @@ a few things to consider: 1) all controls must be accessibly named so they can b
   * Identify how many have a transcript
 * Have a clear policy/requirements for video
 * Provide guidance on how to create accessible video - eg efficient way to create captions
+* Raise awareness and provide training so all new videos are made accessible when created
+* Add captions to existing videos
 
 
 ## Resources
