@@ -33,6 +33,7 @@ ICT products and services in Europe (PDF)](http://www.etsi.org/deliver/etsi_en/3
 
 ## Tool kits
 * [[Accessible ICT Procurement Toolkit|http://mandate376.standards.eu/]]
+* [[G3ict: Buy ICT for All Portal|http://buyict4all.org/]]
 
 ## Training
 * [[BDF Disability-smart procurement|http://businessdisabilityforum.org.uk/networking-and-events/our-latest-events/disability-smart-procurement/]]
