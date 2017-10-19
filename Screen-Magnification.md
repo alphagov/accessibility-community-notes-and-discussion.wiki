@@ -5,7 +5,7 @@
 
 ## Specific advice
 
-This is advice is a combination theory , anecdote and testing experience, and is not intended to be a substitute for good user research. 
+This advice is a combination of theory , anecdote and testing experience, and is not intended to be a substitute for good user research. 
 
 We don't currently have evidence of typical magnification levels, but it is reasonable to assume that users will often have the software because they need to go to levels beyond the range of browser zoom, or magnification built into the operating system. Starting at around two times magnification gives a tester the feel of needing to scroll around page to find everything they need, but higher levels eg five times are more useful for identifying design accessibility issues. There are users who have very high levels of magnification eg 20 to 30 times which usually results in only a small number of characters being visible on the page at a time (possibly less than most word lengths). Orientation on the page becomes very difficult at high levels of magnification.
 
