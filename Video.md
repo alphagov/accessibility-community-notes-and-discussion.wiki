@@ -1,3 +1,15 @@
+
+## Ensure the video content and graphics are accessible
+* Use plain language
+* Good colour contrast for text and graphics in the video
+* Don't communicate through colour alone
+
+## Ensure video you publish has features added to make it accessible
+* Captions for audio
+  * test 
+
+
+
 ## Notes
 
 ### Pros
@@ -6,6 +18,7 @@
 
 ### Make the video content accessible
 * Obey same rules as images - don't communicate through colour alone
+* Follow best practice for content - plain language
 * Make sure audio accessible for people that can't hear
 * * Audio has good sound quality so can be heard by people with poor hearing
 * * Volume can be adjusted
