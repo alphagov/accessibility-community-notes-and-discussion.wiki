@@ -1,21 +1,24 @@
 
 ## Video content needs to be accessible to:
-* People that are colour blind
+* People that are colour blind (partial or complete colour vision deficiency)
 * People that have low vision and require good colour contrast and to make things bigger
-* People that are blind and user a screen reader and keyboard
+* People that are blind and use a screen reader and keyboard (or a screen reader on a touch device) 
 * People that use a keyboard instead of a mouse
+* People that use voice recognition instead of a mouse or keyboard
 * People that are deaf or hard of hearing
-* People who suffer from seizures due to photosensitivity
+* People who suffer from seizures due to photosensitive epilepsy
 
 Other people to consider:
 * People on the autistic spectrum and people with ADHD that get easily distracted
 * People that have a low literacy
+* People with dyslexia
 
 ## Accessibility requirements and considerations
 ### Ensure the video content and graphics are accessible
 * Use plain language
 * Good colour contrast for text and graphics in the video
 * Don't communicate through colour alone
+* Don't communicate through directions, orientation or shape alone
 * Don't have any flashing content
 * Ensure audio is of good quality
 * Ensure there is not background audio that makes spoken audio difficult to hear
@@ -29,7 +32,7 @@ Other people to consider:
   * need to legible
   * need to be on screen long enough for people to read
   * indicating who is speaking when multiple people
-  * closed captions (captions that can be turned on/off) are preferable to open captions (captions that are burnt into the video so always visible) as captions will be distracting for some users 
+  * closed captions (captions that can be turned on/off) are preferable to open captions (captions that are burnt into the video so always visible) as captions will be distracting for some users and open captions can't be changed by user style sheets or browser settings 
 * Provide text transcript (required for audio only files, best practice for video files)
 * If video is embedded in an iFrame ensure an appropriate title is provided (using the title attribute)
 * If there is an ident or holding image for the video ensure there is appropriate alternative text for the image
@@ -40,8 +43,10 @@ Other people to consider:
 ### Ensure the media player is accessible
 * All functionality available to a mouse is also available to a keyboard
 * Controls have visible focus
+* Focus order for controls is logical (ideally left to right, top to bottom) 
 * Controls have good colour contrast
 * All controls have names/labels available to screen readers (eg pause, play)
+* Names of controls are consistent across pages 
 * Best practice functionality includes
   * Controls have a large hit area
   * User is able to adjust volume of audio
@@ -60,7 +65,7 @@ Is buffer information announced to screen readers
 
 ## Captions benefit everyone
 * Captions are not only useful to people who have a hearing impairment - benefits situation impairments such as noisy or quiet environment (bed, library)
-* Captions are easy to add these days - YouTube will automatically create (inaccurate) captions and provide a tool to easily fix them.
+* Captions are easy to add these days - YouTube will automatically create (inaccurate) captions and provide a tool to easily fix them. YouTube can also synchronise an uploaded transcript, which may then need only limited editing for accuracy
 
 ## Tasks
 * Audit videos
