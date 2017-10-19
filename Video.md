@@ -31,6 +31,8 @@ Other people to consider:
   * indicating who is speaking when multiple people
   * closed captions (captions that can be turned on/off) are preferable to open captions (captions that are burnt into the video so always visible) as captions will be distracting for some users 
 * Provide text transcript (required for audio only files, best practice for video files)
+* If video is embedded in an iFrame ensure an appropriate title is provided (using the title attribute)
+* If there is an ident or holding image for the video ensure there is appropriate alternative text for the image
 * Do not autoplay the video (audio will conflict with screen reader audio)
 * If there is flash content - provide a warning
 * NOT REQUIRED BUT BEST PRACTICE - provide a British Sign Language version of video
@@ -41,12 +43,15 @@ Other people to consider:
 * Controls have good colour contrast
 * All controls have names/labels available to screen readers (eg pause, play)
 * Best practice functionality includes
+  * Controls have a large hit area
   * User is able to adjust volume of audio
   * User is able to stop, start and rewind video
   * indicate how long the video is and where you are in it
   * user is able to increase text size of controls and captions
 
 YouTube is now pretty accessible (we need to check if it meets WCAG 2.0 AA) - could we stop using nomensa player with GDS skin?
+
+Is buffer information announced to screen readers
 
 ## Video can improve the accessibility of text content
 
