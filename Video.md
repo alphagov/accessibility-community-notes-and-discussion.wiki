@@ -37,8 +37,8 @@ Other people to consider:
 * If video is embedded in an iFrame ensure an appropriate title is provided (using the title attribute)
 * If there is an ident or holding image for the video ensure there is appropriate alternative text for the image
 * Do not autoplay the video (audio will conflict with screen reader audio)
-* If there is flash content - provide a warning
-* NOT REQUIRED BUT BEST PRACTICE - provide a British Sign Language version of video
+* If there is flashing content - provide a warning
+* Best practice - provide a British Sign Language version of video
 
 ### Ensure the media player is accessible
 * All functionality available to a mouse is also available to a keyboard
