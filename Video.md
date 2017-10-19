@@ -45,9 +45,6 @@ Other people to consider:
 
 YouTube is now pretty accessible (we need to check if it meets WCAG 2.0 AA) - could we stop using nomensa player with GDS skin?
 
-## Notes from Richard Morton
-a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
-
 ## Video can improve the accessibility of text content
 
 * Video is good for people that struggle to read
@@ -79,3 +76,6 @@ a few things to consider: 1) all controls must be accessibly named so they can b
 ### Audio descrption
 * [Audio description - best practice](http://www.ami.ca/what-described-video)
 * [[3playmedia Audio Description Services|http://www.3playmedia.com/services-features/services/audio-description/]]
+
+## Summary notes from Richard Morton
+a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
