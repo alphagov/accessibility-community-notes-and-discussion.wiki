@@ -1,4 +1,15 @@
 
+## Video content needs to be accessible to:
+* People that are colour blind
+* People that have low vision and require good colour contrast and to make things bigger
+* People that are blind and user a screen reader and keyboard
+* People that use a keyboard instead of a mouse
+* People that are deaf or hard of hearing
+
+Other people to consider:
+* People on the autistic spectrum and people with ADHD that get easily distracted
+* People that have a low literacy
+
 ## Accessibility requirements and considerations
 ### Ensure the video content and graphics are accessible
 * Use plain language
@@ -24,8 +35,9 @@
 ### Ensure the media player is accessible
 * All functionality available to a mouse is also available to a keyboard
 * Controls have visible focus
+* Controls have good colour contrast
 * All controls have names/labels available to screen readers (eg pause, play)
-* Best practice includes
+* Best practice functionality includes
   * User is able to adjust volume of audio
   * User is able to stop, start and rewind video
   * indicate how long the video is and where you are in it
@@ -33,13 +45,26 @@
 
 YouTube is now pretty accessible (we need to check if it meets WCAG 2.0 AA) - could we stop using nomensa player with GDS skin?
 
+## Notes from Richard Morton
+a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
+
 ## Video can improve the accessibility of text content
 
 * Video is good for people that struggle to read
 * Video can be a good way to help communicate complex information
 
-## Notes from Richard Morton
-a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
+## Captions benefit everyone
+* Captions are not only useful to people who have a hearing impairment - benefits situation impairments such as noisy or quiet environment (bed, library)
+* Captions are easy to add these days - YouTube will automatically create (inaccurate) captions and provide a tool to easily fix them.
+
+## Tasks
+* Audit videos
+  * Identify how many videos on website
+  * Identify how many have no captions, open captions and closed captions
+  * Identify how many have a transcript
+* Have a clear policy/requirements for video
+* Provide guidance on how to create accessible video - eg efficient way to create captions
+
 
 ## Resources
 * [What does WCAG compliance look like?](http://www.ai-media.tv/web-content-accessibility-guidelines-wcag/) - Captions and Audio Description
