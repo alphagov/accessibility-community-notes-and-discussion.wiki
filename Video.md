@@ -1,39 +1,42 @@
 
-## Ensure the video content and graphics are accessible
+## Accessibility requirements and considerations
+### Ensure the video content and graphics are accessible
 * Use plain language
 * Good colour contrast for text and graphics in the video
 * Don't communicate through colour alone
+* Ensure audio is of good quality
+* Ensure there is not background audio that makes spoken audio difficult to hear
 
-## Ensure video you publish has features added to make it accessible
-* Captions for audio
-  * test 
+### Ensure video you publish has features added to make it accessible
+* Provide captions for audio in video for people that can't hear
+  * captions need to be accurate 
+  * need to be synchronised with audio
+  * need to legible
+  * need to be on screen long enough for people to read
+  * indicating who is speaking when multiple people
+  * closed captions (captions that can be turned on/off) are preferable to open captions (captions that are burnt into the video so always visible) as captions will be distracting for some users 
+* Provide text transcript (required for audio only files, best practice for video files)
+* Provide audio description (for people that can't see)
+  * Any core information that is communicated visually need to be announced
+* Do not autoplay the video (audio will conflict with screen reader audio)
+* NOT REQUIRED BUT BEST PRACTICE - provide a BSL version of video
 
+### Ensure the media player is accessible
+* All functionality available to a mouse is also available to a keyboard
+* Controls have visible focus
+* All controls have names/labels available to screen readers (eg pause, play)
+* Best practice includes
+  * User is able to adjust volume of audio
+  * User is able to stop, start and rewind video
+  * indicate how long the video is and where you are in it
+  * user is able to increase text size of controls and captions
 
+YouTube is now pretty accessible (we need to check if it meets WCAG 2.0 AA) - could we stop using nomensa player with GDS skin?
 
-## Notes
+## Video can improve the accessibility of text content
 
-### Pros
 * Video is good for people that struggle to read
-* Video is a good way to serve BSL content
-
-### Make the video content accessible
-* Obey same rules as images - don't communicate through colour alone
-* Follow best practice for content - plain language
-* Make sure audio accessible for people that can't hear
-* * Audio has good sound quality so can be heard by people with poor hearing
-* * Volume can be adjusted
-* * provide captions - not too quick, legible, indicate who is speaking, synchronised with speech 
-* * provide text transcript (also great for SEO)
-* Make sure visuals accessible for people that can't see - audio descriptions for important information that is only communicated visually
-
-### Ensuring the player is accessible
-* All buttons are keyboards accessible
-* All buttons are labelled correctly
-
-### Best practice
-* Don't autoplay
-
-YouTube is now pretty accessible (we need to check) - could we stop using nomensa player with skin.
+* Video can be a good way to help communicate complex information
 
 ## Notes from Richard Morton
 a few things to consider: 1) all controls must be accessibly named so they can be understood by assistive technology, 2) all controls must be keyboard accessible, not just the obvious ones like play, fast forward and mute, but also volume control and full screen options 3) visible focus indicator must be used for all controls, 4) captions are required for all video content - a transcript by itself is not enough unless it makes sense without needing to be synchronised with the video e.g. a straightforward interview. 5) any significant visual events e.g. changes of characters / scenes need to be audio described. 6) Ideally transcripts should be added as well as captions. 7) Captions should ideally be closed captions (separate text files) rather than open captions (embedded within the video content). 8 )Colour contrast of all text in controls must meet the minimum requirements. 9) ideally colour contrast of all controls e.g. icon buttons should also meet the minimum requirements.
