@@ -5,6 +5,7 @@
 * People that are blind and user a screen reader and keyboard
 * People that use a keyboard instead of a mouse
 * People that are deaf or hard of hearing
+* People who suffer from seizures due to photosensitivity
 
 Other people to consider:
 * People on the autistic spectrum and people with ADHD that get easily distracted
@@ -15,8 +16,11 @@ Other people to consider:
 * Use plain language
 * Good colour contrast for text and graphics in the video
 * Don't communicate through colour alone
+* Don't have any flashing content
 * Ensure audio is of good quality
 * Ensure there is not background audio that makes spoken audio difficult to hear
+* Provide audio description (for people that can't see)
+  * Any core information that is communicated visually need to be announced
 
 ### Ensure video you publish has features added to make it accessible
 * Provide captions for audio in video for people that can't hear
@@ -27,10 +31,9 @@ Other people to consider:
   * indicating who is speaking when multiple people
   * closed captions (captions that can be turned on/off) are preferable to open captions (captions that are burnt into the video so always visible) as captions will be distracting for some users 
 * Provide text transcript (required for audio only files, best practice for video files)
-* Provide audio description (for people that can't see)
-  * Any core information that is communicated visually need to be announced
 * Do not autoplay the video (audio will conflict with screen reader audio)
-* NOT REQUIRED BUT BEST PRACTICE - provide a BSL version of video
+* If there is flash content - provide a warning
+* NOT REQUIRED BUT BEST PRACTICE - provide a British Sign Language version of video
 
 ### Ensure the media player is accessible
 * All functionality available to a mouse is also available to a keyboard
