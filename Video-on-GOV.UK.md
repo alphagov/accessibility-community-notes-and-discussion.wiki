@@ -5,7 +5,8 @@
 * [Defeating Ebola in Sierra Leone conference](https://www.gov.uk/government/news/defeating-ebola-in-sierra-leone-conference)
 * [On the frontline of Ebola](https://www.gov.uk/government/case-studies/on-the-frontline-of-ebola)
 
-
+### Examples with captions and transcript
+* [Helping you stay safe on Britain's roads: DVSA's strategy for 2017 to 2022](https://www.gov.uk/government/publications/dvsa-strategy-2017-to-2022/helping-you-stay-safe-on-britains-roads-dvsas-strategy-for-2017-to-2022)
 
 ## Videos identified through Google Analytics
 * [325 videos in CSV file](https://gist.github.com/fofr/ae94539cf618d7e547e4751f45f42a10)
