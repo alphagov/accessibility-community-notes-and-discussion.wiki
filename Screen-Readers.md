@@ -18,6 +18,7 @@ A screen reader does 3 main things:
 * [Powermapper - WAI-ARIA: Screen reader compatibility](https://www.powermapper.com/tests/screen-readers/aria/)
 * [BBC: Screen reader testing guidelines v2.0](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/screenreader.shtml)
 * [BBC News: Accessibility and Supported Assistive Technology](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-supported-assistive-technology)
+* [Spectator of Screen Reader? tools for you](http://www.maxability.co.in/2017/02/spectator-of-screen-reader-tools-for-you/)
 
 ### JAWS
 * [VIDEO: JAWS (Job Access With Speech) Introduction](https://www.youtube.com/watch?v=cJV3_rGtSxA)
