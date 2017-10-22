@@ -38,6 +38,7 @@ A screen reader does 3 main things:
 
 #### OS X
 * [Screen Reader Basics: VoiceOver -- A11ycasts #07](https://www.youtube.com/watch?v=5R-6WvAihms)
+* [VoiceOver Getting Started Guide](https://help.apple.com/voiceover/info/guide/10.12/#/vo27940)
 * [Apple: VoiceOver commands and gestures](https://www.apple.com/voiceover/info/guide/_1131.html)
 * [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
 * [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
