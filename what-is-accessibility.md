@@ -70,6 +70,16 @@ Usability of a product, service, environment or facility by people within the wi
 
 https://www.iso.org/obp/ui/#iso:std:iso:9241:-20:ed-1:v1:en
 
+### smartcities4all: Guide to Adopting an ICT Accessibility Procurement Policy 
+
+Accessibility, broadly, is defined by ISO TC 159 as the: “extent to which products, systems, services, environments and facilities can be used by people from a population with the widest range of characteristics and capabilities to achieve a specified goal in a specified context of use.”
+
+When it comes to ICT more specifically, accessibility is generally accepted as being the quality of a mainstream technology such as a computer, mobile phone, self-service kiosk, or piece of software, to be used by the widest range of users possible, regardless of their abilities or disabilities. 
+
+Accessibility makes it easier for anyone to see, hear, and use a device and to customize their digital environment according to their own preferences, needs, and abilities. For many people, accessibility is what makes accessing Smart City programs and digital services possible.
+
+https://www.dropbox.com/s/4ldpk1q23qmn3zm/SC4A%20Toolkit%20-%20Procurement%20XT.pdf?dl=0
+
 ### W3C WAI
 Online accessibility means that disabled people can use online services. More specifically, this means that they can perceive, understand, navigate, and interact with, and contribute to, the Web. Making services accessible also benefits others, including older people with changing abilities due to aging.
 
