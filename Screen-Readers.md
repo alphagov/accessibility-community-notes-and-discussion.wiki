@@ -27,22 +27,29 @@ A screen reader does 3 main things:
 ### NVDA
 * [Screen Reader Basics: NVDA -- A11ycasts #09](https://www.youtube.com/watch?v=Jao3s_CwdRU)
 * [Deque: Accessibility Testing with the NVDA Screenreader (VIDEO)](http://www.deque.com/blog/accessibility-testing-nvda-screenreader/)
-* [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows)
 * [WebAIM: Using NVDA to Evaluate Web Accessibility](http://webaim.org/articles/nvda/)
 * [bocoup: Using NVDA Screen Reader on Windows](https://bocoup.com/blog/using-nvda-screen-reader-on-windows)
 * [BBC News: Accessibility and Testing with NVDA](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-nvda)
+* [egghead.io: Testing for Accessibility with the NVDA Screen Reader on Windows](https://egghead.io/lessons/tools-testing-for-accessibility-with-the-nvda-screen-reader-on-windows) - PAID
 
 ### VoiceOver
+
+* [iOS & VoiceOver Mobile Accessibility Cheat Sheet](http://pauljadam.com/demos/iosvocheatsheet.html)
+
+#### OS X
 * [Screen Reader Basics: VoiceOver -- A11ycasts #07](https://www.youtube.com/watch?v=5R-6WvAihms)
 * [Apple: VoiceOver commands and gestures](https://www.apple.com/voiceover/info/guide/_1131.html)
-* [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)](https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility)
 * [WebAIM: Using VoiceOver to Evaluate Web Accessibility](http://webaim.org/articles/voiceover/)
 * [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
 * [bocoup: Getting Started with VoiceOver & Accessibility](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
-* [iOS & VoiceOver Mobile Accessibility Cheat Sheet](http://pauljadam.com/demos/iosvocheatsheet.html)
+* [BBC News: Accessibility and Testing with VoiceOver OS (Mac)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-os)
+* [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)] (https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility) - PAID
+
+#### iOS
 * [Using VoiceOver in QA accessibility testing on iOS](http://interaccess.ie/qa-accessibility-testing-on-ios/)
 * [BBC News: Accessibility and Testing with VoiceOver iOS (iPhone/iPad)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-ios)
-* [BBC News: Accessibility and Testing with VoiceOver OS (Mac)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-os)
+
+
 
 ### TalkBack
 * [BBC News: Accessibility and Testing with TalkBack](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-talkback)
