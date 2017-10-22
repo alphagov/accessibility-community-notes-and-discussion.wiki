@@ -43,7 +43,7 @@ A screen reader does 3 main things:
 * [WebAIM: Three things you should know before using VoiceOver for testing](http://webaim.org/blog/three-things-voiceover/)
 * [bocoup: Getting Started with VoiceOver & Accessibility](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 * [BBC News: Accessibility and Testing with VoiceOver OS (Mac)](https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-os)
-* [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)] (https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility) - PAID
+* [egghead.io: Using the Voiceover screen reader to test for accessibility(VIDEO)](https://egghead.io/lessons/tools-using-the-voiceover-screen-reader-to-test-for-accessibility) - PAID
 
 #### iOS
 * [Using VoiceOver in QA accessibility testing on iOS](http://interaccess.ie/qa-accessibility-testing-on-ios/)
