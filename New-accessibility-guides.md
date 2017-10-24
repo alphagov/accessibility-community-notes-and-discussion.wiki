@@ -34,25 +34,25 @@ insert
 ### [Choose a location for user research](https://www.gov.uk/service-manual/user-research/choose-a-location-for-user-research) - UPDATED
 insert
 
-### [Getting users' consent for research]](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research) - UPDATED
+### [Getting users' consent for research](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research) - UPDATED
 insert
 
-### [Using moderated usability testing]](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) - UPDATED
+### [Using moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) - UPDATED
 insert
 
 ### [Write a recruitment brief]](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) - UPDATED
 insert
 
-### [User research in discovery]](https://www.gov.uk/service-manual/user-research/user-research-in-discovery) - UPDATED
+### [User research in discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery) - UPDATED
 insert
 
-### [User research in alpha]](https://www.gov.uk/service-manual/user-research/user-research-in-alpha) - UPDATED
+### [User research in alpha](https://www.gov.uk/service-manual/user-research/user-research-in-alpha) - UPDATED
 insert
 
-### [User research in beta]](https://www.gov.uk/service-manual/user-research/user-research-in-beta) - UPDATED
+### [User research in beta](https://www.gov.uk/service-manual/user-research/user-research-in-beta) - UPDATED
 insert
 
-### [User research in live]](https://www.gov.uk/service-manual/user-research/user-research-in-live) - UPDATED
+### [User research in live](https://www.gov.uk/service-manual/user-research/user-research-in-live) - UPDATED
 insert
 
 
