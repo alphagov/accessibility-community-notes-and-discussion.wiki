@@ -4,55 +4,55 @@
 ### [Making your service accessible: an introduction](insert) - UPDATE
 insert
 
-### [Designing for different browsers and devices]](insert) - UPDATED
+### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
 insert
 
-### [Understanding WCAG 2.0]](insert) - NEW
+### [Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20) - NEW
 insert
 
-### [Testing for accessibility]](insert) - NEW
+### [Testing for accessibility](https://www.gov.uk/service-manual/technology/testing-for-accessibility) - NEW
 insert
 
-### [How the discovery phase works]](insert) - UPDATED
+### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
 insert
 
-### [How the alpha phase works](insert) - UPDATED
+### [How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works) - UPDATED
 insert
 
-### [How the beta phase works](insert) - UPDATED
+### [How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) - UPDATED
 insert
 
-### [How the live phase works](insert) - UPDATED
+### [How the live phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works) - UPDATED
 insert
 
-### [Running research sessions with people with disabilities](insert) - NEW
+### [Running research sessions with people with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities) - NEW
 insert
 
-### [Find user research participants  - UPDATED
+### [Find user research participants](https://www.gov.uk/service-manual/user-research/find-user-research-participants)  - UPDATED
 insert
 
-### [Choose a location for user research](insert) - UPDATED
+### [Choose a location for user research](https://www.gov.uk/service-manual/user-research/choose-a-location-for-user-research) - UPDATED
 insert
 
-### [Getting users' consent for research]](insert) - UPDATED
+### [Getting users' consent for research]](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research) - UPDATED
 insert
 
-### [Using moderated usability testing]](insert) - UPDATED
+### [Using moderated usability testing]](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) - UPDATED
 insert
 
-### [Write a recruitment brief]](insert) - UPDATED
+### [Write a recruitment brief]](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) - UPDATED
 insert
 
-### [User research in discovery]](insert) - UPDATED
+### [User research in discovery]](https://www.gov.uk/service-manual/user-research/user-research-in-discovery) - UPDATED
 insert
 
-### [User research in alpha]](insert) - UPDATED
+### [User research in alpha]](https://www.gov.uk/service-manual/user-research/user-research-in-alpha) - UPDATED
 insert
 
-### [User research in beta]](insert) - UPDATED
+### [User research in beta]](https://www.gov.uk/service-manual/user-research/user-research-in-beta) - UPDATED
 insert
 
-### [User research in live]](insert) - UPDATED
+### [User research in live]](https://www.gov.uk/service-manual/user-research/user-research-in-live) - UPDATED
 insert
 
 
