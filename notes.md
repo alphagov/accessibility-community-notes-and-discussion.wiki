@@ -34,6 +34,7 @@
 * [[Inclusive Services]]
 * [[W3C Guidelines and Resources]]
 * [[Reporting browser and AT bugs]]
+* [[New accessibility guides]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
