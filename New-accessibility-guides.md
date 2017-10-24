@@ -1,20 +1,37 @@
 
 ## Published
 
-### [Writing for user interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces#make-content-accessible)
+### [Writing for user interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces) - NEW
+* Aim to minimise cognitive load by being as clear as possible and using the same language as your users
+* Start with less
+* Break up copy into short sentences. One idea per sentence.
+* Put the important words first and drop any unnecessary words.
+* Don’t rely on shape, size, colour or location alone to communicate information
+* Break up long pages with headings
+* Make the purpose of the link clear from the link text alone
+* Add hidden text to duplicate short links
+* Make sure every text box, set of radio buttons or other input has a question directly associated with it
+* Each page should have a single h1. The h1 should describe what the page does.
+* The title should be based on the h1 (and include service and GOV.UK)
+* Do what you can to help users avoid failing validation and getting an error message.
+* Focus on telling the user how to fix the problem rather than describing what’s gone wrong.
 
-
+### [Accessibility community](https://www.gov.uk/service-manual/communities/accessibility-community)
+* Who the community is for
+* Get involved
+* Community resources
+* Accessibility in the Service Manual
 
 ## Ready to publish
-### Understanding disabilities and impairments: user profiles
+### Understanding disabilities and impairments: user profiles - NEW
 Landing page linking to:
-* one
-* two
-* three
-* four
-* five
-* six
-* seven
+* one - NEW
+* two - NEW
+* three - NEW
+* four - NEW
+* five - NEW
+* six - NEW
+* seven - NEW
 
 ## Coming soon
 ### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - Updating
@@ -27,9 +44,9 @@ Adding/updating a line about accessibility for
 * Designer
 * Developer
 
-### Testing with assistive tech
+### Testing with assistive technology - NEW
 insert
 
-### Overview of accessibility for developers
+### Overview of accessibility for developers - NEW
 insert
 
