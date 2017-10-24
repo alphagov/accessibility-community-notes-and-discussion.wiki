@@ -1,7 +1,7 @@
 
 ## Published
 
-### [Making your service accessible: an introduction](insert) - UPDATE
+### [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - UPDATE
 insert
 
 ### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
