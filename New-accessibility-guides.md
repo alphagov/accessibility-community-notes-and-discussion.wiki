@@ -40,7 +40,7 @@ insert
 ### [Using moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) - UPDATED
 insert
 
-### [Write a recruitment brief]](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) - UPDATED
+### [Write a recruitment brief](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) - UPDATED
 insert
 
 ### [User research in discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery) - UPDATED
