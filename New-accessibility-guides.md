@@ -15,7 +15,6 @@
 * What to do in live
 * Make non-digital parts of your service accessible
 * Examples and case studies
-* Related guides
 
 ### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
 Testing with assistive technologies
@@ -26,7 +25,9 @@ Testing with assistive technologies
 * VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
 
 ### [Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20) - NEW
-insert
+* Meeting government accessibility requirements
+* WCAG 2.0 design principles
+* Applying WCAG 2.0 guidelines
 
 ### [Testing for accessibility](https://www.gov.uk/service-manual/technology/testing-for-accessibility) - NEW
 insert
