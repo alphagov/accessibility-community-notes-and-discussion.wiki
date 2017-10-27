@@ -18,7 +18,12 @@
 * Related guides
 
 ### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
-insert
+Testing with assistive technologies
+* JAWS	15 or later (screen reader) with Internet Explorer 11
+* ZoomText 10.11 or later (screen magnifier) with Internet Explorer 11
+* Dragon NaturallySpeaking 11 or later (speech recognition) with Internet Explorer 11
+* NVDA	2016 or later (screen reader) with Mozilla Firefox (latest versions)
+* VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
 
 ### [Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20) - NEW
 insert
