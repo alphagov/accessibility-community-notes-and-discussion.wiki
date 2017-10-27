@@ -77,7 +77,7 @@ insert
 * Community resources
 * Accessibility in the Service Manual
 
-### [Understanding disabilities and impairments: user profiles](Understanding disabilities and impairments: user profiles) - NEW
+### [Understanding disabilities and impairments: user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles) - NEW
 Landing page linking to:
 * [Ashleigh: partially sighted screenreader user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/ashleigh-partially-sighted-screenreader-user) - NEW
 * [Christopher: user with rheumatoid arthritis](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/christopher-user-with-rheumatoid-arthritis) - NEW
