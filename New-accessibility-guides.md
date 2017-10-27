@@ -2,7 +2,17 @@
 ## Published
 
 ### [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - UPDATE
-insert
+* Meeting the Digital Service Standard
+* Meeting government accessibility requirements
+* Think about accessibility from the start
+* Researching with users with disabilities
+* What to do in discovery
+* What to do in alpha
+* What to do in beta
+* What to do in live
+* Make non-digital parts of your service accessible
+* Examples and case studies
+* Related guides
 
 ### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
 insert
