@@ -77,16 +77,15 @@ insert
 * Community resources
 * Accessibility in the Service Manual
 
-## Ready to publish
-### Understanding disabilities and impairments: user profiles - NEW
+### [Understanding disabilities and impairments: user profiles](Understanding disabilities and impairments: user profiles) - NEW
 Landing page linking to:
-* one - NEW
-* two - NEW
-* three - NEW
-* four - NEW
-* five - NEW
-* six - NEW
-* seven - NEW
+* [Ashleigh: partially sighted screenreader user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/ashleigh-partially-sighted-screenreader-user) - NEW
+* [Christopher: user with rheumatoid arthritis](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/christopher-user-with-rheumatoid-arthritis) - NEW
+* [Claudia: partially sighted screen magnifier user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/claudia-partially-sighted-screen-magnifier-user) - NEW
+* [Pawel: user with Asperger's](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/pawel-user-with-aspergers) - NEW
+* [Ron: older user with multiple conditions](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/ron-older-user-with-multiple-conditions) - NEW
+* [Saleem: profoundly deaf user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/saleem-profoundly-deaf-user) - NEW
+* [Simone: dyslexic user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/simone-dyslexic-user) - NEW
 
 ## Coming soon
 ### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - Updating
