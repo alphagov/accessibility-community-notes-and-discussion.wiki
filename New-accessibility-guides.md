@@ -4,6 +4,9 @@
 ### [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - UPDATE
 * Meeting the Digital Service Standard
 * Meeting government accessibility requirements
+  * meet level AA of the Web Content Accessibility Guidelines (WCAG 2.0) as a minimum
+  * work on the most commonly used assistive technologies - including screen magnifiers, screen readers and speech recognition tools
+  * include people with disabilities in user research
 * Think about accessibility from the start
 * Researching with users with disabilities
 * What to do in discovery
