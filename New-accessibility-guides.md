@@ -16,18 +16,25 @@
 * Make non-digital parts of your service accessible
 * Examples and case studies
 
-### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
-Testing with assistive technologies
-* JAWS	15 or later (screen reader) with Internet Explorer 11
-* ZoomText 10.11 or later (screen magnifier) with Internet Explorer 11
-* Dragon NaturallySpeaking 11 or later (speech recognition) with Internet Explorer 11
-* NVDA	2016 or later (screen reader) with Mozilla Firefox (latest versions)
-* VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
-
 ### [Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20) - NEW
 * Meeting government accessibility requirements
 * WCAG 2.0 design principles
 * Applying WCAG 2.0 guidelines
+
+### [Writing for user interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces) - NEW
+* Aim to minimise cognitive load by being as clear as possible and using the same language as your users
+* Start with less
+* Break up copy into short sentences. One idea per sentence.
+* Put the important words first and drop any unnecessary words.
+* Don’t rely on shape, size, colour or location alone to communicate information
+* Break up long pages with headings
+* Make the purpose of the link clear from the link text alone
+* Add hidden text to duplicate short links
+* Make sure every text box, set of radio buttons or other input has a question directly associated with it
+* Each page should have a single h1. The h1 should describe what the page does.
+* The title should be based on the h1 (and include service and GOV.UK)
+* Do what you can to help users avoid failing validation and getting an error message.
+* Focus on telling the user how to fix the problem rather than describing what’s gone wrong.
 
 ### [Testing for accessibility](https://www.gov.uk/service-manual/technology/testing-for-accessibility) - NEW
 * Meeting the Digital Service Standard
@@ -36,6 +43,16 @@ Testing with assistive technologies
 * Getting an accessibility audit
 * Testing code yourself
 * Testing with different browsers and devices
+
+### [Designing for different browsers and devices](https://www.gov.uk/service-manual/technology/designing-for-different-browsers-and-devices) - UPDATED
+Testing with assistive technologies
+* JAWS	15 or later (screen reader) with Internet Explorer 11
+* ZoomText 10.11 or later (screen magnifier) with Internet Explorer 11
+* Dragon NaturallySpeaking 11 or later (speech recognition) with Internet Explorer 11
+* NVDA	2016 or later (screen reader) with Mozilla Firefox (latest versions)
+* VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
+
+### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
 
 ### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
 What to find out in discovery:
@@ -97,22 +114,6 @@ insert
 
 ### [User research in live](https://www.gov.uk/service-manual/user-research/user-research-in-live) - UPDATED
 insert
-
-
-### [Writing for user interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces) - NEW
-* Aim to minimise cognitive load by being as clear as possible and using the same language as your users
-* Start with less
-* Break up copy into short sentences. One idea per sentence.
-* Put the important words first and drop any unnecessary words.
-* Don’t rely on shape, size, colour or location alone to communicate information
-* Break up long pages with headings
-* Make the purpose of the link clear from the link text alone
-* Add hidden text to duplicate short links
-* Make sure every text box, set of radio buttons or other input has a question directly associated with it
-* Each page should have a single h1. The h1 should describe what the page does.
-* The title should be based on the h1 (and include service and GOV.UK)
-* Do what you can to help users avoid failing validation and getting an error message.
-* Focus on telling the user how to fix the problem rather than describing what’s gone wrong.
 
 ### [Accessibility community](https://www.gov.uk/service-manual/communities/accessibility-community)
 * Who the community is for
