@@ -38,16 +38,31 @@ Testing with assistive technologies
 * Testing with different browsers and devices
 
 ### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
-insert
+What to find out in discovery:
+* how to meet government accessibility requirements
+
+How you know discovery is finished
+* how impairments might affect your users - for example, visual, hearing, motor and cognitive (memory and thinking) impairments
 
 ### [How the alpha phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-alpha-phase-works) - UPDATED
-insert
+What you need at the end of inception:
+* a good understanding of how to meet government accessibility requirements
+
+Deciding the alpha phase is finished
+* an understanding of how to design an accessible service
 
 ### [How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) - UPDATED
-insert
+What to do in beta:
+* carry out regular accessibility testing and get an accessibility audit
+What you need by the end of beta:
+* evidence that your service meets government accessibility requirements
 
 ### [How the live phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-live-phase-works) - UPDATED
-insert
+Before you go live:
+* the service meets government accessibility requirements
+
+After you go live:
+* test new features to make sure they’re accessible
 
 ### [Running research sessions with people with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities) - NEW
 insert
