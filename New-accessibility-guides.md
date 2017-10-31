@@ -54,6 +54,7 @@ Deciding the alpha phase is finished
 ### [How the beta phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-beta-phase-works) - UPDATED
 What to do in beta:
 * carry out regular accessibility testing and get an accessibility audit
+
 What you need by the end of beta:
 * evidence that your service meets government accessibility requirements
 
@@ -65,7 +66,10 @@ After you go live:
 * test new features to make sure they’re accessible
 
 ### [Running research sessions with people with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities) - NEW
-insert
+Steps to follow:
+* Before a session
+* During a session
+* After a session
 
 ### [Find user research participants](https://www.gov.uk/service-manual/user-research/find-user-research-participants)  - UPDATED
 insert
