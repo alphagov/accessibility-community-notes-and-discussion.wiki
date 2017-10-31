@@ -130,7 +130,6 @@ Landing page linking to:
 * [Saleem: profoundly deaf user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/saleem-profoundly-deaf-user) - NEW
 * [Simone: dyslexic user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/simone-dyslexic-user) - NEW
 
-## Coming soon
 ### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - Updating
 Adding/updating a line about accessibility for
 * Product manager
@@ -141,9 +140,10 @@ Adding/updating a line about accessibility for
 * Designer
 * Developer
 
+## Coming soon
+
 ### Testing with assistive technology - NEW
 insert
 
 ### Overview of accessibility for developers - NEW
 insert
-
