@@ -30,7 +30,12 @@ Testing with assistive technologies
 * Applying WCAG 2.0 guidelines
 
 ### [Testing for accessibility](https://www.gov.uk/service-manual/technology/testing-for-accessibility) - NEW
-insert
+* Meeting the Digital Service Standard
+* What to test
+* When to test
+* Getting an accessibility audit
+* Testing code yourself
+* Testing with different browsers and devices
 
 ### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
 insert
