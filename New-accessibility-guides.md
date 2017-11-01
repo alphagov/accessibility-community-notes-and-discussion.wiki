@@ -141,10 +141,10 @@ Adding/updating a line about accessibility for
 * Designer
 * Developer
 
-## Coming soon
-
-### Testing with assistive technology - NEW
+### [Testing with assistive technology](https://www.gov.uk/service-manual/technology/testing-with-assistive-technologies) - NEW
 insert
+
+## Coming soon
 
 ### Overview of accessibility for developers - NEW
 insert
