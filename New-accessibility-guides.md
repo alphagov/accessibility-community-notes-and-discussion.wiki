@@ -53,8 +53,6 @@ Testing with assistive technologies
 * VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
 
 ### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
-
-### [How the discovery phase works](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works) - UPDATED
 What to find out in discovery:
 * how to meet government accessibility requirements
 
