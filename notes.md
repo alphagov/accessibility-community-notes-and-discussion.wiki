@@ -36,6 +36,7 @@
 * [[Reporting browser and AT bugs]]
 * [[New accessibility guides]]
 * [[Civil Service Disability Landscape]]
+* [[British Sign Language]]
 
 ## [[Responsibility by role|responsibility-by-role]]
 Accessibility is everyone's responsibility. What do people in different roles need to know?
