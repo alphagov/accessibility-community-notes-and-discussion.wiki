@@ -56,8 +56,18 @@ Testing with assistive technologies
 * NVDA	2016 or later (screen reader) with Mozilla Firefox (latest versions)
 * VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
 
+### [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement)
+Using progressive enhancement when you build your service will automatically make your service more accessible. It will also help you meet government accessibility requirements.
+
 ### [Testing with assistive technology](https://www.gov.uk/service-manual/technology/testing-with-assistive-technologies) - NEW
-insert
+* When to test
+* What to test
+* How to test
+  * Screen readers
+  * Screen magnifiers
+  * Speech recognition
+* What to do if you find an issue
+* Get help 
 
 ## 3. Including people with disabilities in User Research
 
