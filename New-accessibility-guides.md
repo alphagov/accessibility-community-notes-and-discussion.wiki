@@ -208,7 +208,7 @@ You may also find these guides useful:
 
 ## A team responsibility
 
-### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - Updating
+### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - UPDATED
 Adding/updating a line about accessibility for
 #### Product manager
 Your product manager works with the delivery team to:
