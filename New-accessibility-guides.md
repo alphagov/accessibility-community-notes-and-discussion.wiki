@@ -72,37 +72,139 @@ Using progressive enhancement when you build your service will automatically mak
 ## 3. Including people with disabilities in User Research
 
 ### [Running research sessions with people with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities) - NEW
-Steps to follow:
+* Steps to follow:
 * Before a session
 * During a session
 * After a session
 
 ### [Find user research participants](https://www.gov.uk/service-manual/user-research/find-user-research-participants)  - UPDATED
-insert
+
+Your research must include all the different kinds of people who may need your service, including those who:
+* have disabilities or use assistive technologies
+
+Depending on your research objectives, your criteria might be:
+* people with specific disabilities or ways of accessing your service - for example, users who rely on a screen reader or speech recognition software
+
+Agencies are generally best for recruiting members of the general public. For specific user groups, a relevant professional body, charity or community group can often be more effective.
+
+If you’re recruiting people with disabilities, it might help to ask the user research community which agencies and charities they’ve used successfully.
+
+Avoid using your own staff for research unless you’re designing an internal service that they’re likely to use.
+
+When recruiting participants with disabilities, check if they want or need:
+
+* to be contacted in a particular way - for example, people who are deaf or hard of hearing may prefer emails or text messages to phone calls
+* any communication support - like a lip reader or sign language interpreter
+* to use any assistive technologies, like a screen reader or speech recognition software - if they do, it’s usually easier to visit them at home or work
+* printed materials, like the consent form, in a particular font size or format
+* any help getting to or from the research venue
+* to meet at a particular location - find out more about choosing a location
+
+If you’re using a recruitment agency to find participants, let them know what information you need.
 
 ### [Choose a location for user research](https://www.gov.uk/service-manual/user-research/choose-a-location-for-user-research) - UPDATED
-insert
+
+For some people with disabilities, the best research location is their home or workplace, for example if:
+
+* it’s difficult or stressful for them to travel to your venue
+* they use a custom set-up that would be difficult to reproduce in a lab - for example, a screen reader or second monitor with specific settings
+
+It can be difficult finding participants with disabilities. You’ll get the best research results if you make it easy for them to take part and let them use the technology they’re used to.
 
 ### [Getting users' consent for research](https://www.gov.uk/service-manual/user-research/getting-users-consent-for-research) - UPDATED
-insert
+
+If you’re running a session with someone who has a disability, make sure they can use and understand the consent form. This is important to make sure you get their informed consent.
+
+If someone has a visual or cognitive impairment, you can offer to read the form aloud and ask if they need help signing it. You can also check before the session whether they need a digital version so they can read it using assistive technology.
 
 ### [Using moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) - UPDATED
-insert
+
+Users of assistive technologies often have personal set-ups that are hard to replicate - for example, speech recognition software needs to be trained to a user’s voice. This means it’s usually best if participants can use their own devices.
+
+Participants may be able to bring portable devices to a lab. Sometimes, however, you may need to visit someone at home or work.
+
+Understanding assistive technologies
+
+It’s helpful to understand how assistive technologies (like screen readers or screen magnifiers) work before you run any sessions with a participant who uses them. If a user has any problems completing a task, you’ll be able to understand whether it’s down to the service or the technology they’re using.
+
+You can familiarise yourself with assistive technologies by:
+
+* watching online demonstrations - for example, videos of how assistive technologies work from the Digital Accessibility Centre
+* watching sessions run by other user researchers
+* trying out software yourself - ask the developers or testers in your team if they have any you can use
 
 ### [Write a recruitment brief](https://www.gov.uk/service-manual/user-research/write-a-recruitment-brief) - UPDATED
-insert
+Make it clear that you welcome people with disabilities and limited digital skills. This is important because:
+
+* recruiters often exclude these groups by default
+* including people with disabilities is part of meeting government accessibility requirements
 
 ### [User research in discovery](https://www.gov.uk/service-manual/user-research/user-research-in-discovery) - UPDATED
-insert
+You must do research with a broad range of users, including those with disabilities and low digital skills. It’s also helpful to learn about the range of abilities that people have.
+
+You’ll have done enough research when you understand the different kinds of people who use your service and what they need from it, including those with disabilities and support needs.
+
+To find out more about researching a service, read these blog posts:
+* Dos and don’ts of designing for accessibility - understanding how to cater for people with disabilities
+
+You may also find these guides useful:
+* Making your service accessible: an introduction
 
 ### [User research in alpha](https://www.gov.uk/service-manual/user-research/user-research-in-alpha) - UPDATED
-insert
+To pass point 1 (understand user needs) in your service assessments you must show that you’ve researched the needs of all your likely users, including those with disabilities and support needs.
+
+You must do research with a broad range of users, including:
+
+* those with limited digital access and confidence
+* people with a range of visual, hearing, motor and cognitive impairments
+
+When you’re recruiting participants with disabilities, it might not be possible to test:
+
+* paper prototypes with users who are blind or partially sighted
+* prototype code with people who use assistive technologies like screen readers or speech recognition software - you can do this in beta when you start working with production code
+
+You’ll have done enough research when you’re confident that your design solutions will meet the needs of your users, including those with disabilities and support needs.
+
+You may also find these guides useful:
+* Making your service accessible: an introduction
+* Running research sessions with people with disabilities
 
 ### [User research in beta](https://www.gov.uk/service-manual/user-research/user-research-in-beta) - UPDATED
-insert
+To pass point 12 (make sure users succeed first time) you must show how you’ve researched end-to-end user journeys and designed them to meet the needs of all your users, including those with disabilities and support needs.
+
+You must do research with a broad range of users, including:
+
+* those with limited digital access and confidence
+* people with a range of visual, hearing, motor and cognitive impairments
+* people who use assistive technologies like screen readers or speech recognition software - you can do this once you start working with production code
+
+In beta, you can learn how well your service meets your users’ needs by:
+
+* doing face-to-face and remote usability tests to find usability and accessibility issues
+* commissioning an accessibility audit to uncover accessibility issues and get recommended fixes
+
+From these activities you’ll typically learn:
+
+* the usability and accessibility issues you need to fix
+
+You’ll have done enough research when you have good evidence that your service works well for users and meets their needs, including those with support and access needs.
 
 ### [User research in live](https://www.gov.uk/service-manual/user-research/user-research-in-live) - UPDATED
-insert
+To pass point 12 (make sure users succeed first time) you must show how you’ve researched end-to-end user journeys and designed them to meet the needs of all your users, including those with disabilities and support needs.
+
+You must do research with a broad range of users, including:
+* people with a range of visual, hearing, motor and cognitive impairments
+* people who use assistive technologies, like screen readers or speech recognition software
+
+In live, you can learn more about your users’ needs by:
+* doing face-to-face and remote usability tests to find usability and accessibility issues with features you’ve added or changed
+
+From these activities you’ll typically get:
+* insight into usability and accessibility issues and how to fix them
+
+You may also find these guides useful:
+* Making your service accessible: an introduction
+* Running research sessions with people with disabilities
 
 ## A team responsibility
 
