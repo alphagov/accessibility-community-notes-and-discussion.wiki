@@ -72,7 +72,7 @@ Using progressive enhancement when you build your service will automatically mak
 ## 3. Including people with disabilities in User Research
 
 ### [Running research sessions with people with disabilities](https://www.gov.uk/service-manual/user-research/running-research-sessions-with-people-with-disabilities) - NEW
-* Steps to follow:
+Steps to follow:
 * Before a session
 * During a session
 * After a session
