@@ -210,13 +210,31 @@ You may also find these guides useful:
 
 ### [What each role does in a service team](https://www.gov.uk/service-manual/the-team/what-each-role-does-in-service-team) - Updating
 Adding/updating a line about accessibility for
-* Product manager
-* Service manager
-* A delivery manager or scrum master
-* User researcher
-* Content designer
-* Designer
-* Developer
+#### Product manager
+Your product manager works with the delivery team to:
+* make sure your service is accessible to everyone, including people who have a disability
+
+#### Service manager
+Your service owner must have the decision-making authority to deliver on all aspects of a project. They also:
+* have responsibility for making sure your service is accessible
+
+#### A delivery manager
+Your delivery manager is responsible for:
+* making sure accessibility is factored into each feature or activity the team’s working on
+
+#### User researcher
+Your user researcher helps your team learn about the people who will use your service. This will help you design and build a service that works well for all your users, including people with a disability and those who need support.
+
+#### Content designer
+A content designer is responsible for the content in your service. They contribute to service design by:
+* writing clear, usable and accessible content in plain English
+
+#### Designer
+Designers help your team create user-focused, accessible services and a consistent user experience.
+
+#### Developer
+You need developers on your team to:
+* build accessible software with a focus on what users need from your service and how they’ll use it
 
 ## What to do when
 
