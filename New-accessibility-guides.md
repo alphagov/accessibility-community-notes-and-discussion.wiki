@@ -16,6 +16,12 @@
 * Make non-digital parts of your service accessible
 * Examples and case studies
 
+### [Overview of accessibility for developers](https://www.gov.uk/service-manual/technology/accessibility-for-developers-an-introduction) - NEW
+* Your responsibilities
+* Implementing accessible code
+* Case studies and resources
+* Get help
+
 ## 1. Meeting WCAG
 
 ### [Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20) - NEW
@@ -277,14 +283,6 @@ Landing page linking to:
 * [Ron: older user with multiple conditions](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/ron-older-user-with-multiple-conditions) - NEW
 * [Saleem: profoundly deaf user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/saleem-profoundly-deaf-user) - NEW
 * [Simone: dyslexic user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/simone-dyslexic-user) - NEW
-
-## Developers
-
-### [Overview of accessibility for developers](Accessibility for developers: an introduction) - NEW
-* Your responsibilities
-* Implementing accessible code
-* Case studies and resources
-* Get help
 
 ## Getting help
 
