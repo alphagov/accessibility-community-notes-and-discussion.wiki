@@ -504,7 +504,7 @@ When an error is detected, suggestions for correcting the issue must be provided
 * When an error is detected, a suggestion is provided to help the user correct the issue.
 ##### Common issues
 * An error is detected and the user is notified, but no suggestion is given to help them resolve it;
-A login error is detected and a suggestion is provided, but it comprimises security by revelaing that a particular username exists.
+* A login error is detected and a suggestion is provided, but it comprimises security by revelaing that a particular username exists.
 ##### Useful resources
 * TBC.
 
