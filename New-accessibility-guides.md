@@ -278,6 +278,14 @@ Landing page linking to:
 * [Saleem: profoundly deaf user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/saleem-profoundly-deaf-user) - NEW
 * [Simone: dyslexic user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/simone-dyslexic-user) - NEW
 
+## Developers
+
+### [Overview of accessibility for developers](Accessibility for developers: an introduction) - NEW
+* Your responsibilities
+* Implementing accessible code
+* Case studies and resources
+* Get help
+
 ## Getting help
 
 ### [Accessibility community](https://www.gov.uk/service-manual/communities/accessibility-community)
@@ -285,8 +293,3 @@ Landing page linking to:
 * Get involved
 * Community resources
 * Accessibility in the Service Manual
-
-## Coming soon
-
-### Overview of accessibility for developers - NEW
-insert
