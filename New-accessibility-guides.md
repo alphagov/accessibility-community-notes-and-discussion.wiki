@@ -60,7 +60,7 @@ Testing with assistive technologies
 * ZoomText 10.11 or later (screen magnifier) with Internet Explorer 11
 * Dragon NaturallySpeaking 11 or later (speech recognition) with Internet Explorer 11
 * NVDA	2016 or later (screen reader) with Mozilla Firefox (latest versions)
-* VoiceOver 7.0 or later (screen reader) with Safari on iOS 10 and OS X
+* VoiceOver (screen reader) with Safari 10 (or higher) on Mac OS X 10.10, and iOS 10.3 (or higher)
 
 ### [Using progressive enhancement](https://www.gov.uk/service-manual/technology/using-progressive-enhancement)
 Using progressive enhancement when you build your service will automatically make your service more accessible. It will also help you meet government accessibility requirements.
