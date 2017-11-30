@@ -275,7 +275,8 @@ After you go live:
 ## Understanding common access needs early
 
 ### [Understanding disabilities and impairments: user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles) - NEW
-Landing page linking to:
+A set of profiles highlighting common barriers users face when accessing digital services and tips for designing services everyone can use.
+
 * [Ashleigh: partially sighted screenreader user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/ashleigh-partially-sighted-screenreader-user) - NEW
 * [Christopher: user with rheumatoid arthritis](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/christopher-user-with-rheumatoid-arthritis) - NEW
 * [Claudia: partially sighted screen magnifier user](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles/claudia-partially-sighted-screen-magnifier-user) - NEW
