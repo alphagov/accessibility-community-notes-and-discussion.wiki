@@ -1,7 +1,7 @@
 
 ## Overview
 
-### [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - UPDATE
+### [Making your service accessible: an introduction](https://www.gov.uk/service-manual/helping-people-to-use-your-service/making-your-service-accessible-an-introduction) - UPDATED
 * Meeting the Digital Service Standard
 * Meeting government accessibility requirements
   * meet level AA of the Web Content Accessibility Guidelines (WCAG 2.0) as a minimum
