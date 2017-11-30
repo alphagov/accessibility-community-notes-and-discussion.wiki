@@ -119,7 +119,7 @@ When an error occurs the user is informed what caused the error, and the error i
 ##### Useful resources
 * TBC
 ### Level AA
-#### [1.2.4Captions (live)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html)
+#### [1.2.4 Captions (live)](https://www.w3.org/TR/UNDERSTANDING-WCAG20/media-equiv-real-time-captions.html)
 Live broadcast video must have captions that are synchronised with the audio content of the video. This ensures that the information communicated by the audio part of the video is available to people who cannot hear it.
 ##### Requirements
 * All live video content has captions that are synchronised with the audio content of the video.
