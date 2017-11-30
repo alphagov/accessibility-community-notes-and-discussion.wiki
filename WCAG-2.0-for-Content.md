@@ -161,6 +161,18 @@ When features with the same functionality are used in multiple places, they must
 ##### Useful resources
 * TBC.
 
+#### [3.3.2 Labels or instructions](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-cues.html)
+When data must be entered in a specific format or in a particular way, clear instructions must be associated with the form field. This ensures that everyone understands any requirements for entering data, and does so in a way that ensures that people unable to see the information are made aware of it by their screen readers.
+##### Requirements
+* Instructions are provided for fields that require data to be entered in a specific format;
+* Instructions are properly associated with the relevant form field.
+##### Common issues
+* Data is expected in a specific format, but no iinstructions have been provided;
+* Instructions have been provided, but they are not associated with the relevant field.
+##### Useful resources
+* [Using aria-describedby to provide form hints](https://www.paciellogroup.com/blog/2014/12/using-aria-describedby-to-provide-helpful-form-hints/)
+* [Basic form hints](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/forms/Basic_form_hints)
+
 #### [3.3.3 Error suggestion](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-suggestions.html)
 When an error is detected, suggestions for correcting the issue must be provided unless the suggestion comprimises security. This helps everyone resolve issues more easily, but especially people with cognitive disabilities who find processing information difficult.
 ##### Requirements
