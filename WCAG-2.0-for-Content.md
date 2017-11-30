@@ -148,3 +148,25 @@ When content is displayed in a language that is different from the primary langu
 * Content uses a different language, and the wrong language is identified in the HTML.
 ##### Useful resources
 * [Using the HTML lang attribute](https://www.paciellogroup.com/blog/2016/06/using-the-html-lang-attribute/)
+
+#### [3.2.4 Consistent identification](https://www.w3.org/TR/UNDERSTANDING-WCAG20/consistent-behavior-consistent-functionality.html)
+When features with the same functionality are used in multiple places, they must be identified in a consistent way. This helps screen reader users correctly identify the type and purpose of the functionality.
+##### Requirements
+* An icon has the same alternative text wherever it is used;
+* Buttons for "Next", "Previous", and "Continue", are labelled consistently wherever they are used;
+* Form fields with the same purpose are consistently labelled wherever they are used.
+##### Common issues
+* An icon is used to denote a file download, but has a different alternate text whenever it is used;
+* A search facility is provided on every page, but the text field and button have different labels on each page.
+##### Useful resources
+* TBC.
+
+#### [3.3.3 Error suggestion](https://www.w3.org/TR/UNDERSTANDING-WCAG20/minimize-error-suggestions.html)
+When an error is detected, suggestions for correcting the issue must be provided unless the suggestion comprimises security. This helps everyone resolve issues more easily, but especially people with cognitive disabilities who find processing information difficult.
+##### Requirements
+* When an error is detected, a suggestion is provided to help the user correct the issue.
+##### Common issues
+* An error is detected and the user is notified, but no suggestion is given to help them resolve it;
+* A login error is detected and a suggestion is provided, but it comprimises security by revelaing that a particular username exists.
+##### Useful resources
+* TBC.
