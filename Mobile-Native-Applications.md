@@ -1,7 +1,6 @@
 * [OGCIO: Mobile Application Accessibility Handbook](https://www.ogcio.gov.hk/en/community/web_mobileapp_accessibility/promulgating_resources/maahandbook/index.htm)
 * [OGCIO: Guide to Preparation of Procurement Specifications for Accessible Mobile Applications](https://www.ogcio.gov.hk/en/community/web_mobileapp_accessibility/promulgating_resources/mobileapp_procurement_specs/doc/Guide_to_Preparation_of_Procurement_Specifications_for_Accessible_Mobile_Applications.pdf)
-* [Deque: Standards and Guidelines for Accessible Mobile Devices, Apps and Web]
-(http://g3ict.org/design/js/tinymce/filemanager/userfiles/File/2015%20Summit/Preety%20Kumar_Standards.pdf)
+* [Deque: Standards and Guidelines for Accessible Mobile Devices, Apps and Web](http://g3ict.org/design/js/tinymce/filemanager/userfiles/File/2015%20Summit/Preety%20Kumar_Standards.pdf)
 * [An Introduction to Native Mobile Accessibility – Featuring Deque University for iOS/Android](https://www.deque.com/blog/introduction-native-mobile-accessibility-featuring-deque-university-iosandroid/)
 * [Announcing WorldSpace Attest Mobile: Deque’s New Tool for Native Mobile Accessibility Testing](https://www.deque.com/blog/announcing-worldspace-attest-mobile-deques-tool-native-mobile-accessibility-testing/)
 * [Google Accessibility Scanner for Android](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor)
