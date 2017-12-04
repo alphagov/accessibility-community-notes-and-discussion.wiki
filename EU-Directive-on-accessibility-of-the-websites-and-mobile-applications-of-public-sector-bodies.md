@@ -26,6 +26,8 @@ The following are yet to be decided on and are being discussed by an expert grou
 * Accessibility Statement
 
 ### Related resources
+* [A plain English guide to the EU public sector accessibility directive](https://webdevlaw.uk/2016/12/05/plain-english-guide-eu-accessibility-directive/)
+* [Toolkit: Directive on accessibility of the websites and mobile applications of public sector bodies](http://www.edf-feph.org/sites/default/files/final_edf_web_and_apps_directive_toolkit_may_2017.pdf)
 * [Rules of procedure of the group of experts on the web accessibility directive](http://ec.europa.eu/transparency/regexpert/index.cfm?do=groupDetail.groupDetailDoc&id=29507&no=1)
 * [Minutes of the 1st meeting of the web accessibility directive expert group](http://ec.europa.eu/transparency/regexpert/index.cfm?do=groupDetail.groupDetailDoc&id=29492&no=2)
 * [EU accessibility legislation: Keeping the public sector accessible](http://www.headstar.com/eablive/?p=1353)
