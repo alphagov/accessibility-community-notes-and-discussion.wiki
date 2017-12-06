@@ -5,3 +5,4 @@
 * [Announcing WorldSpace Attest Mobile: Deque’s New Tool for Native Mobile Accessibility Testing](https://www.deque.com/blog/announcing-worldspace-attest-mobile-deques-tool-native-mobile-accessibility-testing/)
 * [Google Accessibility Scanner for Android](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor)
 * [W3C Mobile Resources](https://www.w3.org/WAI/GL/mobile-a11y-tf/wiki/Mobile_Resources)
+* [Mobile Accessibility WCAG Extension](http://w3c.github.io/Mobile-A11y-Extension/)
