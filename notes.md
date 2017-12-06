@@ -8,7 +8,6 @@
 * [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
 * [[WCAG fails|wcag-fails]]
-* [[WCAG 2.1]]
 * [[POUR|pour]]
 * [[Culture and practice|culture-and-practice]]
 * [[Accessibility Principles|accessibility-principles]]
@@ -38,6 +37,9 @@
 * [[New accessibility guides]]
 * [[Civil Service Disability Landscape]]
 * [[British Sign Language]]
+
+## WCAG 2.1 and Mobile
+* [[WCAG 2.1]]
 * [[Mobile Accessibility]]
 
 ## [[Responsibility by role|responsibility-by-role]]
