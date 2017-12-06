@@ -8,6 +8,7 @@
 * [[Usable Accessibility - user research|usable-accessibility]]
 * [[Access barriers|access-barriers]]
 * [[WCAG fails|wcag-fails]]
+* [[WCAG 2.1]]
 * [[POUR|pour]]
 * [[Culture and practice|culture-and-practice]]
 * [[Accessibility Principles|accessibility-principles]]
