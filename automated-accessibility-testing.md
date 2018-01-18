@@ -31,7 +31,6 @@
 
 * [eslint-plugin-jsx-a11y](https://www.npmjs.com/package/eslint-plugin-jsx-a11y)
 * [ASLint](https://www.aslint.org/)
-* [WorldSpace Attest DevTools](https://chrome.google.com/webstore/detail/worldspace-attest-devtool/lfmcehohgifnaodaogknapedjiaoebgo?hl=en-US&gl=US)
 
 ### Evaluated
 * [Tenon](https://tenon.io/)
