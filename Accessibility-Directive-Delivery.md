@@ -11,5 +11,5 @@
 
 
 ## Questions
-How do we get the list of websites?
-What are the problems with websites?
+* How do we get the list of websites?
+* What are the problems with websites?
