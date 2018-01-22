@@ -37,6 +37,7 @@
 * [[New accessibility guides]]
 * [[Civil Service Disability Landscape]]
 * [[British Sign Language]]
+* [[Accessibility Directive Delivery]]
 
 ## WCAG 2.1 and Mobile
 * [[WCAG 2.1]]
