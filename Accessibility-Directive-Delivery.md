@@ -1,6 +1,6 @@
 ## Things to deliver
 * Roadmap
-* Scope of websites included
+* Scope of websites that will be included
 * Guidance
 * Training - Government / Suppliers / IAAP
 * Tool to collect website details (Repository of websites)
