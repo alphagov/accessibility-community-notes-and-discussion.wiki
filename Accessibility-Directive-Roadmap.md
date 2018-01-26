@@ -1,6 +1,13 @@
 ## Timeline
 ### 2018
 
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
+
 EN 301 549 v2 | July 2018
 WCAG 2.1 | July 2018
 Transposition deadline | 23 Sept 2018
