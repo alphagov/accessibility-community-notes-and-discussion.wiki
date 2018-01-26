@@ -1,6 +1,6 @@
 ## Timeline
 ### 2018
-Event | Date
+Date | Event
 --- | ---
 March 2018 | Regulations drafted
 March 2018 | Regulations drafted
