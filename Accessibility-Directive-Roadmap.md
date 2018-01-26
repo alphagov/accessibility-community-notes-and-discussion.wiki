@@ -3,7 +3,6 @@
 Date | Event
 --- | ---
 March 2018 | Regulations drafted
-March 2018 | Regulations drafted
 May 2018 | Public Consultation on regulations complete
 31 May 2018 | Deadline for EN 301 549 (Version 2) to be published
 June 2018  | Ministerial and cross government clearance 
