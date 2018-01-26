@@ -1,6 +1,6 @@
 ## Timeline
 ### 2018
-Date______ | Event
+Date___________ | Event
 --- | ---
 March 2018 | Regulations drafted
 May 2018 | Public Consultation on regulations complete
