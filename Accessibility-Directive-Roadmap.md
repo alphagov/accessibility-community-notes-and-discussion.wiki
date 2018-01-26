@@ -9,11 +9,11 @@ June 2018  | Ministerial and cross government clearance
 June 2018  | Proposed date for WCAG 2.1 to reach final status (ie a W3C Reccomendation | [W3C Process Document](https://www.w3.org/Consortium/Process/)
 July 2018  | Introduce secondary legislation (negative)
 23 Sept 2018 | Deadline for integration into UK law
-insert | insert
 
 ### 2019
 Date | Event
 --- | ---
+29 March 2019 | Brexit transposition period starts
 23 Sept 2019 | Deadline for new websites to meet EU Directive
 
 
@@ -21,6 +21,7 @@ Date | Event
 Date | Event
 --- | ---
 23 Sept 2020 | Deadline for all websites to meet EU Directive
+31 December 2020 | Brexit transition period ends
 
 ### 2021
 Date | Event
