@@ -8,7 +8,8 @@ May 2018 | Public Consultation on regulations complete
 June 2018  | Ministerial and cross government clearance 
 June 2018  | Proposed date for WCAG 2.1 to reach final status (ie a W3C Reccomendation | [W3C Process Document](https://www.w3.org/Consortium/Process/)
 July 2018  | Introduce secondary legislation (negative)
-23 Sept 2018 | Deadline for integration into UK law
+23 Sept 2018 | Deadline for integration of Accessibility Directive into UK law
+23 Sept 2018 | Deadline for UK to inform commission of i) the body designated to perform monitoring and reporting ii) the body responsible for enforcement
 
 ### 2019
 Date | Event
