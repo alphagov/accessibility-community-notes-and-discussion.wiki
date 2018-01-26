@@ -4,15 +4,10 @@
 
 Event | Date | Notes
 --- | --- | ---
-1 | 2 | 
-1 | 2 | 
-1 | 2 | 
-1 | 2 | 
-
-
-EN 301 549 v2 | July 2018
-WCAG 2.1 | July 2018
-Transposition deadline | 23 Sept 2018
+EN 301 549 v2 | July 2018 | 
+WCAG 2.1 | July 2018 | 
+Transposition deadline | 23 Sept 2018 | 
+insert | insert | 
 
 ### 2019
 * insert
