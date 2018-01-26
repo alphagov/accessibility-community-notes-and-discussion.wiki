@@ -11,22 +11,24 @@ July 2018  | Introduce secondary legislation (negative)
 23 Sept 2018 | Deadline for integration into UK law
 insert | insert
 
-
-
 ### 2019
-* insert
-* insert
-* insert
+Date | Event
+--- | ---
+insert | insert
+
 
 ### 2020
-* insert
-* insert
+Date | Event
+--- | ---
+insert | insert
 
 ### 2021
-* insert
-* insert
+Date | Event
+--- | ---
+insert | insert
 
-
+### Questions?
+*insert
 
 
 ## Things to deliver
