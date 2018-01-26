@@ -14,22 +14,22 @@ insert | insert
 ### 2019
 Date | Event
 --- | ---
-insert | insert
+23 Sept 2019 | Deadline for new websites to meet EU Directive
 
 
 ### 2020
 Date | Event
 --- | ---
-insert | insert
+23 Sept 2020 | Deadline for all websites to meet EU Directive
 
 ### 2021
 Date | Event
 --- | ---
-insert | insert
+23 June 2020 | Deadline for mobile applications to meet EU Directive
 
 ### Questions?
-*insert
-
+* When does monitoring need to start?
+* What is publication date of first monitoring report?
 
 ## Things to deliver
 * Roadmap
