@@ -2,10 +2,19 @@
 ### 2018
 Event | Date | Notes
 --- | --- | ---
-EN 301 549 v2 | July 2018 | [When standardisation needs to move fast](https://www.funka.com/en/our-assignments/standardisation/arkiv---standardiseringsarbete/accessibility-requirements-for-public-procurement/when-standardisation-needs-to-move-fast/)
-[WCAG 2.1](https://www.w3.org/TR/WCAG21/) published as W3C Reccomendation| June 2018 | [W3C Process Document](https://www.w3.org/Consortium/Process/)
-Directive [Transposition](https://en.wikipedia.org/wiki/Transposition_(law)) deadline | 23 Sept 2018 | 
+March 2018 | Regulations drafted | 
 insert | insert | 
+insert | insert | 
+March 2018 | Regulations drafted | 
+May 2018 | Public Consultation on regulations complete | 
+31 May 2018 | Deadline for EN 301 549 (Version 2) to be published | [When standardisation needs to move fast](https://www.funka.com/en/our-assignments/standardisation/arkiv---standardiseringsarbete/accessibility-requirements-for-public-procurement/when-standardisation-needs-to-move-fast/)
+June 2018  | Ministerial and cross government clearance | 
+June 2018  | Proposed date for WCAG 2.1 to reach final status (ie a W3C Reccomendation | [W3C Process Document](https://www.w3.org/Consortium/Process/)
+July 2018  | Introduce secondary legislation (negative)| 
+23 Sept 2018 | Deadline for integration into UK law |  
+insert | insert | 
+
+
 
 ### 2019
 * insert
