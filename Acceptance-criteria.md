@@ -1,4 +1,5 @@
 * [GOV.UK Component Guide](https://government-frontend.herokuapp.com/component-guide)
-* Discussion in google group
+* [govuk_publishing_components/docs/accessibility_acceptance_criteria.md](https://github.com/alphagov/govuk_publishing_components/blob/master/docs/accessibility_acceptance_criteria.md)
+* [Discussion in google group: Writing acceptance criteria for accessible component - Modal Dialog](https://groups.google.com/a/digital.cabinet-office.gov.uk/forum/#!searchin/accessibility-community/Writing$20acceptance$20criteria$20for$20accessible$20component$20-$20Modal$20Dialog%7Csort:date/accessibility-community/z90altadrWg/pT_62P43AQAJ)
 * [Slides from Dev Workshop 119 - 125](https://alphagov.github.io/a11y-dev-workshop/#119)
 * [Intopia: Reusable acceptance criteria and test cases for accessibility (SLIDES)](https://www.slideshare.net/Intopia/reusable-acceptance-criteria-and-test-cases-for-accessibility)
