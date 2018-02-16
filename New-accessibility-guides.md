@@ -292,3 +292,8 @@ A set of profiles highlighting common barriers users face when accessing digital
 * Get involved
 * Community resources
 * Accessibility in the Service Manual
+
+
+### Recent ###
+* [Doing user research remotely by phone or video call](https://www.gov.uk/service-manual/user-research/remote-user-research-phone-video-call)
+* [Services for government users](https://www.gov.uk/service-manual/design/services-for-government-users)
