@@ -591,6 +591,7 @@ When completion of a form causes a legal commitment, triggers a financial transa
 * [National Archive: Development guide](https://github.com/nationalarchives/development-guide-and-peer-reviews/blob/master/development-guide.md)
 
 ### W3C
+* [ARIA Landmarks Example](https://www.w3.org/TR/2017/NOTE-wai-aria-practices-1.1-20171214/examples/landmarks/index.html)
 * [Using ARIA](https://w3c.github.io/using-aria/)
 * [ARIA in HTML](https://w3c.github.io/html-aria/)
 * [Accessible Name and Description: Computation and API Mappings 1.1](https://www.w3.org/TR/accname-aam-1.1/)
