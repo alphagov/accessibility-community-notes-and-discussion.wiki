@@ -5,7 +5,7 @@ Ordered from simple to complex
 
 * [Washington University: IT Accessibility Checklist & Tutorial](http://www.washington.edu/accessibility/checklist/)
 
-* [GDS prototype: WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
+* [GDS (prototype): WCAG 2 Quick Start Guide](https://aduggin.github.io/wcag/)
 
 * [IBM: WCAG 2.0 Checkpoints](https://www-03.ibm.com/able/guidelines/ci162/accessibility_checklist.html#wcag)
 
