@@ -1,4 +1,4 @@
-
+Ordered from simple to complex
 * [GDS: Understanding WCAG 2.0](https://www.gov.uk/service-manual/helping-people-to-use-your-service/understanding-wcag-20)
 
 * [bitsofcode: The Accessibility Cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/)
