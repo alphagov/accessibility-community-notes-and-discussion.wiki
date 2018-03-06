@@ -21,6 +21,6 @@
   * 3.2.6 (Accidental Activation)
   * 3.2.8 Change of Content (X)
   * 
-
-
+* [WCAG 2.1 Candidate Recommendation – what it means for Level AA compliance](http://www.hollier.info/wcag21cr/)
+* [WCAG 2.1: Success Criteria for Cognitive Disabilities](https://developer.paciellogroup.com/blog/2018/03/wcag-2-1-success-criteria-for-cognitive-disabilities/)
 
