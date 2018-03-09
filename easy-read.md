@@ -5,5 +5,5 @@
 * [Parliament - Easy Read guides](https://www.parliament.uk/about/how/publications1/easy-read-guides/)
 
 ## Creators
-* [CHANGEE](http://www.changepeople.org/)
 * [Easy-Read-Online](http://www.easy-read-online.co.uk/easy-read/)
+* [CHANGE](http://www.changepeople.org/)
