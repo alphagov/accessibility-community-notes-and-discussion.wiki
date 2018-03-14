@@ -1,6 +1,7 @@
 ## Guidance
 * [Change: How to make information accessible - a guide to producing easy read documents](http://www.changepeople.org/Change/media/Change-Media-Library/Free%20Resources/How-to-make-info-accessible-guide-2016-Final.pdf)
 * [Making written information easier to understand for people with learning disabilities](https://www.gov.uk/government/publications/making-written-information-easier-to-understand-for-people-with-learning-disabilities-guidance-for-people-who-commission-or-produce-easy-read-information-revised-edition-2010)
+* [Dept. of Health: Basic guidelines for people who commission Easy Read information](http://www.easy-read-online.co.uk/media/10612/comm%20basic%20guidelines%20for%20people%20who%20commission%20easy%20read%20info.pdf)
 
 ## Examples
 * The Parole Board have a number of [Easy Read guides for prisoners](https://www.gov.uk/government/publications/easy-read-guides-for-prisoners)
