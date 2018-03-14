@@ -2,8 +2,18 @@
 * [Making written information easier to understand for people with learning disabilities](https://www.gov.uk/government/publications/making-written-information-easier-to-understand-for-people-with-learning-disabilities-guidance-for-people-who-commission-or-produce-easy-read-information-revised-edition-2010)
 
 ## Examples
-* [Parliament - Easy Read guides](https://www.parliament.uk/about/how/publications1/easy-read-guides/)
+* The Parole Board have a number of [Easy Read guides for prisoners](https://www.gov.uk/government/publications/easy-read-guides-for-prisoners)
+* The cabinet office have a [Voting and registering to vote: an easy read guide](https://www.gov.uk/government/publications/easy-read-the-equality-act-making-equality-real)
+* Public Health England have examples such as [Bowel scope screening: easy guide](https://www.gov.uk/government/publications/bowel-scope-screening-easy-guide)
+* Parliament has [Easy Read guides](https://www.parliament.uk/about/how/publications1/easy-read-guides/) on how laws are made, the work of your MP and what select committees do
+* NHS England have an Easy Read version of the [Accessible Information Standard](https://www.england.nhs.uk/publication/accessible-information-standard-easy-read/) (which was created by CHANGE)
+* The Department for Transport published an Easy Read version of their consultation on [Draft transport accessibility action plan](https://www.gov.uk/government/consultations/draft-transport-accessibility-action-plan)
+* [EHRC - Being disabled in Britain](https://www.equalityhumanrights.com/sites/default/files/being-disabled-in-britain-easy-read.pdf)
 
-## Creators
+## Organisations that can create Easy Read for you
 * [Easy-Read-Online](http://www.easy-read-online.co.uk/easy-read/)
 * [CHANGE](http://www.changepeople.org/)
+
+## Tools
+* [Photosymbols](https://www.photosymbols.com/) - photos and templates
+* [CHANGE Easy Doc Creator]()
