@@ -15,6 +15,7 @@
 ## Organisations that can create Easy Read for you
 * [Easy-Read-Online](http://www.easy-read-online.co.uk/easy-read/)
 * [CHANGE](http://www.changepeople.org/)
+* [EnabledCity](http://enabledcity.com/services/)
 
 ## Tools
 * [Photosymbols](https://www.photosymbols.com/) - photos and templates
