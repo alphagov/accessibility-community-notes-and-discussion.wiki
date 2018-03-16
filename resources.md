@@ -1,21 +1,21 @@
 ## Government Resources
 
 ### Texts
-* [Accessibility Blog](http://accessibility.blog.gov.uk)
+* [GDS Accessibility Blog](http://accessibility.blog.gov.uk)
 * [Service Manual: Accessibility Guidance](https://www.gov.uk/service-manual/helping-people-to-use-your-service)
 * [GOV.UK: User Profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles)
 * [GOV.UK: Technology Code of Practice](https://www.gov.uk/government/publications/technology-code-of-practice/technology-code-of-practice)
-* [WCAG 2.0 Quick Start](https://aduggin.github.io/wcag/)
-* [Procurement Notes]()
-* [New Service Standard]()
+* [DRAFT: WCAG 2.0 Quick Start](https://aduggin.github.io/wcag/)
+* [DRAFT: New Service Standard]()
+* [NOTES: Procurement Notes]()
 
 #### Contributed to
 * [18F Accessibility Guide](https://accessibility.18f.gov/)
 
 ### Media
-* [GDS Video:insert]()
-* [GDS Video:insert]()
-* [London Accessibility Meetup Videos]()
+* [GDS Video: What we mean when we talk about accessibility](https://www.youtube.com/watch?v=QJlCBji5NpA)
+* [GDS Video: Four principles of accessibility - 'POUR'](https://www.youtube.com/watch?v=hs8sykCaf3E)
+* [London Accessibility Meetup Videos](https://www.youtube.com/channel/UCDIVL2ytbhD9ZCn8GaEIi_g/videos)
 
 #### Home Office
 * [Posters: Do's and Don'ts]()
