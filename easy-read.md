@@ -18,7 +18,7 @@
 * [EHRC - Being disabled in Britain](https://www.equalityhumanrights.com/sites/default/files/being-disabled-in-britain-easy-read.pdf)
 
 ### HTML
-* [Bracknell Forest Council - Easy Read](https://www.bracknell-forest.gov.uk/easy-read)
+* [Bracknell Forest Council - Easy Read](https://www.bracknell-forest.gov.uk/easy-read) (Linked to from there [accessibility page](https://www.bracknell-forest.gov.uk/help/accessibility))
 
 ## Organisations that can create Easy Read for you
 * [Easy-Read-Online](http://www.easy-read-online.co.uk/easy-read/)
