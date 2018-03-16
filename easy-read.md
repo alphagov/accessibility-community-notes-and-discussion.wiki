@@ -7,6 +7,9 @@
 * [Experts by experience are central to development of easy read screening information](https://phescreening.blog.gov.uk/2017/11/06/experts-by-experience-are-central-to-development-of-easy-read-screening-information/)
 
 ## Examples
+### HTML
+* [Bracknell Forest Council - Easy Read](https://www.bracknell-forest.gov.uk/easy-read) (Linked to from there [accessibility page](https://www.bracknell-forest.gov.uk/help/accessibility))
+* [Oxford County Council - Easy Read](https://www.oxfordshire.gov.uk/cms/easy-read)
 
 ### PDFs
 * The Parole Board have a number of [Easy Read guides for prisoners](https://www.gov.uk/government/publications/easy-read-guides-for-prisoners)
@@ -16,9 +19,6 @@
 * NHS England have an Easy Read version of the [Accessible Information Standard](https://www.england.nhs.uk/publication/accessible-information-standard-easy-read/) (which was created by CHANGE)
 * The Department for Transport published an Easy Read version of their consultation on [Draft transport accessibility action plan](https://www.gov.uk/government/consultations/draft-transport-accessibility-action-plan)
 * [EHRC - Being disabled in Britain](https://www.equalityhumanrights.com/sites/default/files/being-disabled-in-britain-easy-read.pdf)
-
-### HTML
-* [Bracknell Forest Council - Easy Read](https://www.bracknell-forest.gov.uk/easy-read) (Linked to from there [accessibility page](https://www.bracknell-forest.gov.uk/help/accessibility))
 
 ## Organisations that can create Easy Read for you
 * [Easy-Read-Online](http://www.easy-read-online.co.uk/easy-read/)
