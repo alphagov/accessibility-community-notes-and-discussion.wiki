@@ -30,6 +30,43 @@
 * London Accessibility Meetup
 
 ### Support
+* Google Group
+* Slack Channels
+* Clinics
+* Reviews and audits
+* Empathy Bar
+* AT coaching and Testing
+
+### Research
+* Assistive Technology Survey
+* Accessibility Testing Tool Audit
+* Discovery (GDS and Central Gov)
+* Public Sector and EU Directive
+* GDS Process Survey
+
+### Building Blocks
+* GOV.UK Elements
+* GOV.UK Components
+* Design System Components
+
+### Assurance
+* Pre-assessment Review
+* Review of GDS procured systems
+
+### Networks
+* Accessibility Leader Network
+* User Research Accessibility Network
+* Accessibility Agencies
+* Disability Organisations
+* GOV Depts and Teams
+
+### Expert contribution
+* Wadex
+
+### Eu Directive
+* Implementing Acts
+* Transposition
+* Consultation
 
 ## General resources
 
