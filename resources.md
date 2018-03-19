@@ -26,6 +26,8 @@
 ### Presentations and Guidance
 
 ### Events
+* X-Government Accessibility Meetup
+* London Accessibility Meetup
 
 ### Support
 
