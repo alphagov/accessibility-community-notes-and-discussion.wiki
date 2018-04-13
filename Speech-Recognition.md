@@ -7,3 +7,4 @@ Dragon is speech recognition software that allows a user to dictate text as well
 * [How Dragon Naturally Speaking works with ARIA](http://simplyaccessible.com/article/dragon-aria/)
 * [Accessibility Issues and Work-Arounds for Dragon NaturallySpeaking](https://sites.google.com/a/umich.edu/going-google/accessibility/accessibility-work-arounds-for-dragon-naturallyspeaking)
 * [VIDEO: Introduction to Dragon Naturally Speaking](https://www.youtube.com/watch?v=8YUWAJ_yvhw)
+* [Improving web navigation for speech recognition users](http://intopia.digital/articles/improving-web-navigation-for-speech-recognition-users/)
