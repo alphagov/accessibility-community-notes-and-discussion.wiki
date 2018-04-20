@@ -1,4 +1,5 @@
 * [Service Manual: captcha](https://github.com/gds-attic/government-service-design-manual/blob/master/service-manual/user-centred-design/resources/captcha.md)
+* [Inaccessibilty of CAPTCHA 2: W3C Editor's Draft](https://w3c.github.io/apa/captcha/)
 
 ## Google No Captcha
 ### Test pages
