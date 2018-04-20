@@ -520,6 +520,7 @@ When an error is detected, suggestions for correcting the issue must be provided
 * [BBC: Accessibility, News and Designers](https://bbc-news.github.io/accessibility-news-and-you/accessibility-news-and-designers)
 * [NZGOVT: Web accessibility for designers](http://govtnz.github.io/web-standards/guidance/quick-reference/a11y-designers.html)
 * [WAI: Tips on Designing for Web Accessibility](https://www.w3.org/WAI/gettingstarted/tips/designing.html)
+* [An Accessibility Checklist for Designers and Developers](https://medium.com/microsoft-design/an-accessibility-checklist-for-designers-and-developers-a53a7d2d2c97)
 * [WebAIM: Web Accessibility for Designers](http://webaim.org/resources/designers/)
 * [7 Things Every Designer Needs to Know about Accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b#.7slpobstz)
 * [Designing accessible products](https://uxdesign.cc/designing-accessible-products-e8aa79b55ebc)
