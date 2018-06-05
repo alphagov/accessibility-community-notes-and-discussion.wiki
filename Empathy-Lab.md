@@ -38,6 +38,8 @@ The hope is that the company's engineers will keep both physical disabilities an
 #### [Home Office Accessibility Posters](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 ![The 6 Home Office accessibility posters](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/08/Karwai-blog-1-1.png)
 
+![Researching access needs - who to include when]{https://github.com/UKHomeOffice/posters/blob/master/accessibility/researching-access-needs/Research-who_to_include_when%3F.pdf}
+
 #### Permanent, temporary and situational impairments from Microsoft Inclusive Toolkit 
 ![Permanent, temporary and situational impairments](https://pbs.twimg.com/media/C4moLZQUcAEetr1.jpg)
 
