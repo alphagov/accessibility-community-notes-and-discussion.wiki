@@ -38,7 +38,6 @@ The hope is that the company's engineers will keep both physical disabilities an
 #### [Home Office Accessibility Posters](https://accessibility.blog.gov.uk/2016/09/02/dos-and-donts-on-designing-for-accessibility/)
 ![The 6 Home Office accessibility posters](https://accessibility.blog.gov.uk/wp-content/uploads/sites/52/2016/08/Karwai-blog-1-1.png)
 
-![Researching access needs - who to include when](https://twitter.com/jbuller/status/994587219833905152)
 #### Permanent, temporary and situational impairments from Microsoft Inclusive Toolkit 
 ![Permanent, temporary and situational impairments](https://pbs.twimg.com/media/C4moLZQUcAEetr1.jpg)
 
@@ -47,7 +46,7 @@ The hope is that the company's engineers will keep both physical disabilities an
 
 Has Karwai done her POUR Poster yet?
 
-#### Web Accessibility for Designers - WebAM
+#### Web Accessibility for Designers - WebAim
 ![An infographic that highlights a few important principles of accessible design](http://webaim.org/resources/designers/media/designers.png)
 
 #### 10 Simple Things Writers Can Do To Improve Web Accessibility 
