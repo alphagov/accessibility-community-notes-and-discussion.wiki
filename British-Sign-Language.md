@@ -18,3 +18,6 @@ They use the following service: [http://dwppipenquires.signvideo.net/](http://dw
 
 ## British Sign Language Interpreters
 * [British Sign Language Interpreting and Communication Services](http://www.clarion-uk.com/british-sign-language-interpreting-and-communication-services/)
+
+## Resources
+* [Welsh Government: Delivering in British Sign Language - Advice for Public Services](https://gov.wales/topics/people-and-communities/equality-diversity/rightsequality/language/bsladvice/?lang=en)
