@@ -9,6 +9,7 @@
 * [Adobe Continues to Improve on Making PDFs Accessible](https://blogs.adobe.com/documentcloud/adobe-continues-to-improve-on-making-pdfs-accessible/)
 * [WebAIM: PDF Accessibility](http://webaim.org/techniques/acrobat/)
 * [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/Create-accessible-PDFs-064625E0-56EA-4E16-AD71-3AA33BB4B7ED)
+* [PDF vs HTML: Which is the Best Route to Reach WCAG 2.0](https://equidox.co/blog/pdf-vs-html-which-is-the-best-route-to-reach-wcag-2-0/)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
