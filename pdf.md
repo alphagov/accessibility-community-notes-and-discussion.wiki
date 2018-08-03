@@ -12,6 +12,7 @@
 * [PDF vs HTML: Which is the Best Route to Reach WCAG 2.0](https://equidox.co/blog/pdf-vs-html-which-is-the-best-route-to-reach-wcag-2-0/)
 * [Accessibility Standards: What’s the Difference Between WCAG, Sec. 508, and PDF/UA?](https://www.pubcom.com/blog/2017-01-03/wcag-pdf-standards.html)
 * [PDF/UA Conformance Testing Model](https://www.pdfa.org/wp-content/until2016_uploads/2014/06/MatterhornProtocol_1-02.pdf)
+* [US DOI: Guide to Creating Accessible Portable Document Files (PDF)](https://www.doi.gov/sites/doi.gov/files/migrated/ocio/information_management/upload/Guide_for_Creating_Accessible_Documents.pdf)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
