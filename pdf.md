@@ -10,6 +10,8 @@
 * [WebAIM: PDF Accessibility](http://webaim.org/techniques/acrobat/)
 * [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/Create-accessible-PDFs-064625E0-56EA-4E16-AD71-3AA33BB4B7ED)
 * [PDF vs HTML: Which is the Best Route to Reach WCAG 2.0](https://equidox.co/blog/pdf-vs-html-which-is-the-best-route-to-reach-wcag-2-0/)
+* [Accessibility Standards: What’s the Difference Between WCAG, Sec. 508, and PDF/UA?](https://www.pubcom.com/blog/2017-01-03/wcag-pdf-standards.html)
+* [PDF/UA Conformance Testing Model](https://www.pdfa.org/wp-content/until2016_uploads/2014/06/MatterhornProtocol_1-02.pdf)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
