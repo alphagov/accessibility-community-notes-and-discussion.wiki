@@ -16,6 +16,7 @@
 * [BFN: Creating an accessible PDF from a Word file](https://www.bfn.de/fileadmin/BfN/wirueberuns/Dokumente/Creating_an_accessible_PDF_from_a_Word_file_Adobe_Acrobat_DC_.pdf)
 * [How to Set the Advanced Properties of a Word Document](https://www.howtogeek.com/216295/how-to-set-the-advanced-properties-of-a-word-document/)
 * [How to Create Accessible Word Documents](https://www.learningsolutionsmag.com/articles/2567/how-to-create-accessible-word-documents)
+* [Create and verify PDF accessibility (Acrobat Pro)](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
