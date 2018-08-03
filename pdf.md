@@ -13,6 +13,8 @@
 * [Accessibility Standards: What’s the Difference Between WCAG, Sec. 508, and PDF/UA?](https://www.pubcom.com/blog/2017-01-03/wcag-pdf-standards.html)
 * [PDF/UA Conformance Testing Model](https://www.pdfa.org/wp-content/until2016_uploads/2014/06/MatterhornProtocol_1-02.pdf)
 * [US DOI: Guide to Creating Accessible Portable Document Files (PDF)](https://www.doi.gov/sites/doi.gov/files/migrated/ocio/information_management/upload/Guide_for_Creating_Accessible_Documents.pdf)
+* [BFN: Creating an accessible PDF from a Word file](https://www.bfn.de/fileadmin/BfN/wirueberuns/Dokumente/Creating_an_accessible_PDF_from_a_Word_file_Adobe_Acrobat_DC_.pdf)
+* [How to Set the Advanced Properties of a Word Document](https://www.howtogeek.com/216295/how-to-set-the-advanced-properties-of-a-word-document/)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
