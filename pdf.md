@@ -17,6 +17,7 @@
 * [How to Set the Advanced Properties of a Word Document](https://www.howtogeek.com/216295/how-to-set-the-advanced-properties-of-a-word-document/)
 * [How to Create Accessible Word Documents](https://www.learningsolutionsmag.com/articles/2567/how-to-create-accessible-word-documents)
 * [Create and verify PDF accessibility (Acrobat Pro)](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html)
+* [Creating Accessible PDF Documents In Adobe Acrobat X](http://ncdae.org/resources/cheatsheets/acrobat.php) - links to cheatsheet
 
 ## Tools
 * [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
