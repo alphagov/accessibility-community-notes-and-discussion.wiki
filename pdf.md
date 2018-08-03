@@ -24,5 +24,5 @@
 * [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/rules-for-the-accessibility-checker-651e08f2-0fc3-4e10-aaca-74b4a67101c1?ui=en-US&rs=en-US&ad=US)
 
 ## Tools
-* [PDF Accessibility Checker (PAC 2)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
+* [PDF Accessibility Checker (PAC 3)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
 * [EIII: Check the Accessibility of a PDF Document](http://checkers.eiii.eu/en/pdfcheck/)
