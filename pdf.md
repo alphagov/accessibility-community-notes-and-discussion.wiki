@@ -22,6 +22,7 @@
 * [Microsoft: Make your Word documents accessible](https://support.office.com/en-us/article/make-your-word-documents-accessible-d9bf3683-87ac-47ea-b91a-78dcacb3c66d#PickTab=Windows)
 * [Microsoft: Rules for the Accessibility Checker](https://support.office.com/en-us/article/rules-for-the-accessibility-checker-651e08f2-0fc3-4e10-aaca-74b4a67101c1?ui=en-US&rs=en-US&ad=US)
 * [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/rules-for-the-accessibility-checker-651e08f2-0fc3-4e10-aaca-74b4a67101c1?ui=en-US&rs=en-US&ad=US)
+* [BBC: Guide to the essentials of creating accessible PDFs with Microsoft Word and AcrobatProfessional 8](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/bbc_accessible_pdf_master17.pdf)
 
 ## Tools
 * [PDF Accessibility Checker (PAC 3)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
