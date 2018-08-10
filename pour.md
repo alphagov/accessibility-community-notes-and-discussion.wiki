@@ -23,8 +23,7 @@ All your content should be understandable, clear and concise and you should allo
 * **Input assistance** helping users avoid and correct mistakes
 
 ## Robust
-All your content should be understandable, clear and concise and you should allow users to explore it at their own pace
-
+You should ensure that what you develop can be used by reasonable outdates, current and anticipated technology standards and assistive technologies
 * **Compatible** with other products including assistive technologies e.g. screen readers and magnifiers
 
 ## Resources
