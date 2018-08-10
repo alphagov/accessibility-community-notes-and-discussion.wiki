@@ -13,7 +13,7 @@ Allowing users to operate your application using a variety of methods and forms 
 * **Keyboard accessible** functionality
 * **Seizures** – avoid designing content which could cause a seizure
 * **Enough time** to read or use content
-* **Navigable** – ways to navigate and  nd content easily
+* **Navigable** – ways to navigate and  find content easily
 
 ## Understandable
 All your content should be understandable, clear and concise and you should allow users to explore it at their own pace
