@@ -24,6 +24,13 @@
 * [Microsoft: Create accessible PDFs](https://support.office.com/en-us/article/rules-for-the-accessibility-checker-651e08f2-0fc3-4e10-aaca-74b4a67101c1?ui=en-US&rs=en-US&ad=US)
 * [BBC: Guide to the essentials of creating accessible PDFs with Microsoft Word and AcrobatProfessional 8](http://www.bbc.co.uk/guidelines/futuremedia/accessibility/bbc_accessible_pdf_master17.pdf)
 
+## The HTML vs PDF debate
+
+### For HTML
+* [Why GOV.UK content should be published in HTML and not PDF](https://gds.blog.gov.uk/2018/07/16/why-gov-uk-content-should-be-published-in-html-and-not-pdf/)
+### For PDFS
+* [The PDF versus HTML argument](https://www.accountingweb.co.uk/tax/hmrc-policy/the-pdf-versus-html-argument)
+
 ## Tools
 * [PDF Accessibility Checker (PAC 3)](http://www.access-for-all.ch/en/pdf-lab/pdf-accessibility-checker-pac.html)
 * [EIII: Check the Accessibility of a PDF Document](http://checkers.eiii.eu/en/pdfcheck/)
